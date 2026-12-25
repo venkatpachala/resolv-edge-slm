@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=78"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resolv-edge-slm"
+version = "0.1.0"
+description = "QLoRA ecommerce supervisor experiments, export fidelity, and edge inference benchmarks"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2.13,<3"]
+
+[project.optional-dependencies]
+experiment = [
+  "torch==2.8.0", "transformers==4.56.2", "peft==0.17.1",
+  "bitsandbytes==0.47.0", "accelerate==1.10.1", "datasets==4.0.0",
+  "scikit-learn>=1.5", "tensorboard>=2.18", "openai>=1.0,<3",
+  "fastapi>=0.115,<1", "uvicorn>=0.30,<1", "httpx>=0.27,<1",
+]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["resolv_edge*", "data*", "training*", "serving*", "evaluation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
