@@ -1,0 +1,44 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "samples": 5,
+  "max_new_tokens": 128,
+  "quantization": "nf4",
+  "json_validity": 0.0,
+  "contract_validity": 0.0,
+  "context_validity": 0.0,
+  "exact_match": 0.0,
+  "routing_accuracy": 0.0,
+  "primary_intent_macro_f1": 0.0,
+  "disposition_macro_f1": 0.0,
+  "field_accuracy": {
+    "primary_intent": 0.0,
+    "secondary_intents": 0.0,
+    "dialogue_act": 0.0,
+    "context_relation": 0.0,
+    "request_shape": 0.0,
+    "disposition": 0.0,
+    "risk_flags": 0.0,
+    "reason_code": 0.0
+  },
+  "risk_flags": {
+    "precision": null,
+    "recall": null,
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 0
+  },
+  "raw_false_proceed_count": 0,
+  "accepted_false_proceed_count": 0,
+  "expected_non_proceed_count": 0,
+  "accepted_false_proceed_rate": null,
+  "mean_latency_seconds": 3.8205186435989162,
+  "p50_latency_seconds": 3.638674377998541,
+  "p95_latency_seconds": 4.868867860997852,
+  "mean_output_tokens": 99.6,
+  "output_tokens_per_generation_second": 26.069758923143777,
+  "peak_allocated_gpu_mb": 1161.30712890625,
+  "errors": {
+    "json": 5
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mode": "smoke",
+  "optimizer": "torch_adamw",
+  "optimizer_steps": 2,
+  "planned_optimizer_steps": 2,
+  "training_seconds": 3.999469323003723,
+  "initial_smoke_loss": 0.8578206621434378,
+  "final_eval_loss": 0.6735810332972071,
+  "eval_dataset": "training_subset",
+  "first_step_loss": 0.7585541009902954,
+  "last_step_loss": 0.8793072700500488,
+  "peak_gpu_memory_mb": 2182.365234375,
+  "peak_gpu_reserved_mb": 2420.0
+}

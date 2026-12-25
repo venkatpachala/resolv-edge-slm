@@ -1,0 +1,112 @@
+{
+  "standard_merged": {
+    "summary": {
+      "variant": "standard_merged",
+      "samples": 3,
+      "json_valid": 1.0,
+      "contract_valid": 0.6666666666666666,
+      "context_valid": 0.6666666666666666,
+      "exact_match": 0.3333333333333333,
+      "route_correct": 0.6666666666666666,
+      "matches_original_raw_output": 0.0
+    },
+    "predictions": [
+      {
+        "input_tokens": 353,
+        "output_tokens": 34,
+        "latency_seconds": 1.7125272090015642,
+        "expected": {
+          "primary_intent": "return",
+          "secondary_intents": [],
+          "dialogue_act": "request",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "predicted": null,
+        "json_valid": true,
+        "contract_valid": false,
+        "context_valid": false,
+        "exact_match": false,
+        "route_correct": false,
+        "raw_false_proceed": false,
+        "accepted_false_proceed": false,
+        "sample_index": 1,
+        "variant": "standard_merged",
+        "matches_original_raw_output": false
+      },
+      {
+        "input_tokens": 352,
+        "output_tokens": 44,
+        "latency_seconds": 1.2144749510007387,
+        "expected": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "question",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "predicted": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "question",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "json_valid": true,
+        "contract_valid": true,
+        "context_valid": true,
+        "exact_match": true,
+        "route_correct": true,
+        "raw_false_proceed": false,
+        "accepted_false_proceed": false,
+        "sample_index": 31,
+        "variant": "standard_merged",
+        "matches_original_raw_output": false
+      },
+      {
+        "input_tokens": 348,
+        "output_tokens": 45,
+        "latency_seconds": 1.3475155890009773,
+        "expected": {
+          "primary_intent": "unknown",
+          "secondary_intents": [],
+          "dialogue_act": "other",
+          "context_relation": "ambiguous",
+          "request_shape": "unclear",
+          "disposition": "clarify",
+          "risk_flags": [],
+          "reason_code": "missing_context"
+        },
+        "predicted": {
+          "primary_intent": "unknown",
+          "secondary_intents": [],
+          "dialogue_act": "other",
+          "context_relation": "none",
+          "request_shape": "unclear",
+          "disposition": "clarify",
+          "risk_flags": [],
+          "reason_code": "missing_context"
+        },
+        "json_valid": true,
+        "contract_valid": true,
+        "context_valid": true,
+        "exact_match": false,
+        "route_correct": true,
+        "raw_false_proceed": false,
+        "accepted_false_proceed": false,
+        "sample_index": 75,
+        "variant": "standard_merged",
+        "matches_original_raw_output": false
+      }
+    ]
+  }
+}

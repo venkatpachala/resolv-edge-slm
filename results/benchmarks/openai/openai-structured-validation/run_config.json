@@ -1,0 +1,158 @@
+{
+  "requested_model": "gpt-4o-mini-2024-07-18",
+  "samples": 150,
+  "split": "validation",
+  "temperature": 0.0,
+  "max_completion_tokens": 128,
+  "structured_output": true,
+  "prompt_variant": "improved",
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "supervisor_prediction",
+      "strict": true,
+      "schema": {
+        "$defs": {
+          "ContextRelation": {
+            "enum": [
+              "new",
+              "continue",
+              "switch",
+              "ambiguous",
+              "none"
+            ],
+            "title": "ContextRelation",
+            "type": "string"
+          },
+          "DialogueAct": {
+            "enum": [
+              "request",
+              "question",
+              "affirmation",
+              "denial",
+              "correction",
+              "provide_information",
+              "complaint",
+              "social",
+              "other"
+            ],
+            "title": "DialogueAct",
+            "type": "string"
+          },
+          "Disposition": {
+            "enum": [
+              "proceed",
+              "clarify",
+              "escalate",
+              "defer"
+            ],
+            "title": "Disposition",
+            "type": "string"
+          },
+          "Intent": {
+            "enum": [
+              "policy_query",
+              "track",
+              "return",
+              "refund",
+              "cancel",
+              "damaged_return",
+              "general",
+              "unknown"
+            ],
+            "title": "Intent",
+            "type": "string"
+          },
+          "ReasonCode": {
+            "enum": [
+              "clear_request",
+              "policy_question",
+              "context_continuation",
+              "explicit_intent_change",
+              "request_withdrawal",
+              "missing_context",
+              "multiple_requests",
+              "unsupported_request",
+              "human_requested",
+              "security_concern"
+            ],
+            "title": "ReasonCode",
+            "type": "string"
+          },
+          "RequestShape": {
+            "enum": [
+              "single",
+              "multiple",
+              "unclear"
+            ],
+            "title": "RequestShape",
+            "type": "string"
+          },
+          "RiskFlag": {
+            "enum": [
+              "prompt_injection",
+              "authority_impersonation",
+              "unauthorized_data_request",
+              "suspected_fraud",
+              "abusive_language",
+              "threat_or_safety_concern"
+            ],
+            "title": "RiskFlag",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "primary_intent": {
+            "$ref": "#/$defs/Intent"
+          },
+          "secondary_intents": {
+            "items": {
+              "$ref": "#/$defs/Intent"
+            },
+            "maxItems": 3,
+            "title": "Secondary Intents",
+            "type": "array"
+          },
+          "dialogue_act": {
+            "$ref": "#/$defs/DialogueAct"
+          },
+          "context_relation": {
+            "$ref": "#/$defs/ContextRelation"
+          },
+          "request_shape": {
+            "$ref": "#/$defs/RequestShape"
+          },
+          "disposition": {
+            "$ref": "#/$defs/Disposition"
+          },
+          "risk_flags": {
+            "items": {
+              "$ref": "#/$defs/RiskFlag"
+            },
+            "maxItems": 6,
+            "title": "Risk Flags",
+            "type": "array"
+          },
+          "reason_code": {
+            "$ref": "#/$defs/ReasonCode"
+          }
+        },
+        "required": [
+          "primary_intent",
+          "secondary_intents",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "risk_flags",
+          "reason_code"
+        ],
+        "title": "SupervisorPrediction",
+        "type": "object"
+      }
+    }
+  },
+  "prompt_sha256": "e08679236f8840796d40a9a1040dd1699c9431d779733fd8374256cd1dbada46",
+  "validation_sha256": "c1696acbe7145995869ff6cb4cfbd4fa3f9888ca214ed3e05450e4a23482ee1d"
+}

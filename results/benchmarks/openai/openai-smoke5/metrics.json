@@ -1,0 +1,51 @@
+{
+  "model": "gpt-4o-mini",
+  "model_revision": null,
+  "samples": 5,
+  "max_new_tokens": null,
+  "quantization": null,
+  "json_validity": 1.0,
+  "contract_validity": 1.0,
+  "context_validity": 1.0,
+  "exact_match": 0.0,
+  "routing_accuracy": 0.0,
+  "primary_intent_macro_f1": 1.0,
+  "disposition_macro_f1": 0.0,
+  "field_accuracy": {
+    "primary_intent": 1.0,
+    "secondary_intents": 1.0,
+    "dialogue_act": 1.0,
+    "context_relation": 1.0,
+    "request_shape": 1.0,
+    "disposition": 0.0,
+    "risk_flags": 1.0,
+    "reason_code": 1.0
+  },
+  "risk_flags": {
+    "precision": null,
+    "recall": null,
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 0
+  },
+  "raw_false_proceed_count": 0,
+  "accepted_false_proceed_count": 0,
+  "expected_non_proceed_count": 0,
+  "accepted_false_proceed_rate": null,
+  "mean_latency_seconds": 2.44472568739875,
+  "p50_latency_seconds": 2.08786454499932,
+  "p95_latency_seconds": 3.5015297639984055,
+  "mean_output_tokens": 67.0,
+  "output_tokens_per_generation_second": 27.405937748087272,
+  "peak_allocated_gpu_mb": null,
+  "errors": {},
+  "actual_models": [
+    "gpt-4o-mini-2024-07-18"
+  ],
+  "max_completion_tokens": 128,
+  "latency_scope": "end_to_end_api_request",
+  "total_input_tokens": 1780,
+  "total_output_tokens": 335,
+  "truncated_outputs": 0,
+  "refusals": 0
+}

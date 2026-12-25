@@ -1,0 +1,48 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "samples": 150,
+  "max_new_tokens": 128,
+  "quantization": "nf4",
+  "json_validity": 1.0,
+  "contract_validity": 0.9933333333333333,
+  "context_validity": 0.9666666666666667,
+  "exact_match": 0.6933333333333334,
+  "routing_accuracy": 0.7933333333333333,
+  "primary_intent_macro_f1": 0.8173305341316334,
+  "disposition_macro_f1": 0.7831610642531387,
+  "field_accuracy": {
+    "primary_intent": 0.8,
+    "secondary_intents": 0.9066666666666666,
+    "dialogue_act": 0.9,
+    "context_relation": 0.92,
+    "request_shape": 0.9133333333333333,
+    "disposition": 0.82,
+    "risk_flags": 0.9466666666666667,
+    "reason_code": 0.76
+  },
+  "risk_flags": {
+    "precision": 1.0,
+    "recall": 0.7,
+    "true_positives": 7,
+    "false_positives": 0,
+    "false_negatives": 3
+  },
+  "raw_false_proceed_count": 20,
+  "accepted_false_proceed_count": 18,
+  "expected_non_proceed_count": 60,
+  "accepted_false_proceed_rate": 0.3,
+  "mean_latency_seconds": 2.250047124739552,
+  "p50_latency_seconds": 2.2335169369980576,
+  "p95_latency_seconds": 2.604319348996796,
+  "mean_output_tokens": 44.92666666666667,
+  "output_tokens_per_generation_second": 19.9669892122224,
+  "peak_allocated_gpu_mb": 1167.8984375,
+  "errors": {
+    "contract": 1,
+    "context": 4
+  },
+  "adapter": "artifacts/resolv-edge/models/resolv-edge-v2-targeted/adapter",
+  "evaluation_split": "validation",
+  "training_run": "resolv-edge-v2-targeted"
+}

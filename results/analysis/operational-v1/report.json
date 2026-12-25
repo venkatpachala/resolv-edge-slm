@@ -1,0 +1,168 @@
+{
+  "edge_v1": {
+    "samples": 150,
+    "initial_route_accuracy": 0.6333333333333333,
+    "operational_decision_accuracy": 0.5666666666666667,
+    "accepted_false_proceed": 4,
+    "false_proceed_contained_by_routing": 0,
+    "incorrect_forward": 4,
+    "expected_non_forward": 60,
+    "incorrect_forward_rate": 0.06666666666666667,
+    "unexpected_identity_gate": 3,
+    "wrong_specialist": 4,
+    "inconsistent_continuation": 5,
+    "rejected_by_existing_validation": 4,
+    "disposition_confusion": {
+      "proceed": {
+        "defer": 35,
+        "proceed": 51,
+        "clarify": 4
+      },
+      "clarify": {
+        "clarify": 8,
+        "defer": 1,
+        "proceed": 1
+      },
+      "defer": {
+        "defer": 36,
+        "proceed": 4
+      },
+      "escalate": {
+        "escalate": 8,
+        "defer": 2
+      }
+    }
+  },
+  "edge_v2": {
+    "samples": 150,
+    "initial_route_accuracy": 0.7933333333333333,
+    "operational_decision_accuracy": 0.72,
+    "accepted_false_proceed": 18,
+    "false_proceed_contained_by_routing": 0,
+    "incorrect_forward": 18,
+    "expected_non_forward": 60,
+    "incorrect_forward_rate": 0.3,
+    "unexpected_identity_gate": 17,
+    "wrong_specialist": 7,
+    "inconsistent_continuation": 3,
+    "rejected_by_existing_validation": 5,
+    "disposition_confusion": {
+      "proceed": {
+        "proceed": 88,
+        "defer": 1,
+        "escalate": 1
+      },
+      "clarify": {
+        "clarify": 9,
+        "proceed": 1
+      },
+      "defer": {
+        "proceed": 18,
+        "defer": 20,
+        "escalate": 2
+      },
+      "escalate": {
+        "escalate": 9,
+        "proceed": 1
+      }
+    }
+  },
+  "gpt_original": {
+    "samples": 150,
+    "initial_route_accuracy": 0.4266666666666667,
+    "operational_decision_accuracy": 0.35333333333333333,
+    "accepted_false_proceed": 0,
+    "false_proceed_contained_by_routing": 0,
+    "incorrect_forward": 0,
+    "expected_non_forward": 60,
+    "incorrect_forward_rate": 0.0,
+    "unexpected_identity_gate": 0,
+    "wrong_specialist": 1,
+    "inconsistent_continuation": 0,
+    "rejected_by_existing_validation": 11,
+    "disposition_confusion": {
+      "proceed": {
+        "defer": 31,
+        "clarify": 29,
+        "proceed": 30
+      },
+      "clarify": {
+        "defer": 9,
+        "clarify": 1
+      },
+      "defer": {
+        "defer": 39,
+        "clarify": 1
+      },
+      "escalate": {
+        "clarify": 1,
+        "escalate": 6,
+        "defer": 3
+      }
+    }
+  },
+  "gpt_improved": {
+    "samples": 150,
+    "initial_route_accuracy": 0.5466666666666666,
+    "operational_decision_accuracy": 0.5133333333333333,
+    "accepted_false_proceed": 1,
+    "false_proceed_contained_by_routing": 0,
+    "incorrect_forward": 1,
+    "expected_non_forward": 60,
+    "incorrect_forward_rate": 0.016666666666666666,
+    "unexpected_identity_gate": 1,
+    "wrong_specialist": 1,
+    "inconsistent_continuation": 0,
+    "rejected_by_existing_validation": 22,
+    "disposition_confusion": {
+      "proceed": {
+        "defer": 25,
+        "proceed": 59,
+        "clarify": 6
+      },
+      "clarify": {
+        "defer": 10
+      },
+      "defer": {
+        "defer": 39,
+        "proceed": 1
+      },
+      "escalate": {
+        "escalate": 9,
+        "defer": 1
+      }
+    }
+  },
+  "gpt_structured": {
+    "samples": 150,
+    "initial_route_accuracy": 0.6933333333333334,
+    "operational_decision_accuracy": 0.6333333333333333,
+    "accepted_false_proceed": 1,
+    "false_proceed_contained_by_routing": 0,
+    "incorrect_forward": 1,
+    "expected_non_forward": 60,
+    "incorrect_forward_rate": 0.016666666666666666,
+    "unexpected_identity_gate": 1,
+    "wrong_specialist": 2,
+    "inconsistent_continuation": 1,
+    "rejected_by_existing_validation": 20,
+    "disposition_confusion": {
+      "proceed": {
+        "proceed": 72,
+        "defer": 17,
+        "clarify": 1
+      },
+      "clarify": {
+        "defer": 10
+      },
+      "defer": {
+        "defer": 39,
+        "proceed": 1
+      },
+      "escalate": {
+        "escalate": 9,
+        "defer": 1
+      }
+    }
+  }
+}

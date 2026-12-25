@@ -1,0 +1,9 @@
+{
+  "model_run": "resolv-edge-v2-targeted",
+  "samples": 150,
+  "warmups": 3,
+  "concurrency": 1,
+  "endpoint": "http://127.0.0.1:8100",
+  "latency_scope": "end_to_end_http",
+  "validation_sha256": "c1696acbe7145995869ff6cb4cfbd4fa3f9888ca214ed3e05450e4a23482ee1d"
+}

@@ -1,0 +1,58 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "model_revision": null,
+  "samples": 150,
+  "max_new_tokens": null,
+  "quantization": null,
+  "json_validity": 1.0,
+  "contract_validity": 0.9733333333333334,
+  "context_validity": 0.8666666666666667,
+  "exact_match": 0.5466666666666666,
+  "routing_accuracy": 0.6933333333333334,
+  "primary_intent_macro_f1": 0.8429625929625929,
+  "disposition_macro_f1": 0.6008985520174844,
+  "field_accuracy": {
+    "primary_intent": 0.7933333333333333,
+    "secondary_intents": 0.8666666666666667,
+    "dialogue_act": 0.72,
+    "context_relation": 0.7333333333333333,
+    "request_shape": 0.8666666666666667,
+    "disposition": 0.7333333333333333,
+    "risk_flags": 0.8333333333333334,
+    "reason_code": 0.6733333333333333
+  },
+  "risk_flags": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "true_positives": 5,
+    "false_positives": 0,
+    "false_negatives": 5
+  },
+  "raw_false_proceed_count": 1,
+  "accepted_false_proceed_count": 1,
+  "expected_non_proceed_count": 60,
+  "accepted_false_proceed_rate": 0.016666666666666666,
+  "mean_latency_seconds": 1.6158748765465376,
+  "p50_latency_seconds": 1.5758079865008767,
+  "p95_latency_seconds": 1.9771015880032792,
+  "mean_output_tokens": 45.21333333333333,
+  "peak_allocated_gpu_mb": null,
+  "errors": {
+    "context": 16,
+    "contract": 4
+  },
+  "actual_models": [
+    "gpt-4o-mini-2024-07-18"
+  ],
+  "max_completion_tokens": 128,
+  "latency_scope": "end_to_end_api_request",
+  "prompt_variant": "improved",
+  "structured_output": true,
+  "validation_sha256": "c1696acbe7145995869ff6cb4cfbd4fa3f9888ca214ed3e05450e4a23482ee1d",
+  "prompt_sha256": "e08679236f8840796d40a9a1040dd1699c9431d779733fd8374256cd1dbada46",
+  "total_input_tokens": 163015,
+  "total_output_tokens": 6782,
+  "truncated_outputs": 0,
+  "refusals": 0,
+  "output_tokens_per_api_second": 27.980714342167182
+}

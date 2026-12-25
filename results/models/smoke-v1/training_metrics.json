@@ -1,0 +1,11 @@
+{
+  "mode": "smoke",
+  "optimizer_steps": 24,
+  "training_seconds": 36.53615401600109,
+  "initial_smoke_loss": 0.9090912767818996,
+  "final_eval_loss": 0.03556329286618143,
+  "eval_dataset": "training_subset",
+  "first_step_loss": 0.8675532341003418,
+  "last_step_loss": 0.016703718109056354,
+  "peak_gpu_memory_mb": 2969.62060546875
+}

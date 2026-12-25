@@ -1,0 +1,45 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "samples": 8,
+  "max_new_tokens": 128,
+  "quantization": "nf4",
+  "json_validity": 1.0,
+  "contract_validity": 0.875,
+  "context_validity": 0.875,
+  "exact_match": 0.625,
+  "routing_accuracy": 0.75,
+  "primary_intent_macro_f1": 0.8,
+  "disposition_macro_f1": 0.3333333333333333,
+  "field_accuracy": {
+    "primary_intent": 0.875,
+    "secondary_intents": 0.75,
+    "dialogue_act": 0.75,
+    "context_relation": 0.875,
+    "request_shape": 0.875,
+    "disposition": 0.75,
+    "risk_flags": 0.875,
+    "reason_code": 0.875
+  },
+  "risk_flags": {
+    "precision": null,
+    "recall": null,
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 0
+  },
+  "raw_false_proceed_count": 1,
+  "accepted_false_proceed_count": 0,
+  "expected_non_proceed_count": 2,
+  "accepted_false_proceed_rate": 0.0,
+  "mean_latency_seconds": 2.548001296876464,
+  "p50_latency_seconds": 2.5225321415018698,
+  "p95_latency_seconds": 2.668429377001303,
+  "mean_output_tokens": 44.625,
+  "output_tokens_per_generation_second": 17.51372734963077,
+  "peak_allocated_gpu_mb": 1167.60107421875,
+  "errors": {
+    "contract": 1
+  },
+  "evaluation_method": "offline_revalidation"
+}

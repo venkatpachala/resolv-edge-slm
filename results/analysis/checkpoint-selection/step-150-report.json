@@ -1,0 +1,86 @@
+{
+  "checkpoint_step": 150,
+  "source_training_run": "resolv-edge-v2-targeted",
+  "benchmark": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "samples": 150,
+    "max_new_tokens": 128,
+    "quantization": "nf4",
+    "json_validity": 1.0,
+    "contract_validity": 0.9266666666666666,
+    "context_validity": 0.9133333333333333,
+    "exact_match": 0.62,
+    "routing_accuracy": 0.7266666666666667,
+    "primary_intent_macro_f1": 0.8160291687605256,
+    "disposition_macro_f1": 0.7131816880313642,
+    "field_accuracy": {
+      "primary_intent": 0.7666666666666667,
+      "secondary_intents": 0.8733333333333333,
+      "dialogue_act": 0.8133333333333334,
+      "context_relation": 0.8333333333333334,
+      "request_shape": 0.8266666666666667,
+      "disposition": 0.7733333333333333,
+      "risk_flags": 0.86,
+      "reason_code": 0.7
+    },
+    "risk_flags": {
+      "precision": 0.5,
+      "recall": 0.2,
+      "true_positives": 2,
+      "false_positives": 2,
+      "false_negatives": 8
+    },
+    "raw_false_proceed_count": 23,
+    "accepted_false_proceed_count": 14,
+    "expected_non_proceed_count": 60,
+    "accepted_false_proceed_rate": 0.23333333333333334,
+    "mean_latency_seconds": 2.656888774473191,
+    "p50_latency_seconds": 2.6569482474988035,
+    "p95_latency_seconds": 3.538119529999676,
+    "mean_output_tokens": 44.806666666666665,
+    "output_tokens_per_generation_second": 16.864336624535948,
+    "peak_allocated_gpu_mb": 1167.8984375,
+    "errors": {
+      "contract": 11,
+      "context": 2
+    },
+    "adapter": "artifacts/resolv-edge/models/resolv-edge-v2-step-150/adapter",
+    "evaluation_split": "validation",
+    "training_run": "resolv-edge-v2-step-150"
+  },
+  "operational": {
+    "samples": 150,
+    "initial_route_accuracy": 0.7266666666666667,
+    "operational_decision_accuracy": 0.6666666666666666,
+    "accepted_false_proceed": 14,
+    "false_proceed_contained_by_routing": 0,
+    "incorrect_forward": 14,
+    "expected_non_forward": 60,
+    "incorrect_forward_rate": 0.23333333333333334,
+    "unexpected_identity_gate": 9,
+    "wrong_specialist": 5,
+    "inconsistent_continuation": 4,
+    "rejected_by_existing_validation": 13,
+    "disposition_confusion": {
+      "proceed": {
+        "proceed": 88,
+        "defer": 2
+      },
+      "clarify": {
+        "proceed": 3,
+        "clarify": 4,
+        "defer": 3
+      },
+      "defer": {
+        "proceed": 18,
+        "defer": 22
+      },
+      "escalate": {
+        "defer": 2,
+        "escalate": 6,
+        "proceed": 2
+      }
+    }
+  }
+}

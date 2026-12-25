@@ -1,0 +1,12 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 6140 MiB):
+ggml_cuda_init: driver 13.4, runtime 12.8
+  Device 0: NVIDIA GeForce RTX 4050 Laptop GPU, compute capability 8.9, VMM: yes, VRAM: 6140 MiB
+load_backend: loaded CUDA backend from /home/venkat/tools/llama-runtime/b13678/runtime/llama-b13678/libggml-cuda.so
+load_backend: loaded RPC backend from /home/venkat/tools/llama-runtime/b13678/runtime/llama-b13678/libggml-rpc.so
+load_backend: loaded CPU backend from /home/venkat/tools/llama-runtime/b13678/runtime/llama-b13678/libggml-cpu-alderlake.so
+| model                          |       size |     params | backend    | ngl |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --------------: | -------------------: |
+| qwen2 1.5B Q6_K                |   1.18 GiB |     1.54 B | CUDA       |  99 |           pp384 |    5757.95 ± 1313.54 |
+| qwen2 1.5B Q6_K                |   1.18 GiB |     1.54 B | CUDA       |  99 |            tg48 |        125.73 ± 1.31 |
+
+build: 8fc662071 (13678)

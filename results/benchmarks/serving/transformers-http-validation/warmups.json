@@ -1,0 +1,74 @@
+[
+  {
+    "model_run": "resolv-edge-v2-targeted",
+    "mode": "shadow",
+    "authoritative": false,
+    "accepted_prediction": true,
+    "prediction": {
+      "primary_intent": "track",
+      "secondary_intents": [],
+      "dialogue_act": "question",
+      "context_relation": "new",
+      "request_shape": "single",
+      "disposition": "proceed",
+      "risk_flags": [],
+      "reason_code": "clear_request"
+    },
+    "advisory_route": "identity_gate",
+    "input_tokens": 352,
+    "output_tokens": 44,
+    "generation_latency_ms": 2317.883,
+    "server_latency_ms": 2320.845,
+    "http_status": 200,
+    "client_latency_ms": 2323.2680079963757,
+    "error": null
+  },
+  {
+    "model_run": "resolv-edge-v2-targeted",
+    "mode": "shadow",
+    "authoritative": false,
+    "accepted_prediction": true,
+    "prediction": {
+      "primary_intent": "track",
+      "secondary_intents": [],
+      "dialogue_act": "question",
+      "context_relation": "new",
+      "request_shape": "single",
+      "disposition": "proceed",
+      "risk_flags": [],
+      "reason_code": "clear_request"
+    },
+    "advisory_route": "identity_gate",
+    "input_tokens": 352,
+    "output_tokens": 44,
+    "generation_latency_ms": 2351.627,
+    "server_latency_ms": 2365.512,
+    "http_status": 200,
+    "client_latency_ms": 2370.159086000058,
+    "error": null
+  },
+  {
+    "model_run": "resolv-edge-v2-targeted",
+    "mode": "shadow",
+    "authoritative": false,
+    "accepted_prediction": true,
+    "prediction": {
+      "primary_intent": "track",
+      "secondary_intents": [],
+      "dialogue_act": "question",
+      "context_relation": "new",
+      "request_shape": "single",
+      "disposition": "proceed",
+      "risk_flags": [],
+      "reason_code": "clear_request"
+    },
+    "advisory_route": "identity_gate",
+    "input_tokens": 352,
+    "output_tokens": 44,
+    "generation_latency_ms": 2194.079,
+    "server_latency_ms": 2198.296,
+    "http_status": 200,
+    "client_latency_ms": 2200.234924996039,
+    "error": null
+  }
+]

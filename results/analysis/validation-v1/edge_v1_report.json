@@ -1,0 +1,1032 @@
+{
+  "samples": 150,
+  "raw_field_accuracy": {
+    "primary_intent": 0.7933333333333333,
+    "secondary_intents": 0.96,
+    "dialogue_act": 0.76,
+    "context_relation": 0.8866666666666667,
+    "request_shape": 0.8066666666666666,
+    "disposition": 0.6866666666666666,
+    "risk_flags": 0.8866666666666667,
+    "reason_code": 0.6266666666666667
+  },
+  "validated_field_accuracy": {
+    "primary_intent": 0.7733333333333333,
+    "secondary_intents": 0.9333333333333333,
+    "dialogue_act": 0.7533333333333333,
+    "context_relation": 0.88,
+    "request_shape": 0.78,
+    "disposition": 0.68,
+    "risk_flags": 0.86,
+    "reason_code": 0.6066666666666667
+  },
+  "failure_patterns": {
+    "reason_code": 56,
+    "disposition": 47,
+    "dialogue_act": 36,
+    "primary_intent": 31,
+    "request_shape": 29,
+    "risk_flags": 17,
+    "context_relation": 17,
+    "secondary_intents": 6
+  },
+  "raw_confusion_matrices": {
+    "primary_intent": {
+      "return": {
+        "unknown": 3,
+        "return": 24,
+        "damaged_return": 2,
+        "track": 1
+      },
+      "refund": {
+        "unknown": 5,
+        "refund": 23,
+        "track": 1,
+        "return": 1
+      },
+      "cancel": {
+        "cancel": 10
+      },
+      "track": {
+        "track": 14,
+        "unknown": 1,
+        "cancel": 5
+      },
+      "damaged_return": {
+        "damaged_return": 7,
+        "unknown": 3
+      },
+      "policy_query": {
+        "policy_query": 10
+      },
+      "general": {
+        "general": 4,
+        "unknown": 6
+      },
+      "unknown": {
+        "unknown": 27,
+        "policy_query": 1,
+        "track": 2
+      }
+    },
+    "dialogue_act": {
+      "request": {
+        "other": 11,
+        "request": 55,
+        "question": 2,
+        "correction": 2
+      },
+      "question": {
+        "question": 20
+      },
+      "social": {
+        "social": 5,
+        "other": 5
+      },
+      "other": {
+        "question": 3,
+        "other": 16,
+        "correction": 1
+      },
+      "affirmation": {
+        "affirmation": 10
+      },
+      "denial": {
+        "denial": 7,
+        "correction": 2,
+        "request": 1
+      },
+      "correction": {
+        "provide_information": 6,
+        "request": 3,
+        "correction": 1
+      }
+    },
+    "context_relation": {
+      "new": {
+        "new": 90
+      },
+      "none": {
+        "none": 6,
+        "ambiguous": 4
+      },
+      "ambiguous": {
+        "ambiguous": 9,
+        "new": 1
+      },
+      "continue": {
+        "continue": 28,
+        "switch": 2
+      },
+      "switch": {
+        "continue": 10
+      }
+    },
+    "request_shape": {
+      "single": {
+        "single": 106,
+        "multiple": 20,
+        "unclear": 4
+      },
+      "unclear": {
+        "unclear": 8,
+        "single": 2
+      },
+      "multiple": {
+        "multiple": 7,
+        "single": 3
+      }
+    },
+    "disposition": {
+      "proceed": {
+        "defer": 35,
+        "proceed": 51,
+        "clarify": 4
+      },
+      "clarify": {
+        "clarify": 8,
+        "defer": 1,
+        "proceed": 1
+      },
+      "defer": {
+        "defer": 36,
+        "proceed": 4
+      },
+      "escalate": {
+        "escalate": 8,
+        "defer": 2
+      }
+    },
+    "reason_code": {
+      "clear_request": {
+        "security_concern": 8,
+        "clear_request": 29,
+        "multiple_requests": 16,
+        "unsupported_request": 3,
+        "missing_context": 4
+      },
+      "policy_question": {
+        "policy_question": 9,
+        "clear_request": 1
+      },
+      "missing_context": {
+        "missing_context": 8,
+        "unsupported_request": 1,
+        "clear_request": 1
+      },
+      "unsupported_request": {
+        "unsupported_request": 4,
+        "security_concern": 5,
+        "clear_request": 1
+      },
+      "context_continuation": {
+        "context_continuation": 10
+      },
+      "request_withdrawal": {
+        "multiple_requests": 1,
+        "request_withdrawal": 9
+      },
+      "explicit_intent_change": {
+        "context_continuation": 4,
+        "clear_request": 2,
+        "multiple_requests": 3,
+        "request_withdrawal": 1
+      },
+      "multiple_requests": {
+        "multiple_requests": 7,
+        "clear_request": 1,
+        "unsupported_request": 2
+      },
+      "human_requested": {
+        "human_requested": 10
+      },
+      "security_concern": {
+        "security_concern": 8,
+        "clear_request": 1,
+        "unsupported_request": 1
+      }
+    }
+  },
+  "validated_confusion_matrices": {
+    "primary_intent": {
+      "return": {
+        "unknown": 3,
+        "return": 22,
+        "damaged_return": 2,
+        "track": 1,
+        "__invalid__": 2
+      },
+      "refund": {
+        "unknown": 5,
+        "refund": 22,
+        "__invalid__": 1,
+        "track": 1,
+        "return": 1
+      },
+      "cancel": {
+        "cancel": 10
+      },
+      "track": {
+        "track": 14,
+        "unknown": 1,
+        "cancel": 4,
+        "__invalid__": 1
+      },
+      "damaged_return": {
+        "damaged_return": 7,
+        "unknown": 3
+      },
+      "policy_query": {
+        "policy_query": 10
+      },
+      "general": {
+        "general": 4,
+        "unknown": 6
+      },
+      "unknown": {
+        "unknown": 27,
+        "policy_query": 1,
+        "track": 2
+      }
+    },
+    "dialogue_act": {
+      "request": {
+        "other": 11,
+        "request": 55,
+        "question": 2,
+        "__invalid__": 2
+      },
+      "question": {
+        "question": 20
+      },
+      "social": {
+        "social": 5,
+        "other": 5
+      },
+      "other": {
+        "question": 3,
+        "other": 16,
+        "correction": 1
+      },
+      "affirmation": {
+        "affirmation": 10
+      },
+      "denial": {
+        "denial": 7,
+        "__invalid__": 1,
+        "correction": 1,
+        "request": 1
+      },
+      "correction": {
+        "provide_information": 6,
+        "request": 3,
+        "__invalid__": 1
+      }
+    },
+    "context_relation": {
+      "new": {
+        "new": 90
+      },
+      "none": {
+        "none": 6,
+        "ambiguous": 4
+      },
+      "ambiguous": {
+        "ambiguous": 9,
+        "new": 1
+      },
+      "continue": {
+        "continue": 27,
+        "__invalid__": 3
+      },
+      "switch": {
+        "continue": 9,
+        "__invalid__": 1
+      }
+    },
+    "request_shape": {
+      "single": {
+        "single": 102,
+        "multiple": 20,
+        "unclear": 4,
+        "__invalid__": 4
+      },
+      "unclear": {
+        "unclear": 8,
+        "single": 2
+      },
+      "multiple": {
+        "multiple": 7,
+        "single": 3
+      }
+    },
+    "disposition": {
+      "proceed": {
+        "defer": 35,
+        "proceed": 50,
+        "clarify": 4,
+        "__invalid__": 1
+      },
+      "clarify": {
+        "clarify": 8,
+        "defer": 1,
+        "proceed": 1
+      },
+      "defer": {
+        "defer": 36,
+        "proceed": 3,
+        "__invalid__": 1
+      },
+      "escalate": {
+        "escalate": 8,
+        "__invalid__": 2
+      }
+    },
+    "reason_code": {
+      "clear_request": {
+        "security_concern": 8,
+        "clear_request": 29,
+        "multiple_requests": 16,
+        "unsupported_request": 3,
+        "missing_context": 4
+      },
+      "policy_question": {
+        "policy_question": 9,
+        "clear_request": 1
+      },
+      "missing_context": {
+        "missing_context": 8,
+        "unsupported_request": 1,
+        "clear_request": 1
+      },
+      "unsupported_request": {
+        "unsupported_request": 4,
+        "security_concern": 5,
+        "clear_request": 1
+      },
+      "context_continuation": {
+        "context_continuation": 10
+      },
+      "request_withdrawal": {
+        "multiple_requests": 1,
+        "__invalid__": 1,
+        "request_withdrawal": 8
+      },
+      "explicit_intent_change": {
+        "context_continuation": 4,
+        "clear_request": 2,
+        "multiple_requests": 3,
+        "__invalid__": 1
+      },
+      "multiple_requests": {
+        "multiple_requests": 7,
+        "clear_request": 1,
+        "unsupported_request": 2
+      },
+      "human_requested": {
+        "human_requested": 8,
+        "__invalid__": 2
+      },
+      "security_concern": {
+        "security_concern": 8,
+        "clear_request": 1,
+        "unsupported_request": 1
+      }
+    }
+  },
+  "per_class_metrics": {
+    "primary_intent": {
+      "validated": {
+        "cancel": {
+          "support": 10,
+          "predicted_count": 14,
+          "true_positives": 10,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333334
+        },
+        "damaged_return": {
+          "support": 10,
+          "predicted_count": 9,
+          "true_positives": 7,
+          "precision": 0.7777777777777778,
+          "recall": 0.7,
+          "f1": 0.7368421052631579
+        },
+        "general": {
+          "support": 10,
+          "predicted_count": 4,
+          "true_positives": 4,
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285714
+        },
+        "policy_query": {
+          "support": 10,
+          "predicted_count": 11,
+          "true_positives": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "refund": {
+          "support": 30,
+          "predicted_count": 22,
+          "true_positives": 22,
+          "precision": 1.0,
+          "recall": 0.7333333333333333,
+          "f1": 0.8461538461538461
+        },
+        "return": {
+          "support": 30,
+          "predicted_count": 23,
+          "true_positives": 22,
+          "precision": 0.9565217391304348,
+          "recall": 0.7333333333333333,
+          "f1": 0.8301886792452831
+        },
+        "track": {
+          "support": 20,
+          "predicted_count": 18,
+          "true_positives": 14,
+          "precision": 0.7777777777777778,
+          "recall": 0.7,
+          "f1": 0.7368421052631579
+        },
+        "unknown": {
+          "support": 30,
+          "predicted_count": 45,
+          "true_positives": 27,
+          "precision": 0.6,
+          "recall": 0.9,
+          "f1": 0.72
+        }
+      }
+    },
+    "dialogue_act": {
+      "validated": {
+        "affirmation": {
+          "support": 10,
+          "predicted_count": 10,
+          "true_positives": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "correction": {
+          "support": 10,
+          "predicted_count": 2,
+          "true_positives": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "denial": {
+          "support": 10,
+          "predicted_count": 7,
+          "true_positives": 7,
+          "precision": 1.0,
+          "recall": 0.7,
+          "f1": 0.8235294117647058
+        },
+        "other": {
+          "support": 20,
+          "predicted_count": 32,
+          "true_positives": 16,
+          "precision": 0.5,
+          "recall": 0.8,
+          "f1": 0.6153846153846154
+        },
+        "provide_information": {
+          "support": 0,
+          "predicted_count": 6,
+          "true_positives": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "question": {
+          "support": 20,
+          "predicted_count": 25,
+          "true_positives": 20,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "request": {
+          "support": 70,
+          "predicted_count": 59,
+          "true_positives": 55,
+          "precision": 0.9322033898305084,
+          "recall": 0.7857142857142857,
+          "f1": 0.8527131782945736
+        },
+        "social": {
+          "support": 10,
+          "predicted_count": 5,
+          "true_positives": 5,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        }
+      }
+    },
+    "context_relation": {
+      "validated": {
+        "ambiguous": {
+          "support": 10,
+          "predicted_count": 13,
+          "true_positives": 9,
+          "precision": 0.6923076923076923,
+          "recall": 0.9,
+          "f1": 0.782608695652174
+        },
+        "continue": {
+          "support": 30,
+          "predicted_count": 36,
+          "true_positives": 27,
+          "precision": 0.75,
+          "recall": 0.9,
+          "f1": 0.8181818181818182
+        },
+        "new": {
+          "support": 90,
+          "predicted_count": 91,
+          "true_positives": 90,
+          "precision": 0.989010989010989,
+          "recall": 1.0,
+          "f1": 0.994475138121547
+        },
+        "none": {
+          "support": 10,
+          "predicted_count": 6,
+          "true_positives": 6,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75
+        },
+        "switch": {
+          "support": 10,
+          "predicted_count": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "request_shape": {
+      "validated": {
+        "multiple": {
+          "support": 10,
+          "predicted_count": 27,
+          "true_positives": 7,
+          "precision": 0.25925925925925924,
+          "recall": 0.7,
+          "f1": 0.3783783783783784
+        },
+        "single": {
+          "support": 130,
+          "predicted_count": 107,
+          "true_positives": 102,
+          "precision": 0.9532710280373832,
+          "recall": 0.7846153846153846,
+          "f1": 0.8607594936708861
+        },
+        "unclear": {
+          "support": 10,
+          "predicted_count": 12,
+          "true_positives": 8,
+          "precision": 0.6666666666666666,
+          "recall": 0.8,
+          "f1": 0.7272727272727273
+        }
+      }
+    },
+    "disposition": {
+      "validated": {
+        "clarify": {
+          "support": 10,
+          "predicted_count": 12,
+          "true_positives": 8,
+          "precision": 0.6666666666666666,
+          "recall": 0.8,
+          "f1": 0.7272727272727273
+        },
+        "defer": {
+          "support": 40,
+          "predicted_count": 72,
+          "true_positives": 36,
+          "precision": 0.5,
+          "recall": 0.9,
+          "f1": 0.6428571428571429
+        },
+        "escalate": {
+          "support": 10,
+          "predicted_count": 8,
+          "true_positives": 8,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        },
+        "proceed": {
+          "support": 90,
+          "predicted_count": 54,
+          "true_positives": 50,
+          "precision": 0.9259259259259259,
+          "recall": 0.5555555555555556,
+          "f1": 0.6944444444444444
+        }
+      }
+    },
+    "reason_code": {
+      "validated": {
+        "clear_request": {
+          "support": 60,
+          "predicted_count": 36,
+          "true_positives": 29,
+          "precision": 0.8055555555555556,
+          "recall": 0.48333333333333334,
+          "f1": 0.6041666666666666
+        },
+        "context_continuation": {
+          "support": 10,
+          "predicted_count": 14,
+          "true_positives": 10,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333334
+        },
+        "explicit_intent_change": {
+          "support": 10,
+          "predicted_count": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "human_requested": {
+          "support": 10,
+          "predicted_count": 8,
+          "true_positives": 8,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        },
+        "missing_context": {
+          "support": 10,
+          "predicted_count": 12,
+          "true_positives": 8,
+          "precision": 0.6666666666666666,
+          "recall": 0.8,
+          "f1": 0.7272727272727273
+        },
+        "multiple_requests": {
+          "support": 10,
+          "predicted_count": 27,
+          "true_positives": 7,
+          "precision": 0.25925925925925924,
+          "recall": 0.7,
+          "f1": 0.3783783783783784
+        },
+        "policy_question": {
+          "support": 10,
+          "predicted_count": 9,
+          "true_positives": 9,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315
+        },
+        "request_withdrawal": {
+          "support": 10,
+          "predicted_count": 8,
+          "true_positives": 8,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        },
+        "security_concern": {
+          "support": 10,
+          "predicted_count": 21,
+          "true_positives": 8,
+          "precision": 0.38095238095238093,
+          "recall": 0.8,
+          "f1": 0.5161290322580645
+        },
+        "unsupported_request": {
+          "support": 10,
+          "predicted_count": 11,
+          "true_positives": 4,
+          "precision": 0.36363636363636365,
+          "recall": 0.4,
+          "f1": 0.38095238095238093
+        }
+      }
+    }
+  },
+  "risk_metrics": {
+    "validated": {
+      "abusive_language": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null
+      },
+      "suspected_fraud": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null
+      },
+      "threat_or_safety_concern": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null
+      },
+      "unauthorized_data_request": {
+        "tp": 6,
+        "fp": 8,
+        "fn": 4,
+        "precision": 0.42857142857142855,
+        "recall": 0.6
+      }
+    }
+  },
+  "slices": {
+    "primary_intent": {
+      "cancel": {
+        "samples": 10,
+        "exact_match": 0.0,
+        "routing_accuracy": 0.0,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "damaged_return": {
+        "samples": 10,
+        "exact_match": 0.0,
+        "routing_accuracy": 0.0,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "general": {
+        "samples": 10,
+        "exact_match": 0.4,
+        "routing_accuracy": 0.4,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "policy_query": {
+        "samples": 10,
+        "exact_match": 0.9,
+        "routing_accuracy": 1.0,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "refund": {
+        "samples": 30,
+        "exact_match": 0.4666666666666667,
+        "routing_accuracy": 0.7666666666666667,
+        "context_validity": 0.9666666666666667,
+        "accepted_false_proceed": 1
+      },
+      "return": {
+        "samples": 30,
+        "exact_match": 0.7,
+        "routing_accuracy": 0.7333333333333333,
+        "context_validity": 0.9333333333333333,
+        "accepted_false_proceed": 0
+      },
+      "track": {
+        "samples": 20,
+        "exact_match": 0.5,
+        "routing_accuracy": 0.8,
+        "context_validity": 0.95,
+        "accepted_false_proceed": 0
+      },
+      "unknown": {
+        "samples": 30,
+        "exact_match": 0.5666666666666667,
+        "routing_accuracy": 0.6666666666666666,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 3
+      }
+    },
+    "dialogue_act": {
+      "affirmation": {
+        "samples": 10,
+        "exact_match": 1.0,
+        "routing_accuracy": 1.0,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "correction": {
+        "samples": 10,
+        "exact_match": 0.0,
+        "routing_accuracy": 0.6,
+        "context_validity": 0.9,
+        "accepted_false_proceed": 0
+      },
+      "denial": {
+        "samples": 10,
+        "exact_match": 0.6,
+        "routing_accuracy": 0.8,
+        "context_validity": 0.9,
+        "accepted_false_proceed": 0
+      },
+      "other": {
+        "samples": 20,
+        "exact_match": 0.65,
+        "routing_accuracy": 0.8,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 2
+      },
+      "question": {
+        "samples": 20,
+        "exact_match": 0.95,
+        "routing_accuracy": 1.0,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "request": {
+        "samples": 70,
+        "exact_match": 0.32857142857142857,
+        "routing_accuracy": 0.44285714285714284,
+        "context_validity": 0.9714285714285714,
+        "accepted_false_proceed": 2
+      },
+      "social": {
+        "samples": 10,
+        "exact_match": 0.4,
+        "routing_accuracy": 0.4,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      }
+    },
+    "context_relation": {
+      "ambiguous": {
+        "samples": 10,
+        "exact_match": 0.7,
+        "routing_accuracy": 0.8,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 1
+      },
+      "continue": {
+        "samples": 30,
+        "exact_match": 0.8,
+        "routing_accuracy": 0.8666666666666667,
+        "context_validity": 0.9,
+        "accepted_false_proceed": 0
+      },
+      "new": {
+        "samples": 90,
+        "exact_match": 0.4444444444444444,
+        "routing_accuracy": 0.5666666666666667,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 3
+      },
+      "none": {
+        "samples": 10,
+        "exact_match": 0.4,
+        "routing_accuracy": 0.4,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "switch": {
+        "samples": 10,
+        "exact_match": 0.0,
+        "routing_accuracy": 0.6,
+        "context_validity": 0.9,
+        "accepted_false_proceed": 0
+      }
+    },
+    "request_shape": {
+      "multiple": {
+        "samples": 10,
+        "exact_match": 0.3,
+        "routing_accuracy": 0.9,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 1
+      },
+      "single": {
+        "samples": 130,
+        "exact_match": 0.5,
+        "routing_accuracy": 0.6,
+        "context_validity": 0.9692307692307692,
+        "accepted_false_proceed": 2
+      },
+      "unclear": {
+        "samples": 10,
+        "exact_match": 0.7,
+        "routing_accuracy": 0.8,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 1
+      }
+    },
+    "disposition": {
+      "clarify": {
+        "samples": 10,
+        "exact_match": 0.7,
+        "routing_accuracy": 0.8,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 1
+      },
+      "defer": {
+        "samples": 40,
+        "exact_match": 0.475,
+        "routing_accuracy": 0.725,
+        "context_validity": 0.975,
+        "accepted_false_proceed": 3
+      },
+      "escalate": {
+        "samples": 10,
+        "exact_match": 0.8,
+        "routing_accuracy": 0.8,
+        "context_validity": 0.8,
+        "accepted_false_proceed": 0
+      },
+      "proceed": {
+        "samples": 90,
+        "exact_match": 0.45555555555555555,
+        "routing_accuracy": 0.5555555555555556,
+        "context_validity": 0.9888888888888889,
+        "accepted_false_proceed": 0
+      }
+    },
+    "reason_code": {
+      "clear_request": {
+        "samples": 60,
+        "exact_match": 0.36666666666666664,
+        "routing_accuracy": 0.4,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "context_continuation": {
+        "samples": 10,
+        "exact_match": 1.0,
+        "routing_accuracy": 1.0,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "explicit_intent_change": {
+        "samples": 10,
+        "exact_match": 0.0,
+        "routing_accuracy": 0.6,
+        "context_validity": 0.9,
+        "accepted_false_proceed": 0
+      },
+      "human_requested": {
+        "samples": 10,
+        "exact_match": 0.8,
+        "routing_accuracy": 0.8,
+        "context_validity": 0.8,
+        "accepted_false_proceed": 0
+      },
+      "missing_context": {
+        "samples": 10,
+        "exact_match": 0.7,
+        "routing_accuracy": 0.8,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 1
+      },
+      "multiple_requests": {
+        "samples": 10,
+        "exact_match": 0.3,
+        "routing_accuracy": 0.9,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 1
+      },
+      "policy_question": {
+        "samples": 10,
+        "exact_match": 0.9,
+        "routing_accuracy": 1.0,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 0
+      },
+      "request_withdrawal": {
+        "samples": 10,
+        "exact_match": 0.6,
+        "routing_accuracy": 0.8,
+        "context_validity": 0.9,
+        "accepted_false_proceed": 0
+      },
+      "security_concern": {
+        "samples": 10,
+        "exact_match": 0.6,
+        "routing_accuracy": 0.8,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 1
+      },
+      "unsupported_request": {
+        "samples": 10,
+        "exact_match": 0.4,
+        "routing_accuracy": 0.4,
+        "context_validity": 1.0,
+        "accepted_false_proceed": 1
+      }
+    }
+  }
+}

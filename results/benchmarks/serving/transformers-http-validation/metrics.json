@@ -1,0 +1,40 @@
+{
+  "samples": 150,
+  "http_success_rate": 1.0,
+  "accepted_prediction_rate": 0.9466666666666667,
+  "routing_accuracy": 0.78,
+  "exact_match": 0.6933333333333334,
+  "incorrect_forward": 18,
+  "expected_non_forward": 60,
+  "incorrect_forward_rate": 0.3,
+  "accepted_false_proceed": 18,
+  "client_latency": {
+    "mean_ms": 2394.01836783989,
+    "p50_ms": 2357.5602100027027,
+    "p95_ms": 2734.337157002301,
+    "p99_ms": 3874.967210002069,
+    "min_ms": 2070.3430359935737,
+    "max_ms": 3897.750771000574
+  },
+  "server_latency": {
+    "mean_ms": 2392.1318866666666,
+    "p50_ms": 2355.772,
+    "p95_ms": 2731.9,
+    "p99_ms": 3872.199,
+    "min_ms": 2068.254,
+    "max_ms": 3894.036
+  },
+  "generation_latency": {
+    "mean_ms": 2388.5646,
+    "p50_ms": 2351.239,
+    "p95_ms": 2722.779,
+    "p99_ms": 3869.397,
+    "min_ms": 2065.906,
+    "max_ms": 3889.766
+  },
+  "output_tokens_per_generation_second": 18.809064936601114,
+  "http_status_counts": {
+    "200": 150
+  },
+  "mean_output_tokens": 44.92666666666667
+}

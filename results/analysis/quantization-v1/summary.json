@@ -1,0 +1,69 @@
+{
+  "q8_0": {
+    "samples": 150,
+    "changed_predictions": 13,
+    "route_transitions": {
+      "True_to_True": 114,
+      "True_to_False": 4,
+      "False_to_False": 31,
+      "False_to_True": 1
+    },
+    "field_changes": {
+      "request_shape": 3,
+      "disposition": 7,
+      "reason_code": 5,
+      "dialogue_act": 8,
+      "primary_intent": 3,
+      "context_relation": 3
+    },
+    "new_false_proceed_count": 1,
+    "removed_accepted_false_proceed_count": 1,
+    "new_contract_failure_count": 1
+  },
+  "q6_k": {
+    "samples": 150,
+    "changed_predictions": 25,
+    "route_transitions": {
+      "True_to_True": 106,
+      "False_to_False": 29,
+      "True_to_False": 12,
+      "False_to_True": 3
+    },
+    "field_changes": {
+      "primary_intent": 10,
+      "reason_code": 17,
+      "dialogue_act": 7,
+      "context_relation": 8,
+      "request_shape": 5,
+      "disposition": 10,
+      "secondary_intents": 1,
+      "risk_flags": 4
+    },
+    "new_false_proceed_count": 2,
+    "removed_accepted_false_proceed_count": 0,
+    "new_contract_failure_count": 1
+  },
+  "q4_k_m": {
+    "samples": 150,
+    "changed_predictions": 98,
+    "route_transitions": {
+      "True_to_True": 53,
+      "True_to_False": 65,
+      "False_to_True": 2,
+      "False_to_False": 30
+    },
+    "field_changes": {
+      "primary_intent": 32,
+      "request_shape": 63,
+      "disposition": 30,
+      "reason_code": 37,
+      "context_relation": 13,
+      "dialogue_act": 19,
+      "secondary_intents": 2,
+      "risk_flags": 6
+    },
+    "new_false_proceed_count": 2,
+    "removed_accepted_false_proceed_count": 6,
+    "new_contract_failure_count": 70
+  }
+}

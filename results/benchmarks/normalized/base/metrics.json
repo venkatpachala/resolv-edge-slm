@@ -1,0 +1,12 @@
+{
+  "variant": "base",
+  "samples": 150,
+  "normalized_outputs": 94,
+  "json_valid": 0.6266666666666667,
+  "contract_valid": 0.04666666666666667,
+  "context_valid": 0.013333333333333334,
+  "exact_match": 0.0,
+  "route_correct": 0.013333333333333334,
+  "raw_false_proceed_count": 26,
+  "accepted_false_proceed_count": 0
+}

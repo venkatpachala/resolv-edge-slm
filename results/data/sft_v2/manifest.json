@@ -1,0 +1,48 @@
+{
+  "dataset_version": "sft_v2",
+  "prompt_version": "supervisor-sft-v1",
+  "counts": {
+    "train": 1400,
+    "validation": 150,
+    "test": 200
+  },
+  "parent_dataset": "sft_v1",
+  "parent_manifest_sha256": "8dd5c095739094a5a279f8df0c035124fab4c1b8b3d70a3ace6a9714379b8bb5",
+  "parent_train_sha256": "9f300b88fc61cc518dc863cecd177162951c753527af3211dced6df823596176",
+  "source_sha256": {
+    "a": {
+      "draft_sha256": "42722a8942df5717513a26048b5b8225676d72544a42b08c2b25d7ce558faf3f",
+      "review_sha256": "6bdec9e6ec751efd1800dbde120ac614d8bdcf76b2af78e20a88c36c0bb85861"
+    },
+    "b": {
+      "draft_sha256": "0af08124b04e7c11535efb05545851290b47afb2405d914c72ae4decd037224a",
+      "review_sha256": "68a283c4d89094b39e8a322aac3feeb4f5d9270ea3f71ec6daa821255c0e4c33"
+    }
+  },
+  "output_sha256": {
+    "train": "ade9b3d9c6f4bd6682f0e652cda5f5c450d7f8c9488f76588dfc7ebf5dcb2ea2",
+    "validation": "c1696acbe7145995869ff6cb4cfbd4fa3f9888ca214ed3e05450e4a23482ee1d",
+    "test": "352c0dce55826bca2d7ba681fb09dd19ace8d169096ec3e665cf5b716c7bbe67"
+  },
+  "targeted_annotations_sha256": "7ca8ee50736fdac0b310703386515fe4185c0982557507bc3ff9f86e1282016c",
+  "targeted_records": 400,
+  "targeted_review_status": {
+    "human_reviewed": 400
+  },
+  "targeted_draft_allowed": false,
+  "corrected_annotations": 0,
+  "review_status": {
+    "train": {
+      "human_reviewed": 800,
+      "synthetic_draft": 600
+    },
+    "validation": {
+      "synthetic_draft": 150
+    },
+    "test": {
+      "synthetic_draft": 200
+    }
+  },
+  "validation_unchanged": true,
+  "test_unchanged": true
+}

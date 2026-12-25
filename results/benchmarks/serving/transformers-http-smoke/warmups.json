@@ -1,0 +1,74 @@
+[
+  {
+    "model_run": "resolv-edge-v2-targeted",
+    "mode": "shadow",
+    "authoritative": false,
+    "accepted_prediction": true,
+    "prediction": {
+      "primary_intent": "track",
+      "secondary_intents": [],
+      "dialogue_act": "question",
+      "context_relation": "new",
+      "request_shape": "single",
+      "disposition": "proceed",
+      "risk_flags": [],
+      "reason_code": "clear_request"
+    },
+    "advisory_route": "identity_gate",
+    "input_tokens": 352,
+    "output_tokens": 44,
+    "generation_latency_ms": 2938.421,
+    "server_latency_ms": 2989.026,
+    "http_status": 200,
+    "client_latency_ms": 2995.261591997405,
+    "error": null
+  },
+  {
+    "model_run": "resolv-edge-v2-targeted",
+    "mode": "shadow",
+    "authoritative": false,
+    "accepted_prediction": true,
+    "prediction": {
+      "primary_intent": "track",
+      "secondary_intents": [],
+      "dialogue_act": "question",
+      "context_relation": "new",
+      "request_shape": "single",
+      "disposition": "proceed",
+      "risk_flags": [],
+      "reason_code": "clear_request"
+    },
+    "advisory_route": "identity_gate",
+    "input_tokens": 352,
+    "output_tokens": 44,
+    "generation_latency_ms": 2417.823,
+    "server_latency_ms": 2420.652,
+    "http_status": 200,
+    "client_latency_ms": 2424.0505449997727,
+    "error": null
+  },
+  {
+    "model_run": "resolv-edge-v2-targeted",
+    "mode": "shadow",
+    "authoritative": false,
+    "accepted_prediction": true,
+    "prediction": {
+      "primary_intent": "track",
+      "secondary_intents": [],
+      "dialogue_act": "question",
+      "context_relation": "new",
+      "request_shape": "single",
+      "disposition": "proceed",
+      "risk_flags": [],
+      "reason_code": "clear_request"
+    },
+    "advisory_route": "identity_gate",
+    "input_tokens": 352,
+    "output_tokens": 44,
+    "generation_latency_ms": 2397.93,
+    "server_latency_ms": 2400.708,
+    "http_status": 200,
+    "client_latency_ms": 2403.828369999246,
+    "error": null
+  }
+]
