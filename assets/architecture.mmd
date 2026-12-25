@@ -1,0 +1,12 @@
+flowchart LR
+    A[Reviewed public candidates and synthetic scenarios] --> B[Schema and context validation]
+    B --> C[Versioned SFT splits and hashes]
+    C --> D[Qwen2.5 1.5B NF4 plus QLoRA]
+    D --> E[Adapter validation and operational audits]
+    D --> F[Dequantize NF4 then merge adapter to BF16]
+    F --> G[GGUF BF16 / Q8 / Q6 / Q4]
+    G --> H[llama.cpp local HTTP benchmarks]
+    C --> I[GPT prompt and structured output baselines]
+    E --> J[Historical JSONs and generated tables]
+    H --> J
+    I --> J
