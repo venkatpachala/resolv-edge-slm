@@ -1,4 +1,4 @@
-> **V2 reproduction toolkit and private artifact release.** Start with [the quick-start and reproduction guide](resolv_edge/docs/reproduction.md), run `resolv-edge doctor`, and inspect `resolv-edge info` for verified private artifact access. Install `.[gguf]`, `.[adapter]`, or `.[research]` for separate runtime stacks. The historical results below are preserved; new loading smoke checks are reported separately. Artifacts remain private pending separate public-release approval. Development is authoritative in [Resolv / feat/resolv-edge](https://github.com/venkatpachala/Resolv/tree/feat/resolv-edge).
+> **V2 reproduction toolkit and public artifacts.** Start with [the quick-start and reproduction guide](resolv_edge/docs/reproduction.md), run `resolv-edge doctor`, and inspect `resolv-edge info` for verified public artifact identities. Install `.[gguf]`, `.[adapter]`, or `.[research]` for separate runtime stacks. The historical results below are preserved; new loading smoke checks are reported separately. Model and dataset downloads are public and require no Hugging Face login or token. Development is authoritative in [Resolv / feat/resolv-edge](https://github.com/venkatpachala/Resolv/tree/feat/resolv-edge).
 
 # Resolv Edge
 
@@ -12,9 +12,9 @@ Repository name: `resolv-edge-slm`. This standalone research implementation extr
 
 Start with the [external-engineer handoff](resolv_edge/docs/handoff.md), [setup guide](resolv_edge/docs/reproduction.md), and [executed qualification report](resolv_edge/docs/release-qualification.md).
 
-- Verified **private** model: [Venkatpachala/resolv-edge-v2](https://huggingface.co/Venkatpachala/resolv-edge-v2).
-- Verified **private** dataset: [Venkatpachala/resolv-edge-dataset-v2](https://huggingface.co/datasets/Venkatpachala/resolv-edge-dataset-v2).
-- Immutable revisions and access requirements are recorded in `resolv-edge info`. Access authorization is required; an arbitrary external account is not automatically entitled to download these private repositories.
+- Verified **public** model: [Venkatpachala/resolv-edge-v2](https://huggingface.co/Venkatpachala/resolv-edge-v2).
+- Verified **public** dataset: [Venkatpachala/resolv-edge-dataset-v2](https://huggingface.co/datasets/Venkatpachala/resolv-edge-dataset-v2).
+- Immutable revisions are recorded in `resolv-edge info`. Both repositories are ungated and support anonymous downloads; no account, token or manual owner grant is required. Public visibility did not change the existing revisions or artifact checksums.
 
 Install `.[gguf]` for lightweight CPU inference plus an external `llama-server`; `.[adapter]` for Transformers/PEFT/NF4; `.[research]` for research dependencies. The clean CPU workflow and 45 standalone tests pass. A separate clean GPU installation was interrupted by host disk exhaustion and remains unqualified. Native GPU smoke loading passed in the historical environment. No production-readiness claim is made.
 
@@ -22,7 +22,7 @@ Install `.[gguf]` for lightweight CPU inference plus an external `llama-server`;
 python -m pip install '.[gguf,test]'
 resolv-edge doctor
 resolv-edge info
-# Authenticate securely after access authorization; install llama.cpp as documented.
+# No Hugging Face login required; install llama.cpp as documented.
 resolv-edge download model --component gguf
 resolv-edge download dataset
 resolv-edge infer --backend gguf --message "I want to return the shoes."
@@ -164,7 +164,7 @@ Sources: the latest [NF4 reference diagnostic](results/analysis/export-fidelity/
 4. **Annotation status needs care.** Historical generators could mark generated examples as human-reviewed. This extraction fixes new generation defaults; it preserves historical manifests as evidence and does not independently certify the recorded review statuses.
 5. **Hardware and measurement limits.** Results come from one 6 GB laptop GPU, one main training seed, and sequential requests. No sustained concurrency, multi-device, thermal, confidence-interval, or production traffic study is included. Local generation and remote API latency scopes differ.
 6. **Limited merge qualification.** The direct merge-method diagnostic has three cases, and full-set export agreement is below 100%. Quantization findings apply to this task/model/export/runtime combination.
-7. **Artifact availability.** Exact reproduction requires authorized original data, annotations, and model artifacts. This repository includes scripts, manifests, and metrics; it does not distribute those raw inputs or weights. Historical package freezes are not a portable lockfile, and remote API snapshot availability can change.
+7. **Artifact availability.** The public Hugging Face release provides the V2 adapter/Q8 GGUF, V1/V2 training data and shared validation as a notice-bearing derivative. Historical original hashes are preserved, but derivative file hashes differ. Raw review records and the held-out test remain excluded. GitHub contains source, manifests and metrics rather than model binaries or raw datasets. Historical package freezes are not a portable lockfile, and remote API snapshot availability can change.
 8. **Integration scope.** Routes are advisory; the full Resolv application supplies authorization and action execution. The unfinished guardrail benchmark is excluded from this release because its policy dependency and qualification results are unavailable.
 
 ## 7. How to reproduce
@@ -240,6 +240,6 @@ All new run outputs go to ignored `artifacts/resolv-edge/`; historical published
 
 ## Provenance and paper
 
-This extraction preserves all discovered benchmark/analysis JSON files and training/export/data metadata, with source text removed from embedded per-example diagnostics. [results/provenance.json](results/provenance.json) records source and bundled hashes; [MIGRATION.md](MIGRATION.md) records source commits, module moves, fixes, and unavailable components. The original D2C checkout is unchanged.
+This extraction preserves all discovered benchmark/analysis JSON files and training/export/data metadata, with source text removed from embedded per-example diagnostics. [results/provenance.json](results/provenance.json) records source and bundled hashes; [MIGRATION.md](MIGRATION.md) records source commits, module moves, fixes, and unavailable components. D2C remains the authoritative development workspace; this repository receives reviewed research releases.
 
-[paper/](paper/README.md) is reserved for the manuscript. No publication, authorship, license, or data redistribution permission is implied. Select the repository license and confirm upstream model/data terms before public release.
+[paper/](paper/README.md) is reserved for the manuscript. Code/adapter distribution uses Apache-2.0; released data uses CDLA-Sharing-1.0, with upstream notices retained. Public availability does not imply a paper publication or establish independent annotation review.
