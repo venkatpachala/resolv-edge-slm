@@ -1,3 +1,5 @@
+> **V2 self-service reproduction release.** Start with [the quick-start and reproduction guide](resolv_edge/docs/reproduction.md), run `resolv-edge doctor`, and inspect `resolv-edge info` for verified private artifact access. Install `.[gguf]`, `.[adapter]`, or `.[research]` for separate runtime stacks. The historical results below are preserved; new loading smoke checks are reported separately. Artifacts remain private pending separate public-release approval. Development is authoritative in [Resolv / feat/resolv-edge](https://github.com/venkatpachala/Resolv/tree/feat/resolv-edge).
+
 # Resolv Edge
 
 **A QLoRA-tuned Qwen2.5-1.5B supervisor for structured ecommerce support routing, with reproducible model, export, and quantization evaluations.**
@@ -143,7 +145,7 @@ Sources: the latest [NF4 reference diagnostic](results/analysis/export-fidelity/
 5. **Hardware and measurement limits.** Results come from one 6 GB laptop GPU, one main training seed, and sequential requests. No sustained concurrency, multi-device, thermal, confidence-interval, or production traffic study is included. Local generation and remote API latency scopes differ.
 6. **Limited merge qualification.** The direct merge-method diagnostic has three cases, and full-set export agreement is below 100%. Quantization findings apply to this task/model/export/runtime combination.
 7. **Artifact availability.** Exact reproduction requires authorized original data, annotations, and model artifacts. This repository includes scripts, manifests, and metrics; it does not distribute those raw inputs or weights. Historical package freezes are not a portable lockfile, and remote API snapshot availability can change.
-8. **Integration scope.** Routes are advisory; the full Resolv application supplies authorization and action execution. An unfinished guardrail benchmark is preserved under `evaluation/experimental/`, but its policy module and results were not found and are not part of the supported implementation.
+8. **Integration scope.** Routes are advisory; the full Resolv application supplies authorization and action execution. The unfinished guardrail benchmark is excluded from this release because its policy dependency and qualification results are unavailable.
 
 ## 7. How to reproduce
 
