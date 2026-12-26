@@ -1,4 +1,4 @@
-> **V2 self-service reproduction release.** Start with [the quick-start and reproduction guide](resolv_edge/docs/reproduction.md), run `resolv-edge doctor`, and inspect `resolv-edge info` for verified private artifact access. Install `.[gguf]`, `.[adapter]`, or `.[research]` for separate runtime stacks. The historical results below are preserved; new loading smoke checks are reported separately. Artifacts remain private pending separate public-release approval. Development is authoritative in [Resolv / feat/resolv-edge](https://github.com/venkatpachala/Resolv/tree/feat/resolv-edge).
+> **V2 reproduction toolkit and private artifact release.** Start with [the quick-start and reproduction guide](resolv_edge/docs/reproduction.md), run `resolv-edge doctor`, and inspect `resolv-edge info` for verified private artifact access. Install `.[gguf]`, `.[adapter]`, or `.[research]` for separate runtime stacks. The historical results below are preserved; new loading smoke checks are reported separately. Artifacts remain private pending separate public-release approval. Development is authoritative in [Resolv / feat/resolv-edge](https://github.com/venkatpachala/Resolv/tree/feat/resolv-edge).
 
 # Resolv Edge
 
@@ -7,6 +7,26 @@
 Repository name: `resolv-edge-slm`. This standalone research implementation extracts the Edge experiment from the larger Resolv/D2C application. It includes the task contract, data preparation, training, deterministic routing, Transformers service, BF16/GGUF export, benchmark programs, and recorded results. Raw datasets and model weights are excluded.
 
 **Main result:** on the recorded 150-example validation set, the tuned NF4 model achieved **79.33% routing accuracy** versus **69.33%** for the improved GPT-4o-mini baseline with structured outputs. It also accepted **18/60 false-proceed cases**, compared with **1/60** for that GPT configuration. This is a promising task-specialization result with a material operational reliability gap.
+
+## V2 release and developer access
+
+Start with the [external-engineer handoff](resolv_edge/docs/handoff.md), [setup guide](resolv_edge/docs/reproduction.md), and [executed qualification report](resolv_edge/docs/release-qualification.md).
+
+- Verified **private** model: [Venkatpachala/resolv-edge-v2](https://huggingface.co/Venkatpachala/resolv-edge-v2).
+- Verified **private** dataset: [Venkatpachala/resolv-edge-dataset-v2](https://huggingface.co/datasets/Venkatpachala/resolv-edge-dataset-v2).
+- Immutable revisions and access requirements are recorded in `resolv-edge info`. Access authorization is required; an arbitrary external account is not automatically entitled to download these private repositories.
+
+Install `.[gguf]` for lightweight CPU inference plus an external `llama-server`; `.[adapter]` for Transformers/PEFT/NF4; `.[research]` for research dependencies. The clean CPU workflow and 45 standalone tests pass. A separate clean GPU installation was interrupted by host disk exhaustion and remains unqualified. Native GPU smoke loading passed in the historical environment. No production-readiness claim is made.
+
+```bash
+python -m pip install '.[gguf,test]'
+resolv-edge doctor
+resolv-edge info
+# Authenticate securely after access authorization; install llama.cpp as documented.
+resolv-edge download model --component gguf
+resolv-edge download dataset
+resolv-edge infer --backend gguf --message "I want to return the shoes."
+```
 
 ## 1. Problem statement
 
