@@ -25,3 +25,10 @@ data/*.csv
 *.sqlite
 *.sqlite-*
 *.db
+
+.codex/
+.tracey/
+.vscode/
+.idea/
+*.code-workspace
+*.tmp
