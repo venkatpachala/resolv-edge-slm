@@ -128,7 +128,9 @@
     "source-tests.log": "d97fa6fc65696cf4098cd195535affa6a678dcc195fcac8f987fddbe440666bb",
     "combined-tests.log": "a9c8c2157e1f2e8464aaa7eabe33b26beeccda1ae387a9c9e19230b83d2853a6",
     "clean-oracle.log": "2bbe6816534cc9322c5c09f99109e7d89f4e52011742590e7613165fd824accb",
-    "v2-inference.log": "8922bd943fab748e56651fc445642c938dd1747f91d6d77efa3b3d681d7c0ffa"
+    "v2-inference.log": "8922bd943fab748e56651fc445642c938dd1747f91d6d77efa3b3d681d7c0ffa",
+    "final-tests.log": "d26494c7354fe573554958981fe957c2c5c8ba1b9b9b6d5de3eda2b4425ff110",
+    "minimal-run.log": "f654665e6f0aa7965e18715296e920063e75b8b064dd88d2a87a0642dd6ced24"
   },
   "limitations": [
     "Native Windows execution not run in this publication",
@@ -149,5 +151,16 @@
       "gated": false
     },
     "model_gguf_anonymous_head": "PASS; body not downloaded"
+  },
+  "wheel_install": {
+    "python": "3.12.16",
+    "oracle_only_extra": "PASS",
+    "isolated_working_directory": "outside both source repositories",
+    "no_credentials_environment": true,
+    "oracle_strict_passes": 9,
+    "model_calls": 0,
+    "torch_installed": false,
+    "fastapi_installed": false,
+    "model_weights_required": false
   }
 }

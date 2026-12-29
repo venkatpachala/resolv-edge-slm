@@ -12,6 +12,7 @@ Executed on 2026-12-29. [Machine-readable evidence](qualification.json) records 
 | Metrics, reporting and CLI | **37 passed** |
 | Original evidence regrading and runtime parity | **20 passed**: two complete artifact/regrading checks plus 18 per-case execution comparisons |
 | Historical verification | **77 original JSON artifacts** verified; generated tables unchanged after moving the historical report |
+| Built wheel outside either source checkout | Minimal extra only, seven small packages, no credentials environment: console discovery, 9/9 oracle, byte verification PASS |
 | Minimal Python 3.12 oracle installation | `.[edgebench]` only; console discovery, nine oracle strict passes, zero model calls and one mock tool call |
 | Original oracle and V2 artifacts | Original payload checksums and distribution identities verified; originals unchanged |
 | Fresh actual V2 Q8 CPU inference | **5/9 strict passes**, four expected development failures, accepted 9, rejected 0, runtime errors 0; one useful execution, two unexpected mock executions, three tool calls |
@@ -39,3 +40,5 @@ The actual inference runner returns 1 when strict cases fail. This is expected r
 - The V3 dataset-development scripts remain local/excluded; semantic annotation, near-duplicate, leakage and token-length qualification are incomplete.
 
 The CI workflow runs unit/integration tests, historical verification, oracle execution and artifact integrity without model downloads. Hosted CI status is recorded on the release PR; local results are not presented as hosted success before checks finish.
+
+The final repeated combined run passed **248 tests** with 469 warnings in 16.27 seconds. Final Actionlint and relative-link checks passed. Gitleaks passed on the complete destination publication commit range and the new source research commit range. The publication preserves all unrelated owner files byte-for-byte and changes no historical result file outside the new EdgeBench directory.

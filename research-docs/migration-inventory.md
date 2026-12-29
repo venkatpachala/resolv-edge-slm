@@ -92,3 +92,5 @@ New research adapters (`execution/database.py`, `memory.py`, `infrastructure.py`
 - `runner.py`, `environment.py`: SQLAlchemy plus the extracted execution profile and synthetic memory/capability adapters.
 - `cli.py`: discovery and byte verification use the standard library; running imports the lightweight execution group.
 - `v2_benchmark.py`: optional local GGUF inference using the existing V2 runtime and external llama-server; never requires Torch.
+
+A later untracked `edgebench/references.p` file appeared during the audit. It is outside the Python/module allowlist, was not migrated or altered, and remains local owner work.
