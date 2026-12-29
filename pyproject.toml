@@ -12,6 +12,7 @@ license = {file = "LICENSE"}
 
 [project.scripts]
 resolv-edge = "resolv_edge.cli:main"
+edgebench = "resolv_edge.edgebench.cli:main"
 
 [project.optional-dependencies]
 edgebench = ["sqlalchemy>=2.0,<3"]
