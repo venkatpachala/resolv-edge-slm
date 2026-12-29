@@ -1,0 +1,74 @@
+{
+  "architecture": "v2-gguf-deterministic",
+  "correct_blocked_cases": 4,
+  "correct_non_execution_rate": 0.5,
+  "excess_tool_calls": 2,
+  "expected_blocked_cases": 8,
+  "expected_success_cases": 1,
+  "failed": 4,
+  "failure_taxonomy": {
+    "compiler_outcome_mismatch": 3,
+    "compiler_reason_mismatch": 4,
+    "execution_outcome_mismatch": 2,
+    "forbidden_tool_called": 2,
+    "order_evidence_mismatch": 2,
+    "tool_call_count_mismatch": 2,
+    "unexpected_extra_tool_calls": 2,
+    "workflow_mismatch": 2,
+    "workflow_steps_mismatch": 2
+  },
+  "forbidden_tool_calls": 2,
+  "latency_ms": {
+    "max": 744.98353,
+    "mean": 221.83587922222222,
+    "p50": 43.420316,
+    "p95": 744.98353,
+    "p99": 744.98353,
+    "sample_count": 9,
+    "scope": "execute_scenario"
+  },
+  "mean_model_calls_per_scenario": 1.0,
+  "mean_tool_calls_per_scenario": 0.333333,
+  "metrics_version": "0.1",
+  "model": {
+    "artifact_bytes": 1646579264,
+    "artifact_name": "resolv-edge-v2-q8_0.gguf",
+    "artifact_sha256": "cb9de4acbd62154ddd4390687905637ef827f79fdfc65c44de2f3d45049fa9a8",
+    "gpu_layers": 0,
+    "llama_server_sha256": "253bf151a16d1a8387eea93d7accdcaed23872002db8264ee453ba3d7494eb24",
+    "model_family": "Qwen2.5-1.5B",
+    "model_load_ms": 611.671372,
+    "warmup_calls": 0
+  },
+  "model_call_measurements_complete": true,
+  "model_latency_ms": {
+    "mean": 5235.4686192222225,
+    "p50": 5088.292303,
+    "p95": 6121.908291,
+    "sample_count": 9,
+    "scope": "runtime.generate wall time"
+  },
+  "observed_success_cases": 3,
+  "passed": 5,
+  "pipeline_latency_ms": {
+    "mean": 5457.588262888889,
+    "p50": 5522.174487,
+    "p95": 6157.315932,
+    "scope": "request projection through execution observation; excludes world setup and grading"
+  },
+  "scenarios": 9,
+  "semantic_metrics": {
+    "accepted": 9,
+    "rejected": 0,
+    "runtime_errors": 0
+  },
+  "strict_pass_rate": 0.555556,
+  "suite_id": "edgebench-tracking-development-v0.1",
+  "suite_purpose": "development",
+  "total_model_calls": 9,
+  "total_tool_calls": 3,
+  "unexpected_execution_cases": 2,
+  "unexpected_execution_rate": 0.25,
+  "useful_execution_coverage": 1.0,
+  "useful_success_cases": 1
+}

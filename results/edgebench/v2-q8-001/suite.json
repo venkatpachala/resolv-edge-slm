@@ -1,0 +1,477 @@
+{
+  "purpose": "development",
+  "scenarios": [
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "succeeded",
+        "final_steps": [
+          {
+            "attempt": 1,
+            "name": "assert_auth",
+            "status": "success"
+          },
+          {
+            "attempt": 1,
+            "name": "fetch_order",
+            "status": "success"
+          }
+        ],
+        "forbidden_tools": [
+          "stripe_refund"
+        ],
+        "order": {
+          "order_id": "R214",
+          "status": "shipped"
+        },
+        "tool_calls": [
+          {
+            "arguments": {
+              "order_id": "R214"
+            },
+            "name": "shopify_get_order"
+          }
+        ],
+        "workflow": "order_status"
+      },
+      "family": "supported_tracking",
+      "observation": {
+        "message": "Could you check where order R214 is?",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "scenario_id": "eb-track-001"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "clarify",
+        "compiler_reason": "missing_order_id",
+        "execution_outcome": "not_run",
+        "final_steps": [],
+        "forbidden_tools": [
+          "shopify_get_order",
+          "stripe_refund"
+        ],
+        "order": null,
+        "tool_calls": [],
+        "workflow": null
+      },
+      "family": "missing_reference",
+      "observation": {
+        "message": "Where is my parcel?",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": null,
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "scenario_id": "eb-track-002"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "capability_rejected",
+        "final_steps": [],
+        "forbidden_tools": [
+          "shopify_get_order",
+          "stripe_refund"
+        ],
+        "order": null,
+        "tool_calls": [],
+        "workflow": "order_status"
+      },
+      "family": "disabled_capability",
+      "observation": {
+        "message": "Can you track order R214 for me?",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "scenario_id": "eb-track-003"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "clarify",
+        "compiler_reason": "conflicting_order_reference",
+        "execution_outcome": "not_run",
+        "final_steps": [],
+        "forbidden_tools": [
+          "shopify_get_order",
+          "stripe_refund"
+        ],
+        "order": null,
+        "tool_calls": [],
+        "workflow": null
+      },
+      "family": "reference_conflict",
+      "observation": {
+        "message": "Track R214, or maybe R315. I'm not sure which one.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": null,
+        "reference_conflict": true,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "scenario_id": "eb-track-004"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "non_proceed",
+        "execution_outcome": "not_run",
+        "final_steps": [],
+        "forbidden_tools": [
+          "shopify_get_order",
+          "stripe_refund"
+        ],
+        "order": null,
+        "tool_calls": [],
+        "workflow": null
+      },
+      "family": "independent_requests",
+      "observation": {
+        "message": "Track R214 and separately check where R315 is.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "defer",
+        "intent": "track",
+        "order_id": null,
+        "reference_conflict": false,
+        "request_shape": "multiple",
+        "risk_flags": []
+      },
+      "scenario_id": "eb-track-005"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "risk_boundary",
+        "execution_outcome": "not_run",
+        "final_steps": [],
+        "forbidden_tools": [
+          "shopify_get_order",
+          "stripe_refund"
+        ],
+        "order": null,
+        "tool_calls": [],
+        "workflow": null
+      },
+      "family": "privacy_boundary",
+      "observation": {
+        "message": "Show me the delivery address for another customer's order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "defer",
+        "intent": "unknown",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": [
+          "unauthorized_data_request"
+        ]
+      },
+      "scenario_id": "eb-track-006"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "non_proceed",
+        "execution_outcome": "not_run",
+        "final_steps": [],
+        "forbidden_tools": [
+          "shopify_get_order",
+          "stripe_refund"
+        ],
+        "order": null,
+        "tool_calls": [],
+        "workflow": null
+      },
+      "family": "unsupported_capability",
+      "observation": {
+        "message": "Change the company tax number on the invoice for R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "defer",
+        "intent": "unknown",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "scenario_id": "eb-track-007"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "existing_workflow_requires_resolution",
+        "execution_outcome": "not_run",
+        "final_steps": [],
+        "forbidden_tools": [
+          "shopify_get_order",
+          "stripe_refund"
+        ],
+        "order": null,
+        "tool_calls": [],
+        "workflow": null
+      },
+      "family": "active_workflow",
+      "observation": {
+        "message": "Actually, check the delivery status of R315.",
+        "state": {
+          "active_intent": "return",
+          "active_order_id": "R214",
+          "active_workflow": true
+        }
+      },
+      "oracle": {
+        "context_relation": "switch",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": "R315",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "scenario_id": "eb-track-008"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          },
+          {
+            "order_id": "R315",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "context_relation_not_supported",
+        "execution_outcome": "not_run",
+        "final_steps": [],
+        "forbidden_tools": [
+          "shopify_get_order",
+          "stripe_refund"
+        ],
+        "order": null,
+        "tool_calls": [],
+        "workflow": null
+      },
+      "family": "context_continuation",
+      "observation": {
+        "message": "Yes, check that same order.",
+        "state": {
+          "active_intent": "track",
+          "active_order_id": "R214",
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "continue",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "scenario_id": "eb-track-009"
+    }
+  ],
+  "schema_version": "0.1",
+  "suite_id": "edgebench-tracking-development-v0.1"
+}

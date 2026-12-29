@@ -17,3 +17,11 @@ vendor/
 *.bin
 *.jsonl
 data/*.csv
+
+# Reviewed synthetic EdgeBench evidence only
+!results/edgebench/oracle-001/predictions.jsonl
+!results/edgebench/v2-q8-001/predictions.jsonl
+*.log
+*.sqlite
+*.sqlite-*
+*.db
