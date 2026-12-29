@@ -93,7 +93,7 @@ def outputs():
         sections[name] = table(headers, rows)
         generated[RESULTS / "tables" / f"{name}.md"] = sections[name]
         generated[RESULTS / "tables" / f"{name}.csv"] = csv_table(headers, rows)
-    readme = ROOT / "README.md"
+    readme = ROOT / "research-docs" / "historical-v2.md"
     content = readme.read_text(encoding="utf-8")
     for name, rendered in sections.items():
         start = f"<!-- BEGIN GENERATED {name} -->"

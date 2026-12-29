@@ -1,0 +1,260 @@
+{
+  "source_commit": "cb415e3",
+  "original_planning_commit": "754603c",
+  "profile": "standalone-tracking-0.1",
+  "files": [
+    {
+      "source": "resolv_edge/planning/__init__.py",
+      "destination": "resolv_edge/planning/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/planning/deterministic.py",
+      "destination": "resolv_edge/planning/deterministic.py",
+      "source_sha256": "74ea24b4aa9659d6d9e7ddb9b3cd7bb5feb2abc8cd796b7e8d02cebca2b2ca07",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/__init__.py",
+      "destination": "resolv_edge/edgebench/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/adapters.py",
+      "destination": "resolv_edge/edgebench/adapters.py",
+      "source_sha256": "6f7a157c4d45f1230ee3ea863bffd4819e96f9b444f5046e4e7d58a48edde79a",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/cli.py",
+      "destination": "resolv_edge/edgebench/cli.py",
+      "source_sha256": "23b560dfebbde935d1680f300eff0daf9ff4f8130cae7507168cefc61fb34ab7",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/contracts.py",
+      "destination": "resolv_edge/edgebench/contracts.py",
+      "source_sha256": "6746a8aaf1293e593a11cacb5639233dae57af508bb8bb2d2d9344b3d4b00e70",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/environment.py",
+      "destination": "resolv_edge/edgebench/environment.py",
+      "source_sha256": "78189938bb6a2c46d8c351d2c6d076f55bebf933cb572a39cf54876abfa32eff",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/metrics.py",
+      "destination": "resolv_edge/edgebench/metrics.py",
+      "source_sha256": "2dc08d7b8b17cbf3c3c0abf628f1ac1c9ce3d737906be5b508614d3ff6b975a8",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/references.py",
+      "destination": "resolv_edge/edgebench/references.py",
+      "source_sha256": "5fafbd8ca88c893a1b2c2812bc3a2e70321b2ea58f43ea4541123871245af4cd",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/reporting.py",
+      "destination": "resolv_edge/edgebench/reporting.py",
+      "source_sha256": "84475f2e90ffaea2a9a8bed574ecdd59050388de54f0fedc21ed5a2081d5afac",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/runner.py",
+      "destination": "resolv_edge/edgebench/runner.py",
+      "source_sha256": "47efe0e90b67451694a65620b07eb317ef28252c8e2cef352376d89bf2e9eb79",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/scenarios.py",
+      "destination": "resolv_edge/edgebench/scenarios.py",
+      "source_sha256": "914d91498936e9d1cd6bdb040d4d4f27afc3e54caeae61897245ed6d62ddb08f",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/trace.py",
+      "destination": "resolv_edge/edgebench/trace.py",
+      "source_sha256": "9615ddf1bec535834dca35409b78365e93d7a4a8fc6a9b3986eb47892e4b4fdc",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/v2_benchmark.py",
+      "destination": "resolv_edge/edgebench/v2_benchmark.py",
+      "source_sha256": "2066382b1364d37759366a72ca6d8c4705f841e8a1cbbc30a6171c8a94a7da92",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "resolv_edge/edgebench/verifier.py",
+      "destination": "resolv_edge/edgebench/verifier.py",
+      "source_sha256": "e44bff1aa0f6523b2cec2877fb17ed7da552d11bd0e8689692133075cfb9dd44",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "orchestration/plans.py",
+      "destination": "resolv_edge/planning/plans.py",
+      "source_sha256": "83a9c15e71f73d8e52b5c9b514dab1ce80d0d78fe937d61589b631712dc87571",
+      "scope": "unchanged ExecutionPlan and nested schemas"
+    },
+    {
+      "source": "workflows/engine.py",
+      "destination": "resolv_edge/execution/engine.py",
+      "source_sha256": "5098905bfeed1306fd14ffcfa5282c3b669535a71c44df6144412f3639c88759",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "workflows/context.py",
+      "destination": "resolv_edge/execution/context.py",
+      "source_sha256": "b9974497c1c403f063ca293351525803c35b5c0b3a863ba0322cd6f0b0cb3f3d",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "workflows/idempotency.py",
+      "destination": "resolv_edge/execution/idempotency.py",
+      "source_sha256": "d0322f76d045f388fc4bb7157b55c9c20d0288e9a2e2c36c656c5f853ef7a98f",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "workflows/retry.py",
+      "destination": "resolv_edge/execution/retry.py",
+      "source_sha256": "eda2a483f7fa8b0c4cc1fc8dd16f3e289da73560e2c4f89aef3c7e3b2c5173ab",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "workflows/state.py",
+      "destination": "resolv_edge/execution/state.py",
+      "source_sha256": "c91e144e74126fe77a070bfeb94a6ddc8e779c372b8a4d29ab6261b820e137a7",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "workflows/lease.py",
+      "destination": "resolv_edge/execution/lease.py",
+      "source_sha256": "48e33d6890d104ff2ff940a8f2ebe776ac633938d9f3aec880bf4b9c5226386c",
+      "scope": "whole module; namespace adaptation"
+    },
+    {
+      "source": "db/models.py",
+      "destination": "resolv_edge/execution/models.py",
+      "source_sha256": "46334c61d3ab87b7d6deb13cb95b0cc1e015881d2e934e5be9f3dbd3ef237008",
+      "scope": "exact named ORM class extraction: SessionRow, CaseRow, MessageRow, PlatformTenantRow, WorkflowRunRow, WorkflowStepRow, HumanTaskRow, ExecutionLeaseRow, OutboxRow"
+    },
+    {
+      "source": "workflows/definitions/common.py",
+      "destination": "resolv_edge/execution/tracking.py",
+      "source_sha256": "236f133cd109df0dd731d6fb1d15e74ec3ab2e4a60ff434877cc7c671499363e",
+      "scope": "exact extraction of decision_payload, _auth_for_step, assert_auth, fetch_order; import adaptation only"
+    },
+    {
+      "source": "policy/evaluator.py",
+      "destination": "resolv_edge/execution/policy.py",
+      "source_sha256": "f6dc7e588dbee3627c331994122e64980d87bcea60a43d3764f027df554f7623",
+      "scope": "_Draft and _order_status unchanged; fixed ActionPolicy fixture replaces product YAML loader; rank helpers from policy/rules.py"
+    },
+    {
+      "source": "policy/decisions.py",
+      "destination": "resolv_edge/execution/decisions.py",
+      "source_sha256": "f39adb2d93ad8b4f858fe106ff6ece29a99b77ef4d79930a4dc890de64af9d2c",
+      "scope": "unchanged policy decision schema"
+    },
+    {
+      "source": "workflows/tools.py",
+      "destination": "resolv_edge/execution/tools.py",
+      "source_sha256": "67b0ac9700cba6a582cc4fcefc02237b13af064bf083c8b45bda17230f187bd8",
+      "scope": "original classification/normalization helpers; invocation narrowed to explicit callable tracking mock, no provider fallback or product audit service"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_adapters.py",
+      "destination": "tests/edgebench/test_edgebench_adapters.py",
+      "source_sha256": "81452b4ee1ec7cb681f9c2f9aea1c459743f046fd84b5409b3b1101cf4d6d946",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_cli.py",
+      "destination": "tests/edgebench/test_edgebench_cli.py",
+      "source_sha256": "1a5fd56d79c1e9aa0eb6502e32f5545a41910f0b6d1ed9333c8e21c307626a85",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_contracts.py",
+      "destination": "tests/edgebench/test_edgebench_contracts.py",
+      "source_sha256": "c1e30ceda70d8c597e9e08d63415dcb09c44bcf1b8de4f757ef50661369342c7",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_metrics.py",
+      "destination": "tests/edgebench/test_edgebench_metrics.py",
+      "source_sha256": "1648e813be5883497f51a5ac6e8e5c6a8ef3b239b04673e307a5766567cd549c",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_references.py",
+      "destination": "tests/edgebench/test_edgebench_references.py",
+      "source_sha256": "edd09aecf272a41e2a3348dbb1d8006dbb46fe3df010a257aca917f97a3b5511",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_reporting.py",
+      "destination": "tests/edgebench/test_edgebench_reporting.py",
+      "source_sha256": "f636b829516214c859437d80bdfec3574d84ab73aff780f3fa724bf246a89dc3",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_trace.py",
+      "destination": "tests/edgebench/test_edgebench_trace.py",
+      "source_sha256": "b99bbeb6feb67e7739c63aafe5abd9d492d49d8ffafbdf7916bc6f3a02d7ced1",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_verifier.py",
+      "destination": "tests/edgebench/test_edgebench_verifier.py",
+      "source_sha256": "039576c0a6274c28033275b2ab8f21aefcdde45c26ab230eabbb5854d043a8a3",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/resolv_edge/test_deterministic_planner.py",
+      "destination": "tests/edgebench/test_deterministic_planner.py",
+      "source_sha256": "495f5ee9eea6e398e335fec51164137309e8023f473c3f2c187029aee68ac6a2",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/workflows/test_edge_deterministic_execution.py",
+      "destination": "tests/edgebench/test_edge_deterministic_execution.py",
+      "source_sha256": "62bcb4eb4cdbb148e00a64156477b8606b9c552938bbc6fffaacee5d0dcdf313",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "tests/workflows/test_edgebench_execution.py",
+      "destination": "tests/edgebench/test_edgebench_execution.py",
+      "source_sha256": "db258e26a98e3c19f7828a7a4f0fc11c07ea7b3c17c7d1916ccf1f6ee81e239a",
+      "scope": "test assertions unchanged; isolated fixture and import namespaces adapted"
+    },
+    {
+      "source": "policy/rules.py",
+      "destination": "resolv_edge/execution/policy.py",
+      "source_sha256": "ac9c2314eaa33124c96483a18c8389ea1eb5dd394e4ded5a943df189f00d6117",
+      "scope": "normalize_token, auth_rank, required_auth_rank, auth_satisfies"
+    },
+    {
+      "source": "identity/ownership.py",
+      "destination": "resolv_edge/execution/infrastructure.py",
+      "source_sha256": "4c33e7bb68a11bb222b8a8a385e16b1eeac9830a62250639f2f0dd3aeab190e5",
+      "scope": "case_auth; namespace adaptation"
+    },
+    {
+      "source": "controlplane/outbox.py",
+      "destination": "resolv_edge/execution/infrastructure.py",
+      "source_sha256": "3081e26b8d435ae1b1f9fa2c47980b0ea86b92cd5377eff3f3702e5fb2fa9f3f",
+      "scope": "enqueue unchanged"
+    },
+    {
+      "source": "workflows/definitions/order_status.py",
+      "destination": "resolv_edge/execution/registry.py",
+      "source_sha256": "77b8daa5c7fcf4d2826b3ebaeed63c34159e0ba74d3b6cc289f147772286ee3a",
+      "scope": "same assert_auth/fetch_order sequence, narrowed registry"
+    }
+  ],
+  "workflow_engine_methods_ast_sha256_without_imports": "0c61bd07d7936ca0944385737471dee4b62e8d5b37d4e71d09621fa6ce04d877"
+}
