@@ -1,0 +1,24 @@
+{
+  "distribution_version": "1",
+  "source_experiment": "oracle-001",
+  "original_files_unchanged": true,
+  "review": "Nine hand-authored synthetic development scenarios and model outputs reviewed; no customer or held-out records, credentials or filesystem paths found",
+  "artifacts": {
+    "manifest.json": {
+      "sha256": "98c373d139c60370e1de7b4124f8f6a207ed55b079e80284461b60d7b8847ff5",
+      "bytes": 2145
+    },
+    "metrics.json": {
+      "sha256": "eae0b6d4b474f217b71524af4c61229ddd4dc707d76119b10c6d421746f769b8",
+      "bytes": 988
+    },
+    "predictions.jsonl": {
+      "sha256": "d163dbed51f8b927f5c6d54f318631d1b4b4fe15b85a061be94dbb9a8df343c7",
+      "bytes": 5066
+    },
+    "suite.json": {
+      "sha256": "e056702ce56c658fa295854ac133c8c1b68e0110c92e818560ae2dd9de656cc2",
+      "bytes": 12046
+    }
+  }
+}

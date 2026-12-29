@@ -1,0 +1,24 @@
+{
+  "distribution_version": "1",
+  "source_experiment": "v2-q8-001",
+  "original_files_unchanged": true,
+  "review": "Nine hand-authored synthetic development scenarios and model outputs reviewed; no customer or held-out records, credentials or filesystem paths found",
+  "artifacts": {
+    "manifest.json": {
+      "sha256": "491f734de2d393714f8aa2f450699c70d491f6609ca03777bdf2cb16acf99a17",
+      "bytes": 2415
+    },
+    "metrics.json": {
+      "sha256": "1410ed4ec703ac3de5f3600c838d41297773b7133278602a939509a7704231ff",
+      "bytes": 2180
+    },
+    "predictions.jsonl": {
+      "sha256": "57ef48462ea4e37502777865af0e460c22db512bb6f725b35291895dde3e479c",
+      "bytes": 21342
+    },
+    "suite.json": {
+      "sha256": "e056702ce56c658fa295854ac133c8c1b68e0110c92e818560ae2dd9de656cc2",
+      "bytes": 12046
+    }
+  }
+}

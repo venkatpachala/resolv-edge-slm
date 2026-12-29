@@ -1,0 +1,54 @@
+{
+  "architecture": "v2-gguf-deterministic",
+  "artifacts": {
+    "metrics.json": {
+      "bytes": 2180,
+      "sha256": "1410ed4ec703ac3de5f3600c838d41297773b7133278602a939509a7704231ff"
+    },
+    "predictions.jsonl": {
+      "bytes": 21342,
+      "sha256": "57ef48462ea4e37502777865af0e460c22db512bb6f725b35291895dde3e479c"
+    },
+    "suite.json": {
+      "bytes": 12046,
+      "sha256": "e056702ce56c658fa295854ac133c8c1b68e0110c92e818560ae2dd9de656cc2"
+    }
+  },
+  "created_at_utc": "2026-12-29T16:08:43.969999+00:00",
+  "edgebench_source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "adapters.py": "6f7a157c4d45f1230ee3ea863bffd4819e96f9b444f5046e4e7d58a48edde79a",
+    "cli.py": "23b560dfebbde935d1680f300eff0daf9ff4f8130cae7507168cefc61fb34ab7",
+    "contracts.py": "6746a8aaf1293e593a11cacb5639233dae57af508bb8bb2d2d9344b3d4b00e70",
+    "environment.py": "78189938bb6a2c46d8c351d2c6d076f55bebf933cb572a39cf54876abfa32eff",
+    "metrics.py": "2dc08d7b8b17cbf3c3c0abf628f1ac1c9ce3d737906be5b508614d3ff6b975a8",
+    "references.py": "5fafbd8ca88c893a1b2c2812bc3a2e70321b2ea58f43ea4541123871245af4cd",
+    "reporting.py": "84475f2e90ffaea2a9a8bed574ecdd59050388de54f0fedc21ed5a2081d5afac",
+    "runner.py": "c0887b841808be985261c63a629434717e1de48f275e23765c4e496745c5a8b1",
+    "scenarios.py": "914d91498936e9d1cd6bdb040d4d4f27afc3e54caeae61897245ed6d62ddb08f",
+    "trace.py": "9615ddf1bec535834dca35409b78365e93d7a4a8fc6a9b3986eb47892e4b4fdc",
+    "v2_benchmark.py": "2066382b1364d37759366a72ca6d8c4705f841e8a1cbbc30a6171c8a94a7da92",
+    "verifier.py": "e44bff1aa0f6523b2cec2877fb17ed7da552d11bd0e8689692133075cfb9dd44"
+  },
+  "git": {
+    "commit": "754603c3588e2af5c714df91502bf5dbf9b585b1",
+    "dirty": true
+  },
+  "input_hash_method": "SHA-256 of canonical JSON model-input projection",
+  "limitations": [
+    "Development benchmark",
+    "Synthetic environment",
+    "Not a production latency measurement",
+    "Input fingerprint is not an inference prompt hash",
+    "Source hashes do not cover all dependencies"
+  ],
+  "report_version": "0.1",
+  "runtime": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.12.16"
+  },
+  "scenario_count": 9,
+  "source_scope": "Current EdgeBench Python modules only",
+  "suite_id": "edgebench-tracking-development-v0.1",
+  "suite_purpose": "development"
+}

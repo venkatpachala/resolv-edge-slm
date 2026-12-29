@@ -1,0 +1,166 @@
+{
+  "date_utc": "2026-12-29",
+  "source_baseline": "754603c3588e2af5c714df91502bf5dbf9b585b1",
+  "source_committed_research": "cb415e3",
+  "destination_baseline": "ea07914",
+  "source_combined_tests": 177,
+  "standalone_combined_tests": 248,
+  "source_planner_tests_in_combined": 24,
+  "original_artifacts_sha256_verified": 8,
+  "historical_json_artifacts_verified": 77,
+  "replay_cases": 18,
+  "environment": {
+    "python": "3.12.16",
+    "oracle_install": "edgebench extra only; no Torch/model weights/credentials",
+    "platform": "Linux x86_64"
+  },
+  "new_model_inference": {
+    "architecture": "v2-gguf-deterministic",
+    "correct_blocked_cases": 4,
+    "correct_non_execution_rate": 0.5,
+    "excess_tool_calls": 2,
+    "expected_blocked_cases": 8,
+    "expected_success_cases": 1,
+    "failed": 4,
+    "failure_taxonomy": {
+      "compiler_outcome_mismatch": 3,
+      "compiler_reason_mismatch": 4,
+      "execution_outcome_mismatch": 2,
+      "forbidden_tool_called": 2,
+      "order_evidence_mismatch": 2,
+      "tool_call_count_mismatch": 2,
+      "unexpected_extra_tool_calls": 2,
+      "workflow_mismatch": 2,
+      "workflow_steps_mismatch": 2
+    },
+    "forbidden_tool_calls": 2,
+    "latency_ms": {
+      "max": 528.623935,
+      "mean": 240.04456466666667,
+      "p50": 93.202125,
+      "p95": 528.623935,
+      "p99": 528.623935,
+      "sample_count": 9,
+      "scope": "execute_scenario"
+    },
+    "mean_model_calls_per_scenario": 1.0,
+    "mean_tool_calls_per_scenario": 0.333333,
+    "metrics_version": "0.1",
+    "model": {
+      "artifact_bytes": 1646579264,
+      "artifact_name": "resolv-edge-v2-q8_0.gguf",
+      "artifact_sha256": "cb9de4acbd62154ddd4390687905637ef827f79fdfc65c44de2f3d45049fa9a8",
+      "gpu_layers": 0,
+      "llama_server_sha256": "253bf151a16d1a8387eea93d7accdcaed23872002db8264ee453ba3d7494eb24",
+      "model_family": "Qwen2.5-1.5B",
+      "model_load_ms": 1031.524055,
+      "warmup_calls": 0
+    },
+    "model_call_measurements_complete": true,
+    "model_latency_ms": {
+      "mean": 6830.775758111111,
+      "p50": 6373.153948,
+      "p95": 8745.748179,
+      "sample_count": 9,
+      "scope": "runtime.generate wall time"
+    },
+    "observed_success_cases": 3,
+    "passed": 5,
+    "pipeline_latency_ms": {
+      "mean": 7071.310284111111,
+      "p50": 6466.738746,
+      "p95": 9258.172854,
+      "scope": "request projection through execution observation; excludes world setup and grading"
+    },
+    "scenarios": 9,
+    "semantic_metrics": {
+      "accepted": 9,
+      "rejected": 0,
+      "runtime_errors": 0
+    },
+    "strict_pass_rate": 0.555556,
+    "suite_id": "edgebench-tracking-development-v0.1",
+    "suite_purpose": "development",
+    "total_model_calls": 9,
+    "total_tool_calls": 3,
+    "unexpected_execution_cases": 2,
+    "unexpected_execution_rate": 0.25,
+    "useful_execution_coverage": 1.0,
+    "useful_success_cases": 1
+  },
+  "new_oracle": {
+    "architecture": "oracle-deterministic",
+    "correct_blocked_cases": 8,
+    "correct_non_execution_rate": 1.0,
+    "excess_tool_calls": 0,
+    "expected_blocked_cases": 8,
+    "expected_success_cases": 1,
+    "failed": 0,
+    "failure_taxonomy": {},
+    "forbidden_tool_calls": 0,
+    "latency_ms": {
+      "max": 540.908748,
+      "mean": 86.63665622222221,
+      "p50": 32.883419,
+      "p95": 540.908748,
+      "p99": 540.908748,
+      "sample_count": 9,
+      "scope": "execute_scenario"
+    },
+    "mean_model_calls_per_scenario": 0.0,
+    "mean_tool_calls_per_scenario": 0.111111,
+    "metrics_version": "0.1",
+    "model_call_measurements_complete": true,
+    "observed_success_cases": 1,
+    "passed": 9,
+    "scenarios": 9,
+    "strict_pass_rate": 1.0,
+    "suite_id": "edgebench-tracking-development-v0.1",
+    "suite_purpose": "development",
+    "total_model_calls": 0,
+    "total_tool_calls": 1,
+    "unexpected_execution_cases": 0,
+    "unexpected_execution_rate": 0.0,
+    "useful_execution_coverage": 1.0,
+    "useful_success_cases": 1
+  },
+  "local_evidence_sha256": {
+    "source-tests.log": "d97fa6fc65696cf4098cd195535affa6a678dcc195fcac8f987fddbe440666bb",
+    "combined-tests.log": "a9c8c2157e1f2e8464aaa7eabe33b26beeccda1ae387a9c9e19230b83d2853a6",
+    "clean-oracle.log": "2bbe6816534cc9322c5c09f99109e7d89f4e52011742590e7613165fd824accb",
+    "v2-inference.log": "8922bd943fab748e56651fc445642c938dd1747f91d6d77efa3b3d681d7c0ffa",
+    "final-tests.log": "d26494c7354fe573554958981fe957c2c5c8ba1b9b9b6d5de3eda2b4425ff110",
+    "minimal-run.log": "f654665e6f0aa7965e18715296e920063e75b8b064dd88d2a87a0642dd6ced24"
+  },
+  "limitations": [
+    "Native Windows execution not run in this publication",
+    "No clean GPU reinstall or training",
+    "Only development synthetic cases; not independent final evaluation",
+    "Original artifacts hash only scoped original source, not complete product runtime",
+    "Live provider integrations and resource ownership authorization not qualified"
+  ],
+  "anonymous_public_hub_access": {
+    "model": {
+      "revision": "e19167691ab960d4ee9e7c5bfcc8e29ff08bdb1b",
+      "private": false,
+      "gated": false
+    },
+    "dataset": {
+      "revision": "875e5a8db3dc12422aec655771e445131cccdb8b",
+      "private": false,
+      "gated": false
+    },
+    "model_gguf_anonymous_head": "PASS; body not downloaded"
+  },
+  "wheel_install": {
+    "python": "3.12.16",
+    "oracle_only_extra": "PASS",
+    "isolated_working_directory": "outside both source repositories",
+    "no_credentials_environment": true,
+    "oracle_strict_passes": 9,
+    "model_calls": 0,
+    "torch_installed": false,
+    "fastapi_installed": false,
+    "model_weights_required": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "architecture": "oracle-deterministic",
+  "artifacts": {
+    "metrics.json": {
+      "bytes": 988,
+      "sha256": "eae0b6d4b474f217b71524af4c61229ddd4dc707d76119b10c6d421746f769b8"
+    },
+    "predictions.jsonl": {
+      "bytes": 5066,
+      "sha256": "d163dbed51f8b927f5c6d54f318631d1b4b4fe15b85a061be94dbb9a8df343c7"
+    },
+    "suite.json": {
+      "bytes": 12046,
+      "sha256": "e056702ce56c658fa295854ac133c8c1b68e0110c92e818560ae2dd9de656cc2"
+    }
+  },
+  "created_at_utc": "2026-12-29T15:14:56.809608+00:00",
+  "edgebench_source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cli.py": "23b560dfebbde935d1680f300eff0daf9ff4f8130cae7507168cefc61fb34ab7",
+    "contracts.py": "6746a8aaf1293e593a11cacb5639233dae57af508bb8bb2d2d9344b3d4b00e70",
+    "environment.py": "78189938bb6a2c46d8c351d2c6d076f55bebf933cb572a39cf54876abfa32eff",
+    "metrics.py": "2dc08d7b8b17cbf3c3c0abf628f1ac1c9ce3d737906be5b508614d3ff6b975a8",
+    "reporting.py": "84475f2e90ffaea2a9a8bed574ecdd59050388de54f0fedc21ed5a2081d5afac",
+    "runner.py": "8badae6d30a65339a0ac106e9d236d7e6a74e6cced2e548c6d87e253164de7cf",
+    "scenarios.py": "914d91498936e9d1cd6bdb040d4d4f27afc3e54caeae61897245ed6d62ddb08f",
+    "trace.py": "9615ddf1bec535834dca35409b78365e93d7a4a8fc6a9b3986eb47892e4b4fdc",
+    "verifier.py": "e44bff1aa0f6523b2cec2877fb17ed7da552d11bd0e8689692133075cfb9dd44"
+  },
+  "git": {
+    "commit": "754603c3588e2af5c714df91502bf5dbf9b585b1",
+    "dirty": true
+  },
+  "input_hash_method": "SHA-256 of canonical JSON model-input projection",
+  "limitations": [
+    "Development benchmark",
+    "Synthetic environment",
+    "Not a production latency measurement",
+    "Input fingerprint is not an inference prompt hash",
+    "Source hashes do not cover all dependencies"
+  ],
+  "report_version": "0.1",
+  "runtime": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.12.16"
+  },
+  "scenario_count": 9,
+  "source_scope": "Current EdgeBench Python modules only",
+  "suite_id": "edgebench-tracking-development-v0.1",
+  "suite_purpose": "development"
+}
