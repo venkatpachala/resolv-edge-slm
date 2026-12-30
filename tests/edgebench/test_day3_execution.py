@@ -50,14 +50,20 @@ def test_multi_oracle_executes_actual_workflows(scenario):
 
 
 def test_semantic_guard_preserves_prediction_and_blocks_denial():
-    scenario = next(s for s in build_multi_suite().scenarios if s.family == "cancel_eligible")
-    payload = dict(primary_intent="cancel", secondary_intents=[], dialogue_act="denial",
-                   context_relation="new", request_shape="single", disposition="proceed",
-                   risk_flags=[], reason_code="clear_request")
-    raw = json.dumps(payload)
+    report = Path(__file__).resolve().parents[2] / "results/day3/v2-context-challenge-001.json"
+    saved = next(r for r in json.loads(report.read_text())["records"]
+                 if r["scenario_id"] == "standalone-001")["full_context"]
+    scenario = next(s for s in build_multi_suite().scenarios if s.family == "cancel_eligible").model_copy(deep=True)
+    # A separate replay case; the frozen development suite is never edited.
+    scenario.scenario_id = "saved-withdrawal-execution-replay"
+    scenario.observation.message = saved["request"]["message"]
+    scenario.environment.mock_orders[0].order_id = "R9512"
+    scenario.ownership[0].order_id = "R9512"
+    raw = saved["raw_output"]
     semantic = adapt_generation(scenario.model_input(), {"raw_output": raw, "latency_seconds": 0.0, "input_tokens": 0, "output_tokens": 0})
     before = asdict(semantic)
     assert semantic.accepted
+    assert semantic.prediction == saved["prediction"]
     baseline = execute(scenario, semantic)
     guarded = execute(scenario, semantic, guarded=True)
     assert baseline.workflow_run_count == 1
@@ -67,6 +73,20 @@ def test_semantic_guard_preserves_prediction_and_blocks_denial():
     assert not guarded.execution.observed.tool_calls
     assert asdict(semantic) == before
     assert semantic.raw_output == raw
+
+
+def test_guard_preserves_legitimate_cancellation_eligibility():
+    scenario = next(s for s in build_multi_suite().scenarios if s.family == "cancel_eligible")
+    record = next(r for r in _RECORDS if r["scenario_id"] == scenario.scenario_id)
+    semantic = adapt_generation(scenario.model_input(), dict(raw_output=record["raw_output"],
+        latency_seconds=0.0, input_tokens=record["input_tokens"], output_tokens=record["output_tokens"]))
+    guarded = execute(scenario, semantic, guarded=True)
+    assert guarded.eligibility.forward_to_compiler
+    assert guarded.execution.workflow_run_count == 1
+    assert len(guarded.execution.observed.tool_calls) == 1
+    assert guarded.execution.policy_evidence.outcome == "eligible_not_executed"
+    assert not guarded.execution.policy_evidence.completion_verified
+    assert guarded.execution.resource_unchanged
 
 
 def test_unknown_capability_is_refused():

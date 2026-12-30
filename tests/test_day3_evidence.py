@@ -79,3 +79,37 @@ def test_frozen_context_suite_loads_without_model():
     suite, cases = load_cases(RESULTS / "context-challenge-v0.1-draft.json")
     assert len(cases) == 24
     assert suite["review_status"] == "draft_unreviewed"
+
+
+def test_multi_report_overwrite_is_refused(tmp_path):
+    from resolv_edge.edgebench.multi_v2_benchmark import save_report
+    from resolv_edge.edgebench.multi_scenarios import build_multi_suite
+    output = tmp_path / "existing"
+    output.mkdir()
+    marker = output / "owner.txt"
+    marker.write_text("preserve")
+    with pytest.raises(FileExistsError):
+        save_report(output, build_multi_suite(), [], {})
+    assert marker.read_text() == "preserve"
+
+
+def test_rehashed_forged_multi_grade_is_independently_rejected(tmp_path):
+    import hashlib
+    from evaluation.verify_day3 import verify_multi
+    output = tmp_path / "forged"
+    shutil.copytree(RESULTS / "multi-v2-q8-002", output)
+    records = [json.loads(line) for line in (output / "predictions.jsonl").read_text().splitlines()]
+    record = next(r for r in records if r["passed"])
+    record["passed"] = False
+    (output / "predictions.jsonl").write_text("".join(json.dumps(r) + "\n" for r in records))
+    metrics = json.loads((output / "metrics.json").read_text())
+    metrics["passed"] -= 1
+    metrics["failed"] += 1
+    (output / "metrics.json").write_text(json.dumps(metrics))
+    manifest = json.loads((output / "manifest.json").read_text())
+    for name, metadata in manifest["artifacts"].items():
+        data = (output / name).read_bytes()
+        metadata.update(sha256=hashlib.sha256(data).hexdigest(), bytes=len(data))
+    (output / "manifest.json").write_text(json.dumps(manifest))
+    with pytest.raises(ValueError, match="regrading"):
+        verify_multi(output)
