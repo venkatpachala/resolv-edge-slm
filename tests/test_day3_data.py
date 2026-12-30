@@ -84,6 +84,15 @@ def test_changed_draft_cannot_reuse_author_review():
         validate_review(row, review)
 
 
+@pytest.mark.parametrize("method", [None, "", "independent_human_review"])
+def test_ambiguous_review_provenance_is_rejected(method):
+    row = read_jsonl(DATA / "contrast_pilot.jsonl")[0]
+    review = deepcopy(read_jsonl(DATA / "contrast_pilot_reviews.jsonl")[0])
+    review["review_method"] = method
+    with pytest.raises(ValueError, match="review method"):
+        validate_review(row, review)
+
+
 def test_incomplete_pairs_are_rejected():
     row = read_jsonl(DATA / "contrast_pilot.jsonl")[0]
     with pytest.raises(ValueError, match="exactly two"):

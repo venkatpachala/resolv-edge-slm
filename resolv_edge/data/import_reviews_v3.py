@@ -39,6 +39,13 @@ def validate_review(row, review):
 
     record_id = row["id"]
 
+    if review.get("review_method") not in {
+        "owner_assisted_review",
+        "owner_assisted_group_review",
+        "automated_author_review",
+    }:
+        raise ValueError(f"{record_id}: unrecognized review method")
+
     if review["record_id"] != record_id:
         raise ValueError("Record ID mismatch")
 
