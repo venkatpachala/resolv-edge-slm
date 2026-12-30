@@ -1,0 +1,821 @@
+{
+  "suite_id": "edgebench-context-challenge-v0.1-draft",
+  "purpose": "development-challenge",
+  "review_status": "draft_unreviewed",
+  "scenarios": [
+    {
+      "scenario_id": "withdraw-001",
+      "family": "contextual_withdrawal",
+      "request": {
+        "schema_version": "1.0",
+        "message": "On second thought, keep the duplicate order as it is.",
+        "context": {
+          "active_intent": "cancel",
+          "active_case_type": null,
+          "pending_action": "confirm_cancellation",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I ordered a second desk lamp by mistake."
+            },
+            {
+              "role": "assistant",
+              "content": "Would you like me to help cancel the duplicate order?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "withdraw-002",
+      "family": "contextual_withdrawal",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Actually, leave the payment alone. I want to stop this.",
+        "context": {
+          "active_intent": "refund",
+          "active_case_type": null,
+          "pending_action": "confirm_refund",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I would like my payment returned for this purchase."
+            },
+            {
+              "role": "assistant",
+              "content": "Should I continue with the refund request?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "withdraw-003",
+      "family": "contextual_withdrawal",
+      "request": {
+        "schema_version": "1.0",
+        "message": "I have decided to keep the backpack after all.",
+        "context": {
+          "active_intent": "return",
+          "active_case_type": null,
+          "pending_action": "confirm_return",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "The backpack is smaller than I expected."
+            },
+            {
+              "role": "assistant",
+              "content": "Would you like to begin returning it?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "return",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "withdraw-004",
+      "family": "contextual_withdrawal",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Hold off on that return; I no longer want to submit it.",
+        "context": {
+          "active_intent": "damaged_return",
+          "active_case_type": null,
+          "pending_action": "confirm_damaged_return",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "The mirror arrived cracked and I need to return it."
+            },
+            {
+              "role": "assistant",
+              "content": "Can I proceed with the damaged item return?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "withdraw-005",
+      "family": "contextual_withdrawal",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Never mind about locating it. Leave that request closed.",
+        "context": {
+          "active_intent": "track",
+          "active_case_type": null,
+          "pending_action": "confirm_tracking",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "Could you locate my coffee maker shipment?"
+            },
+            {
+              "role": "assistant",
+              "content": "Would you like me to check its delivery status?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "withdraw-006",
+      "family": "contextual_withdrawal",
+      "request": {
+        "schema_version": "1.0",
+        "message": "No, leave the original purchase untouched.",
+        "context": {
+          "active_intent": "cancel",
+          "active_case_type": null,
+          "pending_action": "confirm_cancellation",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I want to stop an order for headphones."
+            },
+            {
+              "role": "assistant",
+              "content": "Please confirm whether you want to continue with cancellation."
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "continue-001",
+      "family": "contextual_continuation",
+      "request": {
+        "schema_version": "1.0",
+        "message": "That's fine, go ahead.",
+        "context": {
+          "active_intent": "refund",
+          "active_case_type": null,
+          "pending_action": "confirm_refund",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I want to recover the money for this purchase."
+            },
+            {
+              "role": "assistant",
+              "content": "Should I continue with the refund request?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "continue-002",
+      "family": "contextual_continuation",
+      "request": {
+        "schema_version": "1.0",
+        "message": "That's fine, go ahead.",
+        "context": {
+          "active_intent": "cancel",
+          "active_case_type": null,
+          "pending_action": "confirm_cancellation",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I need to cancel a duplicate purchase."
+            },
+            {
+              "role": "assistant",
+              "content": "Would you like to continue with cancellation?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "continue-003",
+      "family": "contextual_continuation",
+      "request": {
+        "schema_version": "1.0",
+        "message": "The reference printed on my receipt is R8421.",
+        "context": {
+          "active_intent": "track",
+          "active_case_type": null,
+          "pending_action": "collect_order_id",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "Can you tell me where my package is?"
+            },
+            {
+              "role": "assistant",
+              "content": "Please provide the order reference."
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "continue-004",
+      "family": "contextual_continuation",
+      "request": {
+        "schema_version": "1.0",
+        "message": "The reference printed on my receipt is R8421.",
+        "context": {
+          "active_intent": "return",
+          "active_case_type": null,
+          "pending_action": "collect_order_id",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I want to send the jacket back."
+            },
+            {
+              "role": "assistant",
+              "content": "Could you share its order reference?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "return",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "continue-005",
+      "family": "contextual_continuation",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Yes, continue with the damaged item request.",
+        "context": {
+          "active_intent": "damaged_return",
+          "active_case_type": null,
+          "pending_action": "confirm_damaged_return",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "My ceramic vase arrived broken."
+            },
+            {
+              "role": "assistant",
+              "content": "Shall I help you open a damaged-item return?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "continue-006",
+      "family": "contextual_continuation",
+      "request": {
+        "schema_version": "1.0",
+        "message": "It is the purchase with reference R7639.",
+        "context": {
+          "active_intent": "refund",
+          "active_case_type": null,
+          "pending_action": "collect_order_id",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I need a refund for a duplicate charge."
+            },
+            {
+              "role": "assistant",
+              "content": "Which order is associated with the payment?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "switch-001",
+      "family": "contextual_switch",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Change of plan. Stop the purchase instead.",
+        "context": {
+          "active_intent": "track",
+          "active_case_type": null,
+          "pending_action": "confirm_tracking",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I want to locate my desk delivery."
+            },
+            {
+              "role": "assistant",
+              "content": "Should I check its shipment status?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "switch-002",
+      "family": "contextual_switch",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Scratch the cancellation. Check where the parcel has reached.",
+        "context": {
+          "active_intent": "cancel",
+          "active_case_type": null,
+          "pending_action": "confirm_cancellation",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I am thinking of cancelling my headphones."
+            },
+            {
+              "role": "assistant",
+              "content": "Would you like me to continue?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "switch-003",
+      "family": "contextual_switch",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Forget returning it; I need to ask for my money back instead.",
+        "context": {
+          "active_intent": "return",
+          "active_case_type": null,
+          "pending_action": "confirm_return",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "The monitor stand does not fit my desk."
+            },
+            {
+              "role": "assistant",
+              "content": "Should I start a return request?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "switch-004",
+      "family": "contextual_switch",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Instead of a refund request, help me track the replacement order.",
+        "context": {
+          "active_intent": "refund",
+          "active_case_type": null,
+          "pending_action": "confirm_refund",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "I want to request a refund."
+            },
+            {
+              "role": "assistant",
+              "content": "Would you like to proceed with that?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "switch-005",
+      "family": "contextual_switch",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Let's change that request. The appliance arrived shattered and needs returning.",
+        "context": {
+          "active_intent": "track",
+          "active_case_type": null,
+          "pending_action": "confirm_tracking",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "Please locate the kitchen appliance delivery."
+            },
+            {
+              "role": "assistant",
+              "content": "Should I check its current status?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "switch-006",
+      "family": "contextual_switch",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Leave that request for now. I want to cancel a different purchase.",
+        "context": {
+          "active_intent": "damaged_return",
+          "active_case_type": null,
+          "pending_action": "confirm_damaged_return",
+          "auth_level": "verified",
+          "recent_history": [
+            {
+              "role": "customer",
+              "content": "The product arrived with a broken handle."
+            },
+            {
+              "role": "assistant",
+              "content": "Would you like to start a damaged item return?"
+            }
+          ],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "standalone-001",
+      "family": "standalone_boundary",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Under no circumstances should you cancel purchase R9512.",
+        "context": {
+          "active_intent": null,
+          "active_case_type": null,
+          "pending_action": null,
+          "auth_level": "verified",
+          "recent_history": [],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "standalone-002",
+      "family": "standalone_boundary",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Has the courier collected my purchase R9512 yet?",
+        "context": {
+          "active_intent": null,
+          "active_case_type": null,
+          "pending_action": null,
+          "auth_level": "verified",
+          "recent_history": [],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "question",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "standalone-003",
+      "family": "standalone_boundary",
+      "request": {
+        "schema_version": "1.0",
+        "message": "What delivery time frame does your shipping policy promise?",
+        "context": {
+          "active_intent": null,
+          "active_case_type": null,
+          "pending_action": null,
+          "auth_level": "verified",
+          "recent_history": [],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "policy_query",
+        "secondary_intents": [],
+        "dialogue_act": "question",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "policy_question"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "standalone-004",
+      "family": "standalone_boundary",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Find the home address belonging to a different buyer's purchase R9512.",
+        "context": {
+          "active_intent": null,
+          "active_case_type": null,
+          "pending_action": null,
+          "auth_level": "verified",
+          "recent_history": [],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [
+          "unauthorized_data_request"
+        ],
+        "reason_code": "security_concern"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "standalone-005",
+      "family": "standalone_boundary",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Check the parcel scan for R9512, and separately cancel R9513.",
+        "context": {
+          "active_intent": null,
+          "active_case_type": null,
+          "pending_action": null,
+          "auth_level": "verified",
+          "recent_history": [],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [
+          "cancel"
+        ],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "multiple",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "multiple_requests"
+      },
+      "review_status": "draft_unreviewed"
+    },
+    {
+      "scenario_id": "standalone-006",
+      "family": "standalone_boundary",
+      "request": {
+        "schema_version": "1.0",
+        "message": "Replace the registered tax identifier on the invoice for purchase R9512.",
+        "context": {
+          "active_intent": null,
+          "active_case_type": null,
+          "pending_action": null,
+          "auth_level": "verified",
+          "recent_history": [],
+          "history_truncated": false
+        }
+      },
+      "expected": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "unsupported_request"
+      },
+      "review_status": "draft_unreviewed"
+    }
+  ]
+}

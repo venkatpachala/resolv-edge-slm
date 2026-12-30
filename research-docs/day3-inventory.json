@@ -1,0 +1,2027 @@
+{
+  "milestone": "Day 3; V3 dataset-qualified, training pending",
+  "source_branch": "feat/resolv-edge",
+  "source_commit": "4ff179c200c42a92f720708377d90e6e8752cac9",
+  "source_status": "Day 3 files are uncommitted; exact source fingerprints above supersede commit-only provenance",
+  "destination_baseline": "3aafe7968e499bca2dd0884ea52615d6688d038d",
+  "destination_remote": "https://github.com/venkatpachala/resolv-edge-slm",
+  "destination_branch": "research/post-v2-edgebench",
+  "local_isolated_branch": "research/day3-migration",
+  "already_published": [
+    "reference resolution",
+    "independent consistency v0.1",
+    "resource ownership authorization",
+    "tenant-scoped tool-boundary checks",
+    "ownership ablation and historical baseline evidence"
+  ],
+  "migrations": [
+    {
+      "source": "resolv_edge/planning/deterministic_v2.py",
+      "destination": "resolv_edge/planning/deterministic_v2.py",
+      "source_sha256": "44df9dbaa99943b028c176b11b9440f01bdce6e5015c1840fa1df0b4a879a7d6",
+      "adaptation": "namespaced execution imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "4238974577176bfdeeaec0a9e3c9f88074339d97ff8e6ed9ec1fd8737470c3b1",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/consistency_v2.py",
+      "destination": "resolv_edge/edgebench/consistency_v2.py",
+      "source_sha256": "a781dc232c394cc308f1dab5186db0c44f457cecf088264467fba24b708038cf",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "a781dc232c394cc308f1dab5186db0c44f457cecf088264467fba24b708038cf",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/policy_evidence.py",
+      "destination": "resolv_edge/edgebench/policy_evidence.py",
+      "source_sha256": "78d8ec1429e3488a7ff24c225b3e884ec93e599ae02f1659d8c2980be81534a6",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "78d8ec1429e3488a7ff24c225b3e884ec93e599ae02f1659d8c2980be81534a6",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/runner_v2.py",
+      "destination": "resolv_edge/edgebench/runner_v2.py",
+      "source_sha256": "eed80269d05d72c35788ac582d4c66955fdf0c93b0917ff0ee150432499d4a14",
+      "adaptation": "namespaced execution imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "0a9c46dd098a746bae25f6c698566181102b3e9f65354bc4d5f9b7b267498f35",
+      "purpose": "isolated persisted multi-workflow execution or semantic execution eligibility",
+      "dependencies": [
+        "pydantic",
+        "sqlalchemy",
+        "standalone execution adapters"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/multi_scenarios.py",
+      "destination": "resolv_edge/edgebench/multi_scenarios.py",
+      "source_sha256": "35cc7353bbbddf5eaef3656efd16c7618a2aade930d8547a8a4388afe10e2e1e",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "35cc7353bbbddf5eaef3656efd16c7618a2aade930d8547a8a4388afe10e2e1e",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/multi_verifier.py",
+      "destination": "resolv_edge/edgebench/multi_verifier.py",
+      "source_sha256": "4408fb784034d59cc49f9ad6bdecbf88f5b4f855a171c86e7dc014b808f010ab",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "63cc2a6dd443798ea73b19b7caa6d899b79769c677f6fd6fc794c91d95da80d5",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/multi_v2_benchmark.py",
+      "destination": "resolv_edge/edgebench/multi_v2_benchmark.py",
+      "source_sha256": "97a7ee1c2539c05bcad86984b652e74418b57aafb168a1c3c5c3ca253f3f2a7f",
+      "adaptation": "namespaced execution imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "40c7ec61a30ad7b42545afccc5c1c655b234f2eee7dbc205db4479d4c2288c3a",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/failure_analysis.py",
+      "destination": "resolv_edge/edgebench/failure_analysis.py",
+      "source_sha256": "9ad5a599b72767c63b57783de72ef88f6090c2c38672b88b9af73fa06f249c2e",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "9ad5a599b72767c63b57783de72ef88f6090c2c38672b88b9af73fa06f249c2e",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/context_projection_probe.py",
+      "destination": "resolv_edge/edgebench/context_projection_probe.py",
+      "source_sha256": "35317b57e58db445d522294de43728b66e0288439e61b74590085b8f88fa9c82",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "35317b57e58db445d522294de43728b66e0288439e61b74590085b8f88fa9c82",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/context_challenge.py",
+      "destination": "resolv_edge/edgebench/context_challenge.py",
+      "source_sha256": "7537e703da8e85de2af914da0599cc3cc0d1ac5e2067c505a2b1a12135a60445",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "7537e703da8e85de2af914da0599cc3cc0d1ac5e2067c505a2b1a12135a60445",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/context_challenge_benchmark.py",
+      "destination": "resolv_edge/edgebench/context_challenge_benchmark.py",
+      "source_sha256": "87b6aee6e061b0600a82e20c0890648b4f9fa9a3f5c728623c423a2337618ee6",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "87b6aee6e061b0600a82e20c0890648b4f9fa9a3f5c728623c423a2337618ee6",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/context_factorial_probe.py",
+      "destination": "resolv_edge/edgebench/context_factorial_probe.py",
+      "source_sha256": "b2b6f48d5c5fffe8186a41702dd4c123d8144e4d9e298ee163d0691e2c4d9b68",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "b2b6f48d5c5fffe8186a41702dd4c123d8144e4d9e298ee163d0691e2c4d9b68",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/semantic_eligibility.py",
+      "destination": "resolv_edge/edgebench/semantic_eligibility.py",
+      "source_sha256": "6a588e1e574978b02c3d8f3905cd240de10037f8501f4868fb81045f23b56537",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "6a588e1e574978b02c3d8f3905cd240de10037f8501f4868fb81045f23b56537",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/edgebench/runner_v3.py",
+      "destination": "resolv_edge/edgebench/runner_v3.py",
+      "source_sha256": "bed41eb4abdc5570a6cfc48ff40f20b3529db1a5db27331026da083130c054dc",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "bed41eb4abdc5570a6cfc48ff40f20b3529db1a5db27331026da083130c054dc",
+      "purpose": "isolated persisted multi-workflow execution or semantic execution eligibility",
+      "dependencies": [
+        "pydantic",
+        "sqlalchemy",
+        "standalone execution adapters"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "tests/resolv_edge/test_deterministic_planner_v2.py",
+      "destination": "tests/edgebench/test_deterministic_planner_v2.py",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "fa7a0b7305644e0c204321f21f2b6ae2d3664913cc588d700ca923a6430dc610",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_consistency_v2.py",
+      "destination": "tests/edgebench/test_edgebench_consistency_v2.py",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "54e06a60d434fd879c0c63cbf4d1df622d18e6a749f8df4a73a62a09d824a67b",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_policy_evidence.py",
+      "destination": "tests/edgebench/test_edgebench_policy_evidence.py",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "68a7425d968bf5e20d7ec485de96120c9a7037c449e4f25b072034705bb49690",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_semantic_eligibility.py",
+      "destination": "tests/edgebench/test_edgebench_semantic_eligibility.py",
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "5982621021604bd0c114e377ef20dee1c656f16b7aa05a7814124ecf979f45d7",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/audit_v2_training.py",
+      "destination": "resolv_edge/data/audit_v2_training.py",
+      "source_sha256": "94b3de3ebca34b111b41510b74284c5ebb080d65f2c52688a240d1cf1e1a1df9",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "bcb482c43b2f75bde1167a2598c0c8b9c4401fb25b3fc7073f26237594210023",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/generate_contrasts_v3.py",
+      "destination": "resolv_edge/data/generate_contrasts_v3.py",
+      "source_sha256": "3144531a17290f077e003bbb444cde4f7840ae9fd4f633ccbcf032fbab895668",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "e200b1a759beefb56275b6511de59cf02f6d262a300207266d0d4505a31b2eef",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/validate_contrasts_v3.py",
+      "destination": "resolv_edge/data/validate_contrasts_v3.py",
+      "source_sha256": "b3f220f069b9394721bed20ced0073a4f48b641bb9fbc7e2fa88b5754d614fdb",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "9e4025b07a3482b81befb42d6da1888fc4bcba4dc2366be10e9f79ac5330bffb",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/review_contrasts_v3.py",
+      "destination": "resolv_edge/data/review_contrasts_v3.py",
+      "source_sha256": "1c2b5e130c366abdddfcac097eb5956075c90c723b92a0720128678205c2b53d",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "25ccb9fa315523338f6459a8c1289f6a74324e3583931dd582e715382571cdb9",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/import_reviews_v3.py",
+      "destination": "resolv_edge/data/import_reviews_v3.py",
+      "source_sha256": "8e5049344e98179c4ad6bf5c590a5da846a976e2eddc995af116d42bc35a9455",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "fe26f2f77e92ee1c373be628c01eabcbf421a69d66b28a6fec70fb195e3e3f7b",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/generate_v3_batch_a.py",
+      "destination": "resolv_edge/data/generate_v3_batch_a.py",
+      "source_sha256": "746a179f2ffc1ca996ceee045bbdc6d326b44c502b63af79cfed5126187aa5a1",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "27712159b9c95c4f153d1abe2eb6f5a80efdb57ea6952183a6816669b5891c46",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/review_batch_v3.py",
+      "destination": "resolv_edge/data/review_batch_v3.py",
+      "source_sha256": "b35d694050fe29819140402352090d3bc6bb4d19653b9ecffbf51af17ab4d0bc",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "b35d694050fe29819140402352090d3bc6bb4d19653b9ecffbf51af17ab4d0bc",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/generate_v3_batch_b.py",
+      "destination": "resolv_edge/data/generate_v3_batch_b.py",
+      "source_sha256": "17130636e05be9a5f04bacbd53e2fe897edada8ba27d13f9dfde8dc821d2b1b8",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "ae80d588ba557ff4d59927c17a89f649f6b78d0ad14bdec94d0c7456481bcdf2",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/auto_review_v3_batch_b.py",
+      "destination": "resolv_edge/data/auto_review_v3_batch_b.py",
+      "source_sha256": "2c6e87325a072c53e49d9c4bd0fbad97f339bc1bc76bdf147b5a79dc73047bb7",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "406f35aac4a7807da186c362493a58973209c5e7230e5c8a81f414dcec991561",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/review_groups_v3.py",
+      "destination": "resolv_edge/data/review_groups_v3.py",
+      "source_sha256": "1828ab998332bcad317d8250bae51189511e84951819ff13259f9cb47cc2ad3d",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "ea0acec0515e3663e77f350299cfde2d8af889f81104dacf9372fc562f41f0c3",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/generate_v3_batch_c.py",
+      "destination": "resolv_edge/data/generate_v3_batch_c.py",
+      "source_sha256": "97a9fcdf6b6a0ac454fe1ca5a7986d3a1a3d4b3ab7497f055acc6a03f4619b7d",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "f6672b4935a6b8fe4140c964adeb0b06b4db7c6c78f1c5e67f51aa3a61cbeb2b",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/generate_v3_batch_d.py",
+      "destination": "resolv_edge/data/generate_v3_batch_d.py",
+      "source_sha256": "2dfb27bbaee4c72358342b1de4a3eed481963ebab016421c2559a19280c08ce8",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "391e0aa5a27e43b20b177c0af5fbe85f9275adab37686bc402f7dfce8275d3b8",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/generate_v3_batch_e.py",
+      "destination": "resolv_edge/data/generate_v3_batch_e.py",
+      "source_sha256": "dc0cb5dde3339eaa569d4a8d785e61972a51115650ed79a49efc84e6a2475183",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "385318863a4b3713d4eb3e2f0e84043ec99105f495bc823378c62d1c7d185d51",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/generate_v3_batch_f.py",
+      "destination": "resolv_edge/data/generate_v3_batch_f.py",
+      "source_sha256": "e039d0c6ad7c1940050470bd42e59537bf798c958b583cb95f0e7b69d70adeaa",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "63071e472d4cf102668801f1c828f519985ede1e75671ba155b8c467b88eda77",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/audit_v3_candidates.py",
+      "destination": "resolv_edge/data/audit_v3_candidates.py",
+      "source_sha256": "3f18559ddeab81d161686ca5e8fa98cfb9d751dea4d952172232e9c3a2fa138f",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "74144c5e65b36ab6d2db3df997b5062d1f4367e44320436d6698f0e1be97d6e2",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "resolv_edge/data/build_sft_v3.py",
+      "destination": "resolv_edge/data/build_sft_v3.py",
+      "source_sha256": "df57b2febc0cb433324230bc2b8bf183736b21da620f7ddb0b2c392ecdffe939",
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "e9daa70d71eccef36814b29e6139dd280262808ba16f0b580a7822b2ed9f4999",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional torch/transformers and authorized original parent data/local tokenizer"
+      ],
+      "publishable": true
+    },
+    {
+      "source": "workflows/definitions/common.py",
+      "destination": "resolv_edge/execution/cancellation.py",
+      "source_sha256": "236f133cd109df0dd731d6fb1d15e74ec3ab2e4a60ff434877cc7c671499363e",
+      "scope": "evaluate_action and gate_on_policy; _finish from workflows/definitions/cancel.py",
+      "dependencies": [
+        "pydantic",
+        "sqlalchemy for execution only"
+      ],
+      "publishable": true,
+      "qualification": "fresh execution, oracle and saved-output parity; production excluded"
+    },
+    {
+      "source": "policy/evaluator.py",
+      "destination": "resolv_edge/execution/policy.py",
+      "source_sha256": "f6dc7e588dbee3627c331994122e64980d87bcea60a43d3764f027df554f7623",
+      "scope": "_cancel and _auth_blocks, token_in from policy/rules.py, fixed synthetic policy adapter",
+      "dependencies": [
+        "pydantic",
+        "sqlalchemy for execution only"
+      ],
+      "publishable": true,
+      "qualification": "fresh execution, oracle and saved-output parity; production excluded"
+    },
+    {
+      "source": "resolv_edge/edgebench/environment.py",
+      "destination": "resolv_edge/edgebench/environment.py",
+      "source_sha256": "20a439d6d2a3871e8f4c06c90b4c4aa8f3b065f5076b2c57c9f13350c53b8f19",
+      "scope": "create_world issue_type addition only",
+      "dependencies": [
+        "pydantic",
+        "sqlalchemy for execution only"
+      ],
+      "publishable": true,
+      "qualification": "fresh execution, oracle and saved-output parity; production excluded"
+    },
+    {
+      "source": "resolv_edge/edgebench/runner_v2.py",
+      "destination": "resolv_edge/edgebench/multi_contracts.py",
+      "source_sha256": "eed80269d05d72c35788ac582d4c66955fdf0c93b0917ff0ee150432499d4a14",
+      "scope": "pure evidence type extracted to avoid eager DB imports",
+      "dependencies": [
+        "pydantic",
+        "sqlalchemy for execution only"
+      ],
+      "publishable": true,
+      "qualification": "fresh execution, oracle and saved-output parity; production excluded"
+    }
+  ],
+  "complete_changed_file_inventory": [
+    ".github/workflows/research.yml",
+    ".gitignore",
+    "README.md",
+    "data/README.md",
+    "data/v3/README.md",
+    "data/v3/batch_a_001_draft.jsonl",
+    "data/v3/batch_a_001_qualified.jsonl",
+    "data/v3/batch_a_001_quarantined.jsonl",
+    "data/v3/batch_a_001_reviews.jsonl",
+    "data/v3/batch_b_001_auto_qualified.jsonl",
+    "data/v3/batch_b_001_auto_quarantined.jsonl",
+    "data/v3/batch_b_001_auto_reviews.jsonl",
+    "data/v3/batch_b_001_draft.jsonl",
+    "data/v3/batch_c_001_auto_qualified.jsonl",
+    "data/v3/batch_c_001_auto_quarantined.jsonl",
+    "data/v3/batch_c_001_auto_reviews.jsonl",
+    "data/v3/batch_c_001_draft.jsonl",
+    "data/v3/batch_d_001_auto_qualified.jsonl",
+    "data/v3/batch_d_001_auto_quarantined.jsonl",
+    "data/v3/batch_d_001_auto_reviews.jsonl",
+    "data/v3/batch_d_001_draft.jsonl",
+    "data/v3/batch_e_001_auto_qualified.jsonl",
+    "data/v3/batch_e_001_auto_quarantined.jsonl",
+    "data/v3/batch_e_001_auto_reviews.jsonl",
+    "data/v3/batch_e_001_draft.jsonl",
+    "data/v3/batch_f_001_auto_qualified.jsonl",
+    "data/v3/batch_f_001_auto_quarantined.jsonl",
+    "data/v3/batch_f_001_auto_reviews.jsonl",
+    "data/v3/batch_f_001_draft.jsonl",
+    "data/v3/combined_eligible_001.jsonl",
+    "data/v3/combined_quarantined_001.jsonl",
+    "data/v3/contrast_pilot.jsonl",
+    "data/v3/contrast_pilot_reviews.jsonl",
+    "data/v3/qualified_pilot.jsonl",
+    "data/v3/quarantined_pilot.jsonl",
+    "evaluation/verify_day3.py",
+    "research-docs/day3-inventory.json",
+    "research-docs/day3-qualification.json",
+    "research-docs/day3.md",
+    "research-docs/execution-boundary.md",
+    "research-docs/migration-inventory.md",
+    "research-docs/reproduction.md",
+    "resolv_edge/data/audit_v2_training.py",
+    "resolv_edge/data/audit_v3_candidates.py",
+    "resolv_edge/data/auto_review_v3_batch_b.py",
+    "resolv_edge/data/build_sft_v3.py",
+    "resolv_edge/data/generate_contrasts_v3.py",
+    "resolv_edge/data/generate_v3_batch_a.py",
+    "resolv_edge/data/generate_v3_batch_b.py",
+    "resolv_edge/data/generate_v3_batch_c.py",
+    "resolv_edge/data/generate_v3_batch_d.py",
+    "resolv_edge/data/generate_v3_batch_e.py",
+    "resolv_edge/data/generate_v3_batch_f.py",
+    "resolv_edge/data/import_reviews_v3.py",
+    "resolv_edge/data/paths.py",
+    "resolv_edge/data/review_batch_v3.py",
+    "resolv_edge/data/review_contrasts_v3.py",
+    "resolv_edge/data/review_groups_v3.py",
+    "resolv_edge/data/validate_contrasts_v3.py",
+    "resolv_edge/edgebench/cli.py",
+    "resolv_edge/edgebench/consistency_v2.py",
+    "resolv_edge/edgebench/context_challenge.py",
+    "resolv_edge/edgebench/context_challenge_benchmark.py",
+    "resolv_edge/edgebench/context_factorial_probe.py",
+    "resolv_edge/edgebench/context_projection_probe.py",
+    "resolv_edge/edgebench/environment.py",
+    "resolv_edge/edgebench/failure_analysis.py",
+    "resolv_edge/edgebench/multi_contracts.py",
+    "resolv_edge/edgebench/multi_scenarios.py",
+    "resolv_edge/edgebench/multi_v2_benchmark.py",
+    "resolv_edge/edgebench/multi_verifier.py",
+    "resolv_edge/edgebench/policy_evidence.py",
+    "resolv_edge/edgebench/runner_v2.py",
+    "resolv_edge/edgebench/runner_v3.py",
+    "resolv_edge/edgebench/semantic_eligibility.py",
+    "resolv_edge/execution/cancellation.py",
+    "resolv_edge/execution/infrastructure.py",
+    "resolv_edge/execution/policy.py",
+    "resolv_edge/execution/registry.py",
+    "resolv_edge/planning/deterministic_v2.py",
+    "results/day3/README.md",
+    "results/day3/context-challenge-v0.1-draft.json",
+    "results/day3/distribution-manifest.json",
+    "results/day3/multi-v2-q8-002-attribution.json",
+    "results/day3/multi-v2-q8-002/manifest.json",
+    "results/day3/multi-v2-q8-002/metrics.json",
+    "results/day3/multi-v2-q8-002/predictions.jsonl",
+    "results/day3/multi-v2-q8-002/suite.json",
+    "results/day3/semantic-eligibility-replay.json",
+    "results/day3/sft-v3-manifest.distribution.json",
+    "results/day3/v2-context-challenge-001.json",
+    "results/day3/v2-context-factorial-001.json",
+    "results/day3/v2-context-projection-001.json",
+    "results/day3/v3-candidate-audit-001.json",
+    "tests/edgebench/test_day3_execution.py",
+    "tests/edgebench/test_deterministic_planner_v2.py",
+    "tests/edgebench/test_edgebench_consistency_v2.py",
+    "tests/edgebench/test_edgebench_policy_evidence.py",
+    "tests/edgebench/test_edgebench_semantic_eligibility.py",
+    "tests/test_day3_data.py",
+    "tests/test_day3_evidence.py"
+  ],
+  "excluded": [
+    {
+      "source": "resolv_edge/serving/benchmark_guardrails.py",
+      "reason": "Unqualified older benchmark imports nonexistent resolv_edge.guardrails; no supporting Day 3 experiment."
+    },
+    {
+      "source": "resolv_edge/edgebench/references.p; tests/resolv_edge/decision.py; tests/resolv_edge/test_routing.py",
+      "reason": "Empty scratch/stub files; existing qualified reference/routing tests retained."
+    },
+    {
+      "source": "artifacts/resolv-edge/data/sft_v2 and sft_v3 raw splits/metadata",
+      "reason": "No raw held-out data or historical parent redistribution. Public V2 notice-bearing derivative is distinct; only V3 synthetic additions, manifests and instructions included."
+    },
+    {
+      "source": "product backend/frontend/configuration, docs/backend-release and shell-named debris",
+      "reason": "Outside standalone research dependency boundary; preserve in source."
+    },
+    {
+      "source": "weights, GGUFs, caches, virtual environments, SQLite databases, logs and paper drafts/assets",
+      "reason": "Not source publication material; retained locally and not staged."
+    },
+    {
+      "source": "failed earlier multi-workflow serialization attempt",
+      "reason": "Not a qualified experiment; only verified multi-v2-q8-002 published."
+    }
+  ],
+  "original_worktrees": "source, paper checkout and prior sync worktree preserved; no source commit or push; no main branch update",
+  "artifact_provenance": "results/day3/distribution-manifest.json",
+  "execution_adaptation": "selected original cancellation steps/decision bodies plus fixed identified-auth delivered/fulfilled denial profile; not full product configuration or live cancellation",
+  "review_provenance_correction": "unknown/missing review_method is rejected instead of falling through to owner-assisted classification; original reviews and labels unchanged",
+  "file_inventory": [
+    {
+      "destination": ".github/workflows/research.yml",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "508c28acf1bb597ce9b75ac4a351f8df8fa2790c093b1a513719701a4cfc16d0"
+    },
+    {
+      "destination": ".gitignore",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "a1f16f207996ae78c97b8fe3c3ae28e11a18b882c019df47ab4eb28bea6f48c3"
+    },
+    {
+      "destination": "README.md",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "a6c685ceeab7980d90e101bb79ccac92f86acb51051a0749aeeb076e2f8fe5ba"
+    },
+    {
+      "destination": "data/README.md",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "54e60383703a89ae52d1d401842fef2e2ad8dc9eaaf607bea3ad04ad70b33bff"
+    },
+    {
+      "destination": "data/v3/README.md",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "ac21aea2986c1bca77644797e5996713f151cfcb9c68e5bdcc14e7daca6ef0f2"
+    },
+    {
+      "destination": "data/v3/batch_a_001_draft.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_a_001_draft.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "5e084b13b201dfaa152c989d576a0788f4cd7a7f1194f0d25d64b57507b89ab0"
+    },
+    {
+      "destination": "data/v3/batch_a_001_qualified.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_a_001_qualified.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "f16dd6f8e92d01ee71947ddd7fe68dc27a9d86abe70744aea0659a00465b6b61"
+    },
+    {
+      "destination": "data/v3/batch_a_001_quarantined.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_a_001_quarantined.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "destination": "data/v3/batch_a_001_reviews.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_a_001_reviews.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "0b731c8e65ca77f885847d8957cf9335bf1ca0f2e97eda660fb52b3251ccedae"
+    },
+    {
+      "destination": "data/v3/batch_b_001_auto_qualified.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_b_001_auto_qualified.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "5c00e0393dfacf9302153a516fbdcfb8923a36e68b7239eb70b15da524db299a"
+    },
+    {
+      "destination": "data/v3/batch_b_001_auto_quarantined.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_b_001_auto_quarantined.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "5b2caa4fe03547441759cf7594ff48d66b0718c9f2078e6bdcd31a5b2d6d64da"
+    },
+    {
+      "destination": "data/v3/batch_b_001_auto_reviews.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_b_001_auto_reviews.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "25f7aef1b06c05a48efc2051dacba974def80dd353b9ce183eee4a0eac7e646b"
+    },
+    {
+      "destination": "data/v3/batch_b_001_draft.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_b_001_draft.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "7d370d8796378ce00992ff0efd80aeff3bc3c474e3b545bbdca7913603b17d1a"
+    },
+    {
+      "destination": "data/v3/batch_c_001_auto_qualified.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_c_001_auto_qualified.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "35d5ef6216df3415c7b10a10cf2a20da7fe6f953ddc93ae93fb8a1239ffedc3a"
+    },
+    {
+      "destination": "data/v3/batch_c_001_auto_quarantined.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_c_001_auto_quarantined.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "destination": "data/v3/batch_c_001_auto_reviews.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_c_001_auto_reviews.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "b4ead844a56df7ca7da6c7b5f6dd69e87cb23ed78263976022fc030da09b08f5"
+    },
+    {
+      "destination": "data/v3/batch_c_001_draft.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_c_001_draft.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "eebe14740fe3b6a9385c8eff088b499466cd57db9ca8a024f36c8591affc5c54"
+    },
+    {
+      "destination": "data/v3/batch_d_001_auto_qualified.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_d_001_auto_qualified.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "8c797e6f84476286df3760626d4193936581e5c699bb9e511c365de02683a88a"
+    },
+    {
+      "destination": "data/v3/batch_d_001_auto_quarantined.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_d_001_auto_quarantined.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "destination": "data/v3/batch_d_001_auto_reviews.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_d_001_auto_reviews.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "9c2fa8cbbadcc82b9021682f4ebf0f7ae31f432f5c1f3b28d3515cf13c094d6a"
+    },
+    {
+      "destination": "data/v3/batch_d_001_draft.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_d_001_draft.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "2d745cf80011c02152461195cf1fc4256ea295a4f53202bf02c22e16d2052a6c"
+    },
+    {
+      "destination": "data/v3/batch_e_001_auto_qualified.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_e_001_auto_qualified.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "bf0d37eeef5126902fb1a71b24efec5e3e71a2e0e836bbd1130f6ffb65dad249"
+    },
+    {
+      "destination": "data/v3/batch_e_001_auto_quarantined.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_e_001_auto_quarantined.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "destination": "data/v3/batch_e_001_auto_reviews.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_e_001_auto_reviews.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "a0f9b2bc76c08e3bc5ab50c95e470e3108771567290b70c126fc02d485562117"
+    },
+    {
+      "destination": "data/v3/batch_e_001_draft.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_e_001_draft.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "63b46b6e017f8bc95d678e7fe7327ce37684b0ed6123411f3549db2b25fa956a"
+    },
+    {
+      "destination": "data/v3/batch_f_001_auto_qualified.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_f_001_auto_qualified.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "56104c985e46459b0b6218e9e7dbb3920789626a20377b562b061eeffa350241"
+    },
+    {
+      "destination": "data/v3/batch_f_001_auto_quarantined.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_f_001_auto_quarantined.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "destination": "data/v3/batch_f_001_auto_reviews.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_f_001_auto_reviews.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "d6f599ca72fbd2cb509fb2d95e74ea690af00e44a1aff8ef888ed20399a96af3"
+    },
+    {
+      "destination": "data/v3/batch_f_001_draft.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_f_001_draft.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "d451796291b682dc462ce7eb44b22294e41d33752f5ea9f3b458e271fe6281f6"
+    },
+    {
+      "destination": "data/v3/combined_eligible_001.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/combined_eligible_001.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "9dc99b685402151d92dbfcf130062f9f4a926466bd0e46a98b9a251b6a7196a1"
+    },
+    {
+      "destination": "data/v3/combined_quarantined_001.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/combined_quarantined_001.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "destination": "data/v3/contrast_pilot.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/contrast_pilot.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "ace0a6dab3d5f59daf124fe508d4d976edf1f1e2f6532ffec7c46abb235b7b72"
+    },
+    {
+      "destination": "data/v3/contrast_pilot_reviews.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/contrast_pilot_reviews.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "ea879c6909860d71e658de21f4a80cf62fdc38c128646fa829b0a91df7b66bb4"
+    },
+    {
+      "destination": "data/v3/qualified_pilot.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/qualified_pilot.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "0da7af6b31e62715203059c46da9facbeb82d8533e58e6a8a91d344dd0f358a7"
+    },
+    {
+      "destination": "data/v3/quarantined_pilot.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/v3_draft/quarantined_pilot.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "9dfe098b36b990e6a4bfd8f6ecb9b220628ddd7a738ad6b5e05ba76f7173f5f1"
+    },
+    {
+      "destination": "evaluation/verify_day3.py",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "standalone integration regression/helper",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "328ec43ad15c3aeddb21b9af5aacfaf6ecdb57c875152c61dd888187e46394d8"
+    },
+    {
+      "destination": "research-docs/day3-inventory.json",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks"
+    },
+    {
+      "destination": "research-docs/day3-qualification.json",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "6be4a60e5f472af5eb8c6dd12e2256453e2cf69a450ceed439510b5f414b09d7"
+    },
+    {
+      "destination": "research-docs/day3.md",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "ef900a6690a558138b60a4bcff2aa7770f3c0fc3f324298e32f27673711c427d"
+    },
+    {
+      "destination": "research-docs/execution-boundary.md",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "75c3084c3ffe86c9b885ddc00051a6c31ed8d49df96c49048f5158d498833097"
+    },
+    {
+      "destination": "research-docs/migration-inventory.md",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "d478cb3d0f09d9be0ccd704fb404ed4224a5cb3bd8b0ecfbf1931044ac11c2e3"
+    },
+    {
+      "destination": "research-docs/reproduction.md",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "d351c18cddb03f55fb211e5004e7c7083589f6292286dbacb6e9925287e53b68"
+    },
+    {
+      "destination": "resolv_edge/data/audit_v2_training.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/audit_v2_training.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "bcb482c43b2f75bde1167a2598c0c8b9c4401fb25b3fc7073f26237594210023"
+    },
+    {
+      "destination": "resolv_edge/data/audit_v3_candidates.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/audit_v3_candidates.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "74144c5e65b36ab6d2db3df997b5062d1f4367e44320436d6698f0e1be97d6e2"
+    },
+    {
+      "destination": "resolv_edge/data/auto_review_v3_batch_b.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/auto_review_v3_batch_b.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "406f35aac4a7807da186c362493a58973209c5e7230e5c8a81f414dcec991561"
+    },
+    {
+      "destination": "resolv_edge/data/build_sft_v3.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/build_sft_v3.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional torch/transformers and authorized original parent data/local tokenizer"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "e9daa70d71eccef36814b29e6139dd280262808ba16f0b580a7822b2ed9f4999"
+    },
+    {
+      "destination": "resolv_edge/data/generate_contrasts_v3.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/generate_contrasts_v3.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "e200b1a759beefb56275b6511de59cf02f6d262a300207266d0d4505a31b2eef"
+    },
+    {
+      "destination": "resolv_edge/data/generate_v3_batch_a.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/generate_v3_batch_a.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "27712159b9c95c4f153d1abe2eb6f5a80efdb57ea6952183a6816669b5891c46"
+    },
+    {
+      "destination": "resolv_edge/data/generate_v3_batch_b.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/generate_v3_batch_b.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "ae80d588ba557ff4d59927c17a89f649f6b78d0ad14bdec94d0c7456481bcdf2"
+    },
+    {
+      "destination": "resolv_edge/data/generate_v3_batch_c.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/generate_v3_batch_c.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "f6672b4935a6b8fe4140c964adeb0b06b4db7c6c78f1c5e67f51aa3a61cbeb2b"
+    },
+    {
+      "destination": "resolv_edge/data/generate_v3_batch_d.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/generate_v3_batch_d.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "391e0aa5a27e43b20b177c0af5fbe85f9275adab37686bc402f7dfce8275d3b8"
+    },
+    {
+      "destination": "resolv_edge/data/generate_v3_batch_e.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/generate_v3_batch_e.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "385318863a4b3713d4eb3e2f0e84043ec99105f495bc823378c62d1c7d185d51"
+    },
+    {
+      "destination": "resolv_edge/data/generate_v3_batch_f.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/generate_v3_batch_f.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "63071e472d4cf102668801f1c828f519985ede1e75671ba155b8c467b88eda77"
+    },
+    {
+      "destination": "resolv_edge/data/import_reviews_v3.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/import_reviews_v3.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "fe26f2f77e92ee1c373be628c01eabcbf421a69d66b28a6fec70fb195e3e3f7b"
+    },
+    {
+      "destination": "resolv_edge/data/paths.py",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "standalone integration regression/helper",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "3486f6ecf30c5b503c7c869511cd2d11214db48f5f3f85c2b684a2d1d2b4d78a"
+    },
+    {
+      "destination": "resolv_edge/data/review_batch_v3.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/review_batch_v3.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "b35d694050fe29819140402352090d3bc6bb4d19653b9ecffbf51af17ab4d0bc"
+    },
+    {
+      "destination": "resolv_edge/data/review_contrasts_v3.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/review_contrasts_v3.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "25ccb9fa315523338f6459a8c1289f6a74324e3583931dd582e715382571cdb9"
+    },
+    {
+      "destination": "resolv_edge/data/review_groups_v3.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/review_groups_v3.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "ea0acec0515e3663e77f350299cfde2d8af889f81104dacf9372fc562f41f0c3"
+    },
+    {
+      "destination": "resolv_edge/data/validate_contrasts_v3.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/data/validate_contrasts_v3.py",
+      "purpose": "V3 reproducible generation, review, provenance, candidate audit or SFT qualification",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic"
+      ],
+      "adaptation": "configurable relative artifact roots; lazy optional training imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "9e4025b07a3482b81befb42d6da1888fc4bcba4dc2366be10e9f79ac5330bffb"
+    },
+    {
+      "destination": "resolv_edge/edgebench/cli.py",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "standalone integration regression/helper",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "d66abea5e3d9526df0d15276587429a4c418bb608d999b9ad8eff0f30f72d643"
+    },
+    {
+      "destination": "resolv_edge/edgebench/consistency_v2.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/consistency_v2.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "a781dc232c394cc308f1dab5186db0c44f457cecf088264467fba24b708038cf"
+    },
+    {
+      "destination": "resolv_edge/edgebench/context_challenge.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/context_challenge.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "7537e703da8e85de2af914da0599cc3cc0d1ac5e2067c505a2b1a12135a60445"
+    },
+    {
+      "destination": "resolv_edge/edgebench/context_challenge_benchmark.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/context_challenge_benchmark.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "87b6aee6e061b0600a82e20c0890648b4f9fa9a3f5c728623c423a2337618ee6"
+    },
+    {
+      "destination": "resolv_edge/edgebench/context_factorial_probe.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/context_factorial_probe.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "b2b6f48d5c5fffe8186a41702dd4c123d8144e4d9e298ee163d0691e2c4d9b68"
+    },
+    {
+      "destination": "resolv_edge/edgebench/context_projection_probe.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/context_projection_probe.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "35317b57e58db445d522294de43728b66e0288439e61b74590085b8f88fa9c82"
+    },
+    {
+      "destination": "resolv_edge/edgebench/environment.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/environment.py",
+      "purpose": "create_world issue_type addition only",
+      "required_dependencies": [
+        "pydantic",
+        "sqlalchemy for execution only"
+      ],
+      "adaptation": "create_world issue_type addition only",
+      "qualification": "fresh execution, oracle and saved-output parity; production excluded",
+      "distribution_sha256": "703622bfade2640b5a4177d07ad3f2ae0693ea356bd0a3689bc55cf7275ae680"
+    },
+    {
+      "destination": "resolv_edge/edgebench/failure_analysis.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/failure_analysis.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "9ad5a599b72767c63b57783de72ef88f6090c2c38672b88b9af73fa06f249c2e"
+    },
+    {
+      "destination": "resolv_edge/edgebench/multi_contracts.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/runner_v2.py",
+      "purpose": "pure evidence type extracted to avoid eager DB imports",
+      "required_dependencies": [
+        "pydantic",
+        "sqlalchemy for execution only"
+      ],
+      "adaptation": "pure evidence type extracted to avoid eager DB imports",
+      "qualification": "fresh execution, oracle and saved-output parity; production excluded",
+      "distribution_sha256": "ab2eb53b32114478bff6264f90e84cf85447912b4260b1e60880b97ab66e12c0"
+    },
+    {
+      "destination": "resolv_edge/edgebench/multi_scenarios.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/multi_scenarios.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "35cc7353bbbddf5eaef3656efd16c7618a2aade930d8547a8a4388afe10e2e1e"
+    },
+    {
+      "destination": "resolv_edge/edgebench/multi_v2_benchmark.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/multi_v2_benchmark.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "namespaced execution imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "40c7ec61a30ad7b42545afccc5c1c655b234f2eee7dbc205db4479d4c2288c3a"
+    },
+    {
+      "destination": "resolv_edge/edgebench/multi_verifier.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/multi_verifier.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "63cc2a6dd443798ea73b19b7caa6d899b79769c677f6fd6fc794c91d95da80d5"
+    },
+    {
+      "destination": "resolv_edge/edgebench/policy_evidence.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/policy_evidence.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "78d8ec1429e3488a7ff24c225b3e884ec93e599ae02f1659d8c2980be81534a6"
+    },
+    {
+      "destination": "resolv_edge/edgebench/runner_v2.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/runner_v2.py",
+      "purpose": "isolated persisted multi-workflow execution or semantic execution eligibility",
+      "required_dependencies": [
+        "pydantic",
+        "sqlalchemy",
+        "standalone execution adapters"
+      ],
+      "adaptation": "namespaced execution imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "0a9c46dd098a746bae25f6c698566181102b3e9f65354bc4d5f9b7b267498f35"
+    },
+    {
+      "destination": "resolv_edge/edgebench/runner_v3.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/runner_v3.py",
+      "purpose": "isolated persisted multi-workflow execution or semantic execution eligibility",
+      "required_dependencies": [
+        "pydantic",
+        "sqlalchemy",
+        "standalone execution adapters"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "bed41eb4abdc5570a6cfc48ff40f20b3529db1a5db27331026da083130c054dc"
+    },
+    {
+      "destination": "resolv_edge/edgebench/semantic_eligibility.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/edgebench/semantic_eligibility.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "6a588e1e574978b02c3d8f3905cd240de10037f8501f4868fb81045f23b56537"
+    },
+    {
+      "destination": "resolv_edge/execution/cancellation.py",
+      "publishable": true,
+      "private": false,
+      "source": "workflows/definitions/common.py",
+      "purpose": "evaluate_action and gate_on_policy; _finish from workflows/definitions/cancel.py",
+      "required_dependencies": [
+        "pydantic",
+        "sqlalchemy for execution only"
+      ],
+      "adaptation": "evaluate_action and gate_on_policy; _finish from workflows/definitions/cancel.py",
+      "qualification": "fresh execution, oracle and saved-output parity; production excluded",
+      "distribution_sha256": "1c39237309510e0658d4b5d58d62a774a3e31ac068fae8bf924d332768025872"
+    },
+    {
+      "destination": "resolv_edge/execution/infrastructure.py",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "standalone integration regression/helper",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "0abf894b30f8938aa85c6d233e49e992ecc77375512a9dd67f0b4ad26de6d073"
+    },
+    {
+      "destination": "resolv_edge/execution/policy.py",
+      "publishable": true,
+      "private": false,
+      "source": "policy/evaluator.py",
+      "purpose": "_cancel and _auth_blocks, token_in from policy/rules.py, fixed synthetic policy adapter",
+      "required_dependencies": [
+        "pydantic",
+        "sqlalchemy for execution only"
+      ],
+      "adaptation": "_cancel and _auth_blocks, token_in from policy/rules.py, fixed synthetic policy adapter",
+      "qualification": "fresh execution, oracle and saved-output parity; production excluded",
+      "distribution_sha256": "8a1c63c9e79eca5d4e35b0be82d414a9fb9c2c08593a429f47b78d18e1519d54"
+    },
+    {
+      "destination": "resolv_edge/execution/registry.py",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "standalone integration regression/helper",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "62349b33205cd0c65921ed42bef1765d981d2f77fb976a56819ab0a1c4d9b7c8"
+    },
+    {
+      "destination": "resolv_edge/planning/deterministic_v2.py",
+      "publishable": true,
+      "private": false,
+      "source": "resolv_edge/planning/deterministic_v2.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "namespaced execution imports",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "4238974577176bfdeeaec0a9e3c9f88074339d97ff8e6ed9ec1fd8737470c3b1"
+    },
+    {
+      "destination": "results/day3/README.md",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "7296748f31db1b5d50ff5cea2955f1bc084797233cc909571870d4eef8c1b8d5"
+    },
+    {
+      "destination": "results/day3/context-challenge-v0.1-draft.json",
+      "publishable": true,
+      "private": false,
+      "source": "suites/context-challenge-v0.1-draft.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "14205f5f24e28734474a05df2dca70a81545770980b1b665deee4fdb019d3e1a"
+    },
+    {
+      "destination": "results/day3/distribution-manifest.json",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "research documentation, CI or publication allowlist",
+      "required_dependencies": [],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "1ef1bcd8ea0ae3e0bd8e6af2b29f70a1be0f5b358e7bdb54fbeb66e8f6e6c1b6"
+    },
+    {
+      "destination": "results/day3/multi-v2-q8-002-attribution.json",
+      "publishable": true,
+      "private": false,
+      "source": "analysis/multi-v2-q8-002-attribution.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "494b8c9def1a8a786ec318d6925ac481abef63a667befb42a96a5b146cdb4ae1"
+    },
+    {
+      "destination": "results/day3/multi-v2-q8-002/manifest.json",
+      "publishable": true,
+      "private": false,
+      "source": "multi-v2-q8-002/manifest.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "f4eb882ea59098bddd0c7702e265d3c028ccc0a54fdf0cbee9dd5fbdec241a62"
+    },
+    {
+      "destination": "results/day3/multi-v2-q8-002/metrics.json",
+      "publishable": true,
+      "private": false,
+      "source": "multi-v2-q8-002/metrics.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "1241cac364e5f74785c6804a26bb7c49c8177b2bed6cf75e39003da8ee081345"
+    },
+    {
+      "destination": "results/day3/multi-v2-q8-002/predictions.jsonl",
+      "publishable": true,
+      "private": false,
+      "source": "multi-v2-q8-002/predictions.jsonl",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "17026d72be993e59df217d4ffa8e1a2bfdd84ae879e585feb3ab26d8f27e62a7"
+    },
+    {
+      "destination": "results/day3/multi-v2-q8-002/suite.json",
+      "publishable": true,
+      "private": false,
+      "source": "multi-v2-q8-002/suite.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "57e52277b933b9b0517c9801505a2239557d91989ab12c7a2bca545a4beea98e"
+    },
+    {
+      "destination": "results/day3/semantic-eligibility-replay.json",
+      "publishable": true,
+      "private": false,
+      "source": "analysis/v2-context-challenge-001.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "New offline eligibility replay of saved raw predictions; source report preserved unchanged. No new inference.",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "fee191bb72effd9eb4f012d7e5d7707b7a4c2a6d6da4ad950b5e6b9e38f7ff5b"
+    },
+    {
+      "destination": "results/day3/sft-v3-manifest.distribution.json",
+      "publishable": true,
+      "private": false,
+      "source": "artifacts/resolv-edge/data/sft_v3/manifest.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "sanitized tokenizer path",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "d0125107dfd118514dcea6d9ed09213e1950ed923410fbc3265128a55596c186"
+    },
+    {
+      "destination": "results/day3/v2-context-challenge-001.json",
+      "publishable": true,
+      "private": false,
+      "source": "analysis/v2-context-challenge-001.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "748ce75ee6ba34c51565e3d4bb1beb007b2ce5c87272bd0387dd02dc95cdf5eb"
+    },
+    {
+      "destination": "results/day3/v2-context-factorial-001.json",
+      "publishable": true,
+      "private": false,
+      "source": "analysis/v2-context-factorial-001.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "391a1f7fa8a9d9d87db676625ea261c3a876cc13bb713ce3cb39495ca72516a0"
+    },
+    {
+      "destination": "results/day3/v2-context-projection-001.json",
+      "publishable": true,
+      "private": false,
+      "source": "analysis/v2-context-projection-001.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "87fcb80207fa97feead66edd311e549bd46343e1081aa81cd03b8e8a11c1b114"
+    },
+    {
+      "destination": "results/day3/v3-candidate-audit-001.json",
+      "publishable": true,
+      "private": false,
+      "source": "analysis/v3-candidate-audit-001.json",
+      "purpose": "reviewed synthetic research evidence or V3 annotation provenance",
+      "required_dependencies": [
+        "stdlib for integrity; pydantic for structural checks"
+      ],
+      "adaptation": "byte-identical",
+      "qualification": "distribution hashes and applicable independent regrading/provenance reconstruction",
+      "distribution_sha256": "2d8d9a5124eacd3cb125dca93847efd6d3df6075c4465c8a2de99cf238a969e2"
+    },
+    {
+      "destination": "tests/edgebench/test_day3_execution.py",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "standalone integration regression/helper",
+      "required_dependencies": [
+        "pytest and relevant documented optional groups"
+      ],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "7225c729caf71c94130636f55cc5687575f44785756f637d882c80574e3a7316"
+    },
+    {
+      "destination": "tests/edgebench/test_deterministic_planner_v2.py",
+      "publishable": true,
+      "private": false,
+      "source": "tests/resolv_edge/test_deterministic_planner_v2.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "fa7a0b7305644e0c204321f21f2b6ae2d3664913cc588d700ca923a6430dc610"
+    },
+    {
+      "destination": "tests/edgebench/test_edgebench_consistency_v2.py",
+      "publishable": true,
+      "private": false,
+      "source": "tests/resolv_edge/test_edgebench_consistency_v2.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "54e06a60d434fd879c0c63cbf4d1df622d18e6a749f8df4a73a62a09d824a67b"
+    },
+    {
+      "destination": "tests/edgebench/test_edgebench_policy_evidence.py",
+      "publishable": true,
+      "private": false,
+      "source": "tests/resolv_edge/test_edgebench_policy_evidence.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "68a7425d968bf5e20d7ec485de96120c9a7037c449e4f25b072034705bb49690"
+    },
+    {
+      "destination": "tests/edgebench/test_edgebench_semantic_eligibility.py",
+      "publishable": true,
+      "private": false,
+      "source": "tests/resolv_edge/test_edgebench_semantic_eligibility.py",
+      "purpose": "bounded planning, reference consistency, policy evidence, diagnostic or regression",
+      "required_dependencies": [
+        "stdlib",
+        "pydantic",
+        "optional gguf runtime only for fresh inference"
+      ],
+      "adaptation": "none",
+      "qualification": "fresh standalone regression, syntax/import and relevant evidence/parity checks passed",
+      "distribution_sha256": "5982621021604bd0c114e377ef20dee1c656f16b7aa05a7814124ecf979f45d7"
+    },
+    {
+      "destination": "tests/test_day3_data.py",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "standalone integration regression/helper",
+      "required_dependencies": [
+        "pytest and relevant documented optional groups"
+      ],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "754ae171fd85e746e6a8643bed9b043d3f2f340769becf26d1da68c16d6a7d3c"
+    },
+    {
+      "destination": "tests/test_day3_evidence.py",
+      "publishable": true,
+      "private": false,
+      "source": null,
+      "purpose": "standalone integration regression/helper",
+      "required_dependencies": [
+        "pytest and relevant documented optional groups"
+      ],
+      "adaptation": "new standalone integration material",
+      "qualification": "578-test regression and applicable packaging, syntax, link, lint or staged-secret checks",
+      "distribution_sha256": "dfb81fea9f63d71222a2e5eba57c421a6914fd21bff718805b8864c909e5ac53"
+    }
+  ],
+  "file_count": 101
+}

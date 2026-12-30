@@ -110,10 +110,15 @@ def initialize_environment() -> None:
 
 def create_world(
     scenario: Scenario,
+    *,
+    issue_type: str = "track",
 ) -> ResearchWorld:
     """Create fresh synthetic resources for one case."""
 
     require_isolated_runtime()
+
+    if issue_type not in {"track", "cancel"}:
+        raise ValueError("Unsupported research case type")
 
     tenant_id = "eb" + uuid4().hex[:16]
 
@@ -167,7 +172,7 @@ def create_world(
         customer_id=customer_id,
         tenant_id=tenant_id,
         order_id=existing_reference,
-        issue_type="track",
+        issue_type=issue_type,
     )
 
     return ResearchWorld(

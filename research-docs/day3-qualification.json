@@ -1,0 +1,129 @@
+{
+  "scope": "fresh local standalone Day 3 qualification; imported inference separately identified",
+  "full_python": {
+    "passed": 578,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 1544,
+    "seconds": 29.76
+  },
+  "baseline_python": 394,
+  "fresh_execution": {
+    "multi_oracle_cases": 18,
+    "saved_multi_prediction_replays": 18,
+    "saved_outcomes_match": true,
+    "legitimate_cancellation_eligibility_preserved": true,
+    "saved_withdrawal_baseline_workflows": 1,
+    "saved_withdrawal_baseline_tool_calls": 1,
+    "saved_withdrawal_guarded_workflows": 0,
+    "saved_withdrawal_guarded_tool_calls": 0,
+    "actual_cancellations": 0
+  },
+  "imported_inference": {
+    "new_calls_during_migration": 0,
+    "multi_model_calls": 18,
+    "multi_strict_passes": 12,
+    "multi_strict_failures": 6,
+    "projection_calls": 30,
+    "projection_exact_full": 14,
+    "projection_exact_reduced": 2,
+    "context_challenge_distinct_calls": 42,
+    "contextual_exact_full": 12,
+    "contextual_exact_projected": 5
+  },
+  "v3": {
+    "fresh_candidate_audit": "PASS",
+    "fresh_sft_build": "PASS; no training",
+    "counts": {
+      "train": 1878,
+      "validation": 150,
+      "test": 200
+    },
+    "added_records": 478,
+    "added_pairs": 239,
+    "review_provenance": {
+      "owner_assisted_reviewed": 22,
+      "automated_reviewed": 456
+    },
+    "output_sha256": {
+      "train": "e25484974095596e38f0e6b7242bf708fa1e9aa96411b2f680395bd27bf1bb1f",
+      "validation": "c1696acbe7145995869ff6cb4cfbd4fa3f9888ca214ed3e05450e4a23482ee1d",
+      "test": "352c0dce55826bca2d7ba681fb09dd19ace8d169096ec3e665cf5b716c7bbe67"
+    },
+    "token_statistics": {
+      "historical_train": {
+        "samples": 1400,
+        "min_sequence_tokens": 388,
+        "max_sequence_tokens": 456,
+        "median_sequence_tokens": 401.0,
+        "mean_sequence_tokens": 409.3,
+        "mean_supervised_tokens": 45.29
+      },
+      "v3_additions": {
+        "samples": 478,
+        "min_sequence_tokens": 393,
+        "max_sequence_tokens": 458,
+        "median_sequence_tokens": 404.0,
+        "mean_sequence_tokens": 414.13,
+        "mean_supervised_tokens": 45.65
+      },
+      "combined_train": {
+        "samples": 1878,
+        "min_sequence_tokens": 388,
+        "max_sequence_tokens": 458,
+        "median_sequence_tokens": 402.0,
+        "mean_sequence_tokens": 410.53,
+        "mean_supervised_tokens": 45.38
+      },
+      "validation": {
+        "samples": 150,
+        "min_sequence_tokens": 389,
+        "max_sequence_tokens": 434,
+        "median_sequence_tokens": 398.0,
+        "mean_sequence_tokens": 404.67,
+        "mean_supervised_tokens": 44.93
+      }
+    },
+    "max_length": 512,
+    "silent_truncation": false,
+    "eos_and_assistant_masking": "PASS via original SupervisorSFTDataset; test tokenization not performed",
+    "validation_and_test_unchanged": true,
+    "public_reproduction_gap": "Exact historical full SFT rebuild and lexical re-audit require separately authorized original parent/held-out files; public derivative is not hash-equivalent."
+  },
+  "historical_artifacts_verified": 77,
+  "distribution_files_verified": 42,
+  "packaging": "lightweight installed wheel, oracle, ownership, multi verification, imports and CLI help outside both repositories; no Torch or credentials",
+  "not_executed": [
+    "V3 training",
+    "new model inference",
+    "paid APIs",
+    "GPU/cloud jobs",
+    "production execution",
+    "independent final evaluation"
+  ],
+  "diagnostics": "Initial all-TMPDIR-on-Windows-mount pytest capture failure; final run keeps POSIX capture temp and explicit benchmark outputs and the shared execution-test DB on D:, with ordinary auxiliary/capture test temp files kept POSIX. Migration replay caught fixed synthetic policy metadata mismatch; corrected to original unversioned policy. No original expectations or assertions weakened.",
+  "hosted_ci": "Configured for research branch; inspect head-specific GitHub Actions after push. Not asserted passed prospectively.",
+  "source_environment": "Existing Python 3.12 research environment reused; no model/base download or Torch/CUDA installation",
+  "wheel": {
+    "sha256": "d3db0f0e4d7cb135789da2e78559183e45b5a4ed7389bd77fca907a122c2668f",
+    "bytes": 330767,
+    "installed_smoke_checks": 9,
+    "failed": 0,
+    "test_environment": "existing lightweight model-free environment, installed into a separate target outside both repositories"
+  },
+  "frozen_context_suite_regenerated_byte_identically": true,
+  "training_projection_case_selection_reproduced": 15,
+  "source_sft_manifest_sha256": "487a31a2bb69ecbf8028ebf226d19bad1a4ad009433554a14c3a50d7d2965626",
+  "rebuilt_sft_manifest_sha256": "487a31a2bb69ecbf8028ebf226d19bad1a4ad009433554a14c3a50d7d2965626",
+  "evidence_checksums": {
+    "final-qualified-tests.log": "57c025600e7445989978d30e52ed804f44fb919d638a32fac35c56ea959f5ed7",
+    "historical-verification.log": "703df913323848ca554873be1e9bf3f8865352292adcee98d26ee74945b33f43",
+    "evidence-qualified.log": "641a8548d6dc1252e882183c97c66937b2a92f5c9321ad9692e2bdb7a8d484e0",
+    "candidate-audit.log": "56fc7aecb6fff6e76a72adeba6573116d80adcba9ac69fd3faea7cc325829c96",
+    "sft-v3-build.log": "fba7a03b23d06c1777d4fa672e98a7fb70968b53a8550e71c0d0b7b66c172276",
+    "wheel-final-results.json": "b12fc4dce4c282dfd94c6e1eec685837c9081298f9f2311b75eac17fc0ce753f",
+    "actionlint.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dataset-secret-scan.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "context-secret-scan.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

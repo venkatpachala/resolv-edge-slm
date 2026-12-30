@@ -1,0 +1,21 @@
+{
+  "architecture": "v2-gguf-guarded-multi-workflow",
+  "artifacts": {
+    "metrics.json": {
+      "bytes": 3138,
+      "sha256": "1241cac364e5f74785c6804a26bb7c49c8177b2bed6cf75e39003da8ee081345"
+    },
+    "predictions.jsonl": {
+      "bytes": 67632,
+      "sha256": "17026d72be993e59df217d4ffa8e1a2bfdd84ae879e585feb3ab26d8f27e62a7"
+    },
+    "suite.json": {
+      "bytes": 26091,
+      "sha256": "57e52277b933b9b0517c9801505a2239557d91989ab12c7a2bca545a4beea98e"
+    }
+  },
+  "report_version": "0.2",
+  "scenario_count": 18,
+  "suite_id": "edgebench-multi-development-v0.2",
+  "suite_sha256": "8aa075bf15b7038ed961c5c017adda2a2fa6b5b66b996c0a0030631e468fa1c1"
+}

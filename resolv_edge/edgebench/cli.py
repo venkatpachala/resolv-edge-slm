@@ -270,6 +270,14 @@ def verify_report(args):
         print("ARTIFACT INTEGRITY: PASS")
         return 0
 
+    if manifest.get("report_version") == "0.2":
+        from evaluation.verify_day3 import verify_multi
+        metrics = verify_multi(output_dir)
+        print(f"Verified {metrics['scenarios']} multi-workflow records; "
+              f"strict passes {metrics['passed']}/{metrics['scenarios']}")
+        print("ARTIFACT INTEGRITY AND EXECUTION REGRADING: PASS")
+        return 0
+
     expected_files = {
         "metrics.json",
         "predictions.jsonl",

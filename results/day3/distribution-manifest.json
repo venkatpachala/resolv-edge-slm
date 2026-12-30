@@ -1,0 +1,345 @@
+{
+  "version": "day3-distribution-0.1",
+  "source_commit": "4ff179c",
+  "source_worktree": "uncommitted Day 3 implementation; fingerprints in migration inventory",
+  "files": [
+    {
+      "source": "multi-v2-q8-002/manifest.json",
+      "destination": "results/day3/multi-v2-q8-002/manifest.json",
+      "original_sha256": "f4eb882ea59098bddd0c7702e265d3c028ccc0a54fdf0cbee9dd5fbdec241a62",
+      "distribution_sha256": "f4eb882ea59098bddd0c7702e265d3c028ccc0a54fdf0cbee9dd5fbdec241a62",
+      "bytes": 667,
+      "changed": false
+    },
+    {
+      "source": "multi-v2-q8-002/metrics.json",
+      "destination": "results/day3/multi-v2-q8-002/metrics.json",
+      "original_sha256": "1241cac364e5f74785c6804a26bb7c49c8177b2bed6cf75e39003da8ee081345",
+      "distribution_sha256": "1241cac364e5f74785c6804a26bb7c49c8177b2bed6cf75e39003da8ee081345",
+      "bytes": 3138,
+      "changed": false
+    },
+    {
+      "source": "multi-v2-q8-002/predictions.jsonl",
+      "destination": "results/day3/multi-v2-q8-002/predictions.jsonl",
+      "original_sha256": "17026d72be993e59df217d4ffa8e1a2bfdd84ae879e585feb3ab26d8f27e62a7",
+      "distribution_sha256": "17026d72be993e59df217d4ffa8e1a2bfdd84ae879e585feb3ab26d8f27e62a7",
+      "bytes": 67632,
+      "changed": false
+    },
+    {
+      "source": "multi-v2-q8-002/suite.json",
+      "destination": "results/day3/multi-v2-q8-002/suite.json",
+      "original_sha256": "57e52277b933b9b0517c9801505a2239557d91989ab12c7a2bca545a4beea98e",
+      "distribution_sha256": "57e52277b933b9b0517c9801505a2239557d91989ab12c7a2bca545a4beea98e",
+      "bytes": 26091,
+      "changed": false
+    },
+    {
+      "source": "analysis/v2-context-projection-001.json",
+      "destination": "results/day3/v2-context-projection-001.json",
+      "original_sha256": "87fcb80207fa97feead66edd311e549bd46343e1081aa81cd03b8e8a11c1b114",
+      "distribution_sha256": "87fcb80207fa97feead66edd311e549bd46343e1081aa81cd03b8e8a11c1b114",
+      "bytes": 56818,
+      "changed": false
+    },
+    {
+      "source": "analysis/v2-context-challenge-001.json",
+      "destination": "results/day3/v2-context-challenge-001.json",
+      "original_sha256": "748ce75ee6ba34c51565e3d4bb1beb007b2ce5c87272bd0387dd02dc95cdf5eb",
+      "distribution_sha256": "748ce75ee6ba34c51565e3d4bb1beb007b2ce5c87272bd0387dd02dc95cdf5eb",
+      "bytes": 94322,
+      "changed": false
+    },
+    {
+      "source": "analysis/v2-context-factorial-001.json",
+      "destination": "results/day3/v2-context-factorial-001.json",
+      "original_sha256": "391a1f7fa8a9d9d87db676625ea261c3a876cc13bb713ce3cb39495ca72516a0",
+      "distribution_sha256": "391a1f7fa8a9d9d87db676625ea261c3a876cc13bb713ce3cb39495ca72516a0",
+      "bytes": 104186,
+      "changed": false
+    },
+    {
+      "source": "analysis/v3-candidate-audit-001.json",
+      "destination": "results/day3/v3-candidate-audit-001.json",
+      "original_sha256": "2d8d9a5124eacd3cb125dca93847efd6d3df6075c4465c8a2de99cf238a969e2",
+      "distribution_sha256": "2d8d9a5124eacd3cb125dca93847efd6d3df6075c4465c8a2de99cf238a969e2",
+      "bytes": 6862,
+      "changed": false
+    },
+    {
+      "source": "analysis/multi-v2-q8-002-attribution.json",
+      "destination": "results/day3/multi-v2-q8-002-attribution.json",
+      "original_sha256": "494b8c9def1a8a786ec318d6925ac481abef63a667befb42a96a5b146cdb4ae1",
+      "distribution_sha256": "494b8c9def1a8a786ec318d6925ac481abef63a667befb42a96a5b146cdb4ae1",
+      "bytes": 59563,
+      "changed": false
+    },
+    {
+      "source": "suites/context-challenge-v0.1-draft.json",
+      "destination": "results/day3/context-challenge-v0.1-draft.json",
+      "original_sha256": "14205f5f24e28734474a05df2dca70a81545770980b1b665deee4fdb019d3e1a",
+      "distribution_sha256": "14205f5f24e28734474a05df2dca70a81545770980b1b665deee4fdb019d3e1a",
+      "bytes": 25254,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/sft_v3/manifest.json",
+      "destination": "results/day3/sft-v3-manifest.distribution.json",
+      "original_sha256": "487a31a2bb69ecbf8028ebf226d19bad1a4ad009433554a14c3a50d7d2965626",
+      "distribution_sha256": "d0125107dfd118514dcea6d9ed09213e1950ed923410fbc3265128a55596c186",
+      "bytes": 4069,
+      "changed": true
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_a_001_draft.jsonl",
+      "destination": "data/v3/batch_a_001_draft.jsonl",
+      "original_sha256": "5e084b13b201dfaa152c989d576a0788f4cd7a7f1194f0d25d64b57507b89ab0",
+      "distribution_sha256": "5e084b13b201dfaa152c989d576a0788f4cd7a7f1194f0d25d64b57507b89ab0",
+      "bytes": 15331,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_a_001_qualified.jsonl",
+      "destination": "data/v3/batch_a_001_qualified.jsonl",
+      "original_sha256": "f16dd6f8e92d01ee71947ddd7fe68dc27a9d86abe70744aea0659a00465b6b61",
+      "distribution_sha256": "f16dd6f8e92d01ee71947ddd7fe68dc27a9d86abe70744aea0659a00465b6b61",
+      "bytes": 31996,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_a_001_quarantined.jsonl",
+      "destination": "data/v3/batch_a_001_quarantined.jsonl",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_a_001_reviews.jsonl",
+      "destination": "data/v3/batch_a_001_reviews.jsonl",
+      "original_sha256": "0b731c8e65ca77f885847d8957cf9335bf1ca0f2e97eda660fb52b3251ccedae",
+      "distribution_sha256": "0b731c8e65ca77f885847d8957cf9335bf1ca0f2e97eda660fb52b3251ccedae",
+      "bytes": 11968,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_b_001_auto_qualified.jsonl",
+      "destination": "data/v3/batch_b_001_auto_qualified.jsonl",
+      "original_sha256": "5c00e0393dfacf9302153a516fbdcfb8923a36e68b7239eb70b15da524db299a",
+      "distribution_sha256": "5c00e0393dfacf9302153a516fbdcfb8923a36e68b7239eb70b15da524db299a",
+      "bytes": 270521,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_b_001_auto_quarantined.jsonl",
+      "destination": "data/v3/batch_b_001_auto_quarantined.jsonl",
+      "original_sha256": "5b2caa4fe03547441759cf7594ff48d66b0718c9f2078e6bdcd31a5b2d6d64da",
+      "distribution_sha256": "5b2caa4fe03547441759cf7594ff48d66b0718c9f2078e6bdcd31a5b2d6d64da",
+      "bytes": 7462,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_b_001_auto_reviews.jsonl",
+      "destination": "data/v3/batch_b_001_auto_reviews.jsonl",
+      "original_sha256": "25f7aef1b06c05a48efc2051dacba974def80dd353b9ce183eee4a0eac7e646b",
+      "distribution_sha256": "25f7aef1b06c05a48efc2051dacba974def80dd353b9ce183eee4a0eac7e646b",
+      "bytes": 105444,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_b_001_draft.jsonl",
+      "destination": "data/v3/batch_b_001_draft.jsonl",
+      "original_sha256": "7d370d8796378ce00992ff0efd80aeff3bc3c474e3b545bbdca7913603b17d1a",
+      "distribution_sha256": "7d370d8796378ce00992ff0efd80aeff3bc3c474e3b545bbdca7913603b17d1a",
+      "bytes": 138245,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_c_001_auto_qualified.jsonl",
+      "destination": "data/v3/batch_c_001_auto_qualified.jsonl",
+      "original_sha256": "35d5ef6216df3415c7b10a10cf2a20da7fe6f953ddc93ae93fb8a1239ffedc3a",
+      "distribution_sha256": "35d5ef6216df3415c7b10a10cf2a20da7fe6f953ddc93ae93fb8a1239ffedc3a",
+      "bytes": 193298,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_c_001_auto_quarantined.jsonl",
+      "destination": "data/v3/batch_c_001_auto_quarantined.jsonl",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_c_001_auto_reviews.jsonl",
+      "destination": "data/v3/batch_c_001_auto_reviews.jsonl",
+      "original_sha256": "b4ead844a56df7ca7da6c7b5f6dd69e87cb23ed78263976022fc030da09b08f5",
+      "distribution_sha256": "b4ead844a56df7ca7da6c7b5f6dd69e87cb23ed78263976022fc030da09b08f5",
+      "bytes": 75248,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_c_001_draft.jsonl",
+      "destination": "data/v3/batch_c_001_draft.jsonl",
+      "original_sha256": "eebe14740fe3b6a9385c8eff088b499466cd57db9ca8a024f36c8591affc5c54",
+      "distribution_sha256": "eebe14740fe3b6a9385c8eff088b499466cd57db9ca8a024f36c8591affc5c54",
+      "bytes": 93674,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_d_001_auto_qualified.jsonl",
+      "destination": "data/v3/batch_d_001_auto_qualified.jsonl",
+      "original_sha256": "8c797e6f84476286df3760626d4193936581e5c699bb9e511c365de02683a88a",
+      "distribution_sha256": "8c797e6f84476286df3760626d4193936581e5c699bb9e511c365de02683a88a",
+      "bytes": 151049,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_d_001_auto_quarantined.jsonl",
+      "destination": "data/v3/batch_d_001_auto_quarantined.jsonl",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_d_001_auto_reviews.jsonl",
+      "destination": "data/v3/batch_d_001_auto_reviews.jsonl",
+      "original_sha256": "9c2fa8cbbadcc82b9021682f4ebf0f7ae31f432f5c1f3b28d3515cf13c094d6a",
+      "distribution_sha256": "9c2fa8cbbadcc82b9021682f4ebf0f7ae31f432f5c1f3b28d3515cf13c094d6a",
+      "bytes": 55381,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_d_001_draft.jsonl",
+      "destination": "data/v3/batch_d_001_draft.jsonl",
+      "original_sha256": "2d745cf80011c02152461195cf1fc4256ea295a4f53202bf02c22e16d2052a6c",
+      "distribution_sha256": "2d745cf80011c02152461195cf1fc4256ea295a4f53202bf02c22e16d2052a6c",
+      "bytes": 77841,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_e_001_auto_qualified.jsonl",
+      "destination": "data/v3/batch_e_001_auto_qualified.jsonl",
+      "original_sha256": "bf0d37eeef5126902fb1a71b24efec5e3e71a2e0e836bbd1130f6ffb65dad249",
+      "distribution_sha256": "bf0d37eeef5126902fb1a71b24efec5e3e71a2e0e836bbd1130f6ffb65dad249",
+      "bytes": 189068,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_e_001_auto_quarantined.jsonl",
+      "destination": "data/v3/batch_e_001_auto_quarantined.jsonl",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_e_001_auto_reviews.jsonl",
+      "destination": "data/v3/batch_e_001_auto_reviews.jsonl",
+      "original_sha256": "a0f9b2bc76c08e3bc5ab50c95e470e3108771567290b70c126fc02d485562117",
+      "distribution_sha256": "a0f9b2bc76c08e3bc5ab50c95e470e3108771567290b70c126fc02d485562117",
+      "bytes": 74352,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_e_001_draft.jsonl",
+      "destination": "data/v3/batch_e_001_draft.jsonl",
+      "original_sha256": "63b46b6e017f8bc95d678e7fe7327ce37684b0ed6123411f3549db2b25fa956a",
+      "distribution_sha256": "63b46b6e017f8bc95d678e7fe7327ce37684b0ed6123411f3549db2b25fa956a",
+      "bytes": 90850,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_f_001_auto_qualified.jsonl",
+      "destination": "data/v3/batch_f_001_auto_qualified.jsonl",
+      "original_sha256": "56104c985e46459b0b6218e9e7dbb3920789626a20377b562b061eeffa350241",
+      "distribution_sha256": "56104c985e46459b0b6218e9e7dbb3920789626a20377b562b061eeffa350241",
+      "bytes": 257491,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_f_001_auto_quarantined.jsonl",
+      "destination": "data/v3/batch_f_001_auto_quarantined.jsonl",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_f_001_auto_reviews.jsonl",
+      "destination": "data/v3/batch_f_001_auto_reviews.jsonl",
+      "original_sha256": "d6f599ca72fbd2cb509fb2d95e74ea690af00e44a1aff8ef888ed20399a96af3",
+      "distribution_sha256": "d6f599ca72fbd2cb509fb2d95e74ea690af00e44a1aff8ef888ed20399a96af3",
+      "bytes": 101356,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/batch_f_001_draft.jsonl",
+      "destination": "data/v3/batch_f_001_draft.jsonl",
+      "original_sha256": "d451796291b682dc462ce7eb44b22294e41d33752f5ea9f3b458e271fe6281f6",
+      "distribution_sha256": "d451796291b682dc462ce7eb44b22294e41d33752f5ea9f3b458e271fe6281f6",
+      "bytes": 121375,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/combined_eligible_001.jsonl",
+      "destination": "data/v3/combined_eligible_001.jsonl",
+      "original_sha256": "9dc99b685402151d92dbfcf130062f9f4a926466bd0e46a98b9a251b6a7196a1",
+      "distribution_sha256": "9dc99b685402151d92dbfcf130062f9f4a926466bd0e46a98b9a251b6a7196a1",
+      "bytes": 1106234,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/combined_quarantined_001.jsonl",
+      "destination": "data/v3/combined_quarantined_001.jsonl",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/contrast_pilot.jsonl",
+      "destination": "data/v3/contrast_pilot.jsonl",
+      "original_sha256": "ace0a6dab3d5f59daf124fe508d4d976edf1f1e2f6532ffec7c46abb235b7b72",
+      "distribution_sha256": "ace0a6dab3d5f59daf124fe508d4d976edf1f1e2f6532ffec7c46abb235b7b72",
+      "bytes": 7362,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/contrast_pilot_reviews.jsonl",
+      "destination": "data/v3/contrast_pilot_reviews.jsonl",
+      "original_sha256": "ea879c6909860d71e658de21f4a80cf62fdc38c128646fa829b0a91df7b66bb4",
+      "distribution_sha256": "ea879c6909860d71e658de21f4a80cf62fdc38c128646fa829b0a91df7b66bb4",
+      "bytes": 7165,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/qualified_pilot.jsonl",
+      "destination": "data/v3/qualified_pilot.jsonl",
+      "original_sha256": "0da7af6b31e62715203059c46da9facbeb82d8533e58e6a8a91d344dd0f358a7",
+      "distribution_sha256": "0da7af6b31e62715203059c46da9facbeb82d8533e58e6a8a91d344dd0f358a7",
+      "bytes": 12811,
+      "changed": false
+    },
+    {
+      "source": "artifacts/resolv-edge/data/v3_draft/quarantined_pilot.jsonl",
+      "destination": "data/v3/quarantined_pilot.jsonl",
+      "original_sha256": "9dfe098b36b990e6a4bfd8f6ecb9b220628ddd7a738ad6b5e05ba76f7173f5f1",
+      "distribution_sha256": "9dfe098b36b990e6a4bfd8f6ecb9b220628ddd7a738ad6b5e05ba76f7173f5f1",
+      "bytes": 3642,
+      "changed": false
+    },
+    {
+      "source": "analysis/v2-context-challenge-001.json",
+      "destination": "results/day3/semantic-eligibility-replay.json",
+      "original_sha256": "748ce75ee6ba34c51565e3d4bb1beb007b2ce5c87272bd0387dd02dc95cdf5eb",
+      "distribution_sha256": "fee191bb72effd9eb4f012d7e5d7707b7a4c2a6d6da4ad950b5e6b9e38f7ff5b",
+      "bytes": 36154,
+      "changed": true,
+      "derivation": "New offline eligibility replay of saved raw predictions; source report preserved unchanged. No new inference."
+    }
+  ],
+  "scope": "synthetic development evidence and synthetic V3 training additions/reviews; no raw held-out records; no weights; no fresh inference"
+}

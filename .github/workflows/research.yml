@@ -1,7 +1,7 @@
 name: Research reproduction checks
 on:
   push:
-    branches: [main]
+    branches: [main, research/post-v2-edgebench]
   pull_request:
 permissions:
   contents: read
@@ -17,6 +17,14 @@ jobs:
       - run: python -m pytest -q
       - run: resolv-edge doctor
       - run: python -m evaluation.summarize_results --check
+      - name: Verify Day 3 evidence and V3 annotation provenance without inference
+        run: |
+          python -m evaluation.verify_day3
+          edgebench verify --output ./results/day3/multi-v2-q8-002
+      - name: Import installed Day 3 modules outside the checkout without training dependencies
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -c "import sys; import resolv_edge.planning.deterministic_v2, resolv_edge.edgebench.semantic_eligibility, resolv_edge.data.build_sft_v3; assert all(m not in sys.modules for m in ['db', 'workflows', 'controlplane', 'torch', 'transformers', 'openai'])"
       - name: Import standalone research modules without product dependencies
         run: python -c "import resolv_edge.planning.deterministic, resolv_edge.edgebench.adapters, resolv_edge.edgebench.cli"
       - name: Execute annotated oracle without model weights

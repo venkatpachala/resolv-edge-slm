@@ -1,5 +1,6 @@
 # Post-V2 migration inventory
 
+> Historical initial post-V2 inventory. The [Day 3 migration](day3.md) now qualifies the formerly excluded V3 pipeline and adds multi-workflow/context research; see its [current file inventory](day3-inventory.json). The original release record below is retained.
 Source baseline: `754603c3588e2af5c714df91502bf5dbf9b585b1` on `feat/resolv-edge`; destination baseline: `ea07914` on `main`. Source had untracked research implementations; destination had modified paper documentation and untracked paper/content assets. Owner files are excluded from staging and preserved by local hash checks. Complete private audit snapshots are retained outside Git. No product main branch is changed.
 
 This is an explicit allowlist, not a directory mirror. Core source qualification: **177 passed** in a fresh isolated SQLite database with mock business tools. Publication qualification of adapted files is recorded separately.
