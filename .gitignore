@@ -32,3 +32,7 @@ data/*.csv
 .idea/
 *.code-workspace
 *.tmp
+
+# Reviewed synthetic ownership-ablation evidence only
+!results/edgebench/authorization-source-001/predictions.jsonl
+!results/edgebench/authorization-standalone-001/predictions.jsonl

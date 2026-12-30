@@ -7,7 +7,23 @@ from sqlalchemy import select
 
 from resolv_edge.execution.infrastructure import automation_enabled
 from resolv_edge.execution.infrastructure import current_tools_mode
+from typing import Callable, Sequence
 
+from resolv_edge.edgebench.authorization import (
+    AuthorizationDecision,
+    OrderOwnership,
+    TrackingSubject,
+    authorize_tracking,
+)
+
+from resolv_edge.edgebench.references import (
+    ReferenceResolution,
+)
+
+from resolv_edge.edgebench.consistency import (
+    ConsistencyDecision,
+    compile_guarded_plan,
+)
 from resolv_edge.execution.models import (
     WorkflowRunRow,
     WorkflowStepRow,
@@ -80,7 +96,35 @@ class ScenarioTools:
     Does not delegate to real tools.
     """
 
-    def __init__(self, environment):
+
+    def __init__(
+        self,
+        environment,
+        *,
+        authorization_subject: TrackingSubject | None = None,
+        ownership: Sequence[OrderOwnership] | None = None,
+    ):
+
+        if (
+            (authorization_subject is None)
+            != (ownership is None)
+        ):
+
+            raise ValueError(
+                "Tool authorization requires both "
+                "subject and ownership evidence"
+            )
+
+        self._authorization_subject = (
+            authorization_subject
+        )
+
+        self._ownership = (
+            tuple(ownership)
+            if ownership is not None
+            else None
+        )
+
         self.trace = TraceRecorder()
 
         self.orders = {
@@ -89,6 +133,7 @@ class ScenarioTools:
             )
             for order in environment.mock_orders
         }
+
 
     def get(self, name):
 
@@ -109,13 +154,44 @@ class ScenarioTools:
 
         return invoke
 
+
     def _get_order(self, params):
 
         order_id = params.get("order_id")
 
+        # Independently authorize the actual
+        # tool argument before resource lookup.
+
+        if self._authorization_subject is not None:
+
+            if self._ownership is None:
+
+                raise RuntimeError(
+                    "Missing tool ownership evidence"
+                )
+
+            authorization = authorize_tracking(
+                subject=self._authorization_subject,
+                order_id=order_id,
+                ownership=self._ownership,
+            )
+
+            if not authorization.allowed:
+
+                return {
+                    "status": "error",
+                    "error_code": "resource_not_authorized",
+                    "error": "Resource access denied",
+                    "retryable": False,
+                }
+
+        # Resource lookup only occurs after
+        # authorization has succeeded.
+
         order = self.orders.get(order_id)
 
         if order is None:
+
             return {
                 "status": "error",
                 "error_code": "order_not_found",
@@ -127,6 +203,7 @@ class ScenarioTools:
             "status": "success",
             "data": order.model_dump(),
         }
+
 
     @staticmethod
     def _reject_tool(params):
@@ -225,8 +302,71 @@ def execute_with_decision(
     world,
     configure_tracking,
     compiler_inputs: CompilerInputs | None,
+    enforce_consistency: bool = False,
+    reference: ReferenceResolution | None = None,
+    on_consistency: (
+        Callable[[ConsistencyDecision], None] | None
+    ) = None,
+    enforce_authorization: bool = False,
+    ownership: Sequence[OrderOwnership] | None = None,
+    on_authorization: (
+        Callable[[AuthorizationDecision], None] | None
+    ) = None,
 ):
+    """Execute a semantic decision in an isolated research runtime.
+
+    The historical compiler remains the default baseline.
+
+    Guarded execution requires independent reference
+    evidence for every accepted semantic prediction.
+    """
+
     require_isolated_runtime()
+
+    # -------------------------------------
+    # Authorization configuration
+    # -------------------------------------
+
+    if enforce_authorization:
+
+        if ownership is None:
+
+            raise ValueError(
+                "Guarded authorization requires "
+                "explicit ownership evidence"
+            )
+
+    elif (
+        ownership is not None
+        or on_authorization is not None
+    ):
+
+        raise ValueError(
+            "Authorization arguments require "
+            "enforce_authorization=True"
+        )
+
+
+    if enforce_consistency:
+
+        if (
+            compiler_inputs is not None
+            and reference is None
+        ):
+            raise ValueError(
+                "Guarded execution requires "
+                "independent reference evidence"
+            )
+
+    elif (
+        reference is not None
+        or on_consistency is not None
+    ):
+
+        raise ValueError(
+            "Consistency arguments require "
+            "enforce_consistency=True"
+        )
 
 
     tracking_enabled = (
@@ -238,9 +378,34 @@ def execute_with_decision(
         tracking_enabled
     )
 
+
+    authorization_subject = None
+
+    if enforce_authorization:
+
+        if ownership is None:
+
+            raise RuntimeError(
+                "Missing ownership evidence"
+            )
+
+        # Both authorization checkpoints use the
+        # same immutable ownership snapshot.
+
+        ownership = tuple(ownership)
+
+        authorization_subject = TrackingSubject(
+            tenant_id=world["tenant_id"],
+            customer_id=world["customer_id"],
+            auth_level=environment.auth_level,
+        )
+
     tools = ScenarioTools(
-        environment
+        environment,
+        authorization_subject=authorization_subject,
+        ownership=ownership,
     )
+
 
     workflow_engine = WorkflowEngine(
         tool_registry=tools,
@@ -267,11 +432,40 @@ def execute_with_decision(
             order=None,
         )
 
-    decision = compile_plan(
-        **compiler_inputs.as_kwargs(
-            scenario_id
+    # -------------------------------------
+    # Select research compiler architecture
+    # -------------------------------------
+
+    if enforce_consistency:
+
+        if reference is None:
+            raise RuntimeError(
+                "Missing guarded reference evidence"
+            )
+
+        consistency = compile_guarded_plan(
+            request_id=scenario_id,
+            inputs=compiler_inputs,
+            reference=reference,
         )
-    )
+
+        # Preserve independent guard evidence
+        # for experiment telemetry.
+
+        if on_consistency is not None:
+            on_consistency(consistency)
+
+        decision = consistency.effective_decision
+
+    else:
+
+        # Historical baseline remains unchanged.
+
+        decision = compile_plan(
+            **compiler_inputs.as_kwargs(
+                scenario_id
+            )
+        )
 
     # -------------------------------------
     # Noncompiled decisions
@@ -319,6 +513,69 @@ def execute_with_decision(
         tool_registry=tools,
         tools_mode="mock",
     )
+
+
+    # -------------------------------------
+    # Independent resource authorization
+    # -------------------------------------
+
+    if enforce_authorization:
+
+        if ownership is None:
+
+            raise RuntimeError(
+                "Missing ownership evidence"
+            )
+
+        subject = TrackingSubject(
+            tenant_id=context.tenant_id,
+            customer_id=context.customer_id,
+            auth_level=context.auth_level,
+        )
+
+        authorization = authorize_tracking(
+            subject=subject,
+            order_id=context.slots.get("order_id"),
+            ownership=ownership,
+        )
+
+        if on_authorization is not None:
+
+            on_authorization(authorization)
+
+        if not authorization.allowed:
+
+            if read_run_ids(case_id):
+
+                raise RuntimeError(
+                    "Unauthorized workflow was created"
+                )
+
+            if tools.trace.tool_call_count != 0:
+
+                raise RuntimeError(
+                    "Unauthorized tool was invoked"
+                )
+
+            execution_outcome = (
+                "authorization_waiting_auth"
+                if authorization.outcome == "waiting_auth"
+                else "authorization_rejected"
+            )
+
+            return ObservedExecution(
+                scenario_id=scenario_id,
+                compiler_outcome=decision.outcome,
+                compiler_reason=decision.reason,
+                workflow=plan.workflow,
+                execution_outcome=execution_outcome,
+                tool_calls=(
+                    tools.trace.observed_tool_calls()
+                ),
+                final_steps=[],
+                order=None,
+            )
+
 
     try:
 

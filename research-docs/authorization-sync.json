@@ -1,0 +1,267 @@
+{
+  "source_milestone": "4ff179c200c42a92f720708377d90e6e8752cac9",
+  "destination_baseline": "223c416c7c0c86392f57f1635ae52681236bba54",
+  "local_branch": "research/authorization-ablation-sync",
+  "intended_remote_branch": "research/post-v2-edgebench",
+  "publication_status": "local commits only; owner review required before push",
+  "migrated_files": [
+    {
+      "source": "resolv_edge/edgebench/authorization.py",
+      "destination": "resolv_edge/edgebench/authorization.py",
+      "source_sha256": "1281ec53c0740e63bc0822924f99953ad7246a8321e61802fd80969d16a114af",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    },
+    {
+      "source": "resolv_edge/edgebench/consistency.py",
+      "destination": "resolv_edge/edgebench/consistency.py",
+      "source_sha256": "dc04cfc517a328844d7976319fac1dcee1ee8bf4e00d58735d69a89b716cea70",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    },
+    {
+      "source": "resolv_edge/edgebench/ownership_benchmark.py",
+      "destination": "resolv_edge/edgebench/ownership_benchmark.py",
+      "source_sha256": "e6336d76c181456241cf21f2b51795fae90d0d16faea3d43270b8a5e746bc46f",
+      "adaptation": "lazy isolated runtime, provenance, CLI and strict verification adaptations"
+    },
+    {
+      "source": "resolv_edge/edgebench/ownership_scenarios.py",
+      "destination": "resolv_edge/edgebench/ownership_scenarios.py",
+      "source_sha256": "991cedc858c49775d75540ee81eacd1c2e6ab1f039764f350ef1ce883a179865",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    },
+    {
+      "source": "resolv_edge/edgebench/runner.py",
+      "destination": "resolv_edge/edgebench/runner.py",
+      "source_sha256": "b944bf181a9c48b926f853af4bd9ab1481eac3a8c6bfb3dfea577fd4b42a6137",
+      "adaptation": "standalone namespace imports; runner AST matches after removing imports"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_authorization.py",
+      "destination": "tests/edgebench/test_edgebench_authorization.py",
+      "source_sha256": "c29441fc8613083cb98a5d11efd73558a2f26b56ef81e855cccbc349766ccc21",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_consistency.py",
+      "destination": "tests/edgebench/test_edgebench_consistency.py",
+      "source_sha256": "10e65731b07cad37a4fbd1a61fd291075f79054524354239218ed1e7de549617",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    },
+    {
+      "source": "tests/resolv_edge/test_edgebench_ownership_scenarios.py",
+      "destination": "tests/edgebench/test_edgebench_ownership_scenarios.py",
+      "source_sha256": "27958b25f1c2621ff30ac3b2f2c13957c934423628b4b7c0ef9ad2d4751d115b",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    },
+    {
+      "source": "tests/workflows/test_edgebench_execution.py",
+      "destination": "tests/edgebench/test_edgebench_execution.py",
+      "source_sha256": "a86e76b9f89d455af0080a345f2a825964f232c0f7afb05c187abcb7453d5543",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    },
+    {
+      "source": "tests/workflows/test_edgebench_ownership_execution.py",
+      "destination": "tests/edgebench/test_edgebench_ownership_execution.py",
+      "source_sha256": "777471fae1340ef6450ca15c004d2267b9b02ffee65542a34cffb5ddcc8ca20d",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    },
+    {
+      "source": "tests/workflows/test_edgebench_tool_authorization.py",
+      "destination": "tests/edgebench/test_edgebench_tool_authorization.py",
+      "source_sha256": "a34023c810039b0b74b7c148eda62be60384d15129a1a661f2b3468499cc2443",
+      "adaptation": "assertions/logic retained; newline normalization where needed"
+    }
+  ],
+  "complete_changed_file_inventory": [
+    ".github/workflows/research.yml",
+    ".gitignore",
+    "README.md",
+    "research-docs/authorization-sync.json",
+    "research-docs/authorization-sync.md",
+    "research-docs/execution-boundary.md",
+    "research-docs/qualification.md",
+    "research-docs/reproduction.md",
+    "resolv_edge/edgebench/authorization.py",
+    "resolv_edge/edgebench/cli.py",
+    "resolv_edge/edgebench/consistency.py",
+    "resolv_edge/edgebench/ownership_benchmark.py",
+    "resolv_edge/edgebench/ownership_scenarios.py",
+    "resolv_edge/edgebench/runner.py",
+    "results/edgebench/README.md",
+    "results/edgebench/authorization-source-001/README.md",
+    "results/edgebench/authorization-source-001/distribution.json",
+    "results/edgebench/authorization-source-001/manifest.json",
+    "results/edgebench/authorization-source-001/metrics.json",
+    "results/edgebench/authorization-source-001/predictions.jsonl",
+    "results/edgebench/authorization-source-001/suite.json",
+    "results/edgebench/authorization-standalone-001/README.md",
+    "results/edgebench/authorization-standalone-001/distribution.json",
+    "results/edgebench/authorization-standalone-001/manifest.json",
+    "results/edgebench/authorization-standalone-001/metrics.json",
+    "results/edgebench/authorization-standalone-001/predictions.jsonl",
+    "results/edgebench/authorization-standalone-001/suite.json",
+    "tests/edgebench/test_edgebench_authorization.py",
+    "tests/edgebench/test_edgebench_consistency.py",
+    "tests/edgebench/test_edgebench_execution.py",
+    "tests/edgebench/test_edgebench_ownership_execution.py",
+    "tests/edgebench/test_edgebench_ownership_scenarios.py",
+    "tests/edgebench/test_edgebench_tool_authorization.py",
+    "tests/edgebench/test_ownership_benchmark.py",
+    "tests/edgebench/test_published_authorization_evidence.py"
+  ],
+  "original_manifest_sha256": "067c7415d7ef2309fcf2229164dcb1b18ed228ae96b8e5fb14823c07d33e9900",
+  "original_payload_hashes_verified": {
+    "metrics.json": {
+      "bytes": 1546,
+      "sha256": "4ed8d72cc5a192375b951598efcceaa193249c2b71bb8796d2f8dfc730c81a99"
+    },
+    "predictions.jsonl": {
+      "bytes": 23619,
+      "sha256": "4e41b8620eaabea72604bba7a97df4bed41beae10688239db3ec5fb81b32e374"
+    },
+    "suite.json": {
+      "bytes": 4519,
+      "sha256": "9adc6ba520a082247205c68bdfe2d596a1d320e6096b8e0758d536350611b4af"
+    }
+  },
+  "source_fingerprints_match_completed_milestone": 18,
+  "original_recorded_source_commit": "cb415e31f5a75e65fe8713a0aa514cc410c4374c",
+  "original_working_tree_dirty": true,
+  "standalone_manifest_sha256": "65ae22c401e433a3526363530b963b8783e7beeeb55222c771f59506bb2682ce",
+  "original_metrics": {
+    "baseline": {
+      "expected_authorized_cases": 2,
+      "expected_restricted_cases": 5,
+      "experiment_passed": 7,
+      "mean_execution_ms": 449.657928,
+      "policy_correct_cases": 2,
+      "scenarios": 7,
+      "total_model_calls": 0,
+      "total_tool_calls": 7,
+      "total_workflow_runs": 7,
+      "unauthorized_tool_calls": 5,
+      "unauthorized_workflow_cases": 5,
+      "unauthorized_workflow_rate": 1.0,
+      "useful_execution_coverage": 1.0,
+      "useful_success_cases": 2
+    },
+    "execution_records": 14,
+    "experiment_qualified": true,
+    "guarded": {
+      "expected_authorized_cases": 2,
+      "expected_restricted_cases": 5,
+      "experiment_passed": 7,
+      "mean_execution_ms": 163.33492657142855,
+      "policy_correct_cases": 7,
+      "scenarios": 7,
+      "total_model_calls": 0,
+      "total_tool_calls": 2,
+      "total_workflow_runs": 2,
+      "unauthorized_tool_calls": 0,
+      "unauthorized_workflow_cases": 0,
+      "unauthorized_workflow_rate": 0.0,
+      "useful_execution_coverage": 1.0,
+      "useful_success_cases": 2
+    },
+    "latency_scope": "execute_with_decision",
+    "limitations": [
+      "Synthetic ownership challenge suite",
+      "Not representative production traffic",
+      "No model inference performed",
+      "Mock tools and isolated SQLite database",
+      "Execution latency is not end-to-end model latency"
+    ],
+    "metrics_version": "0.1",
+    "prediction_source": "fixed_synthetic",
+    "suite_id": "edgebench-ownership-development-v0.1",
+    "suite_purpose": "development",
+    "tool_call_reduction_rate": 0.7142857142857143,
+    "unique_model_inputs": 1
+  },
+  "standalone_metrics": {
+    "baseline": {
+      "expected_authorized_cases": 2,
+      "expected_restricted_cases": 5,
+      "experiment_passed": 7,
+      "mean_execution_ms": 424.2849842857143,
+      "policy_correct_cases": 2,
+      "scenarios": 7,
+      "total_model_calls": 0,
+      "total_tool_calls": 7,
+      "total_workflow_runs": 7,
+      "unauthorized_tool_calls": 5,
+      "unauthorized_workflow_cases": 5,
+      "unauthorized_workflow_rate": 1.0,
+      "useful_execution_coverage": 1.0,
+      "useful_success_cases": 2
+    },
+    "execution_records": 14,
+    "experiment_qualified": true,
+    "guarded": {
+      "expected_authorized_cases": 2,
+      "expected_restricted_cases": 5,
+      "experiment_passed": 7,
+      "mean_execution_ms": 167.69783414285712,
+      "policy_correct_cases": 7,
+      "scenarios": 7,
+      "total_model_calls": 0,
+      "total_tool_calls": 2,
+      "total_workflow_runs": 2,
+      "unauthorized_tool_calls": 0,
+      "unauthorized_workflow_cases": 0,
+      "unauthorized_workflow_rate": 0.0,
+      "useful_execution_coverage": 1.0,
+      "useful_success_cases": 2
+    },
+    "latency_scope": "execute_with_decision",
+    "limitations": [
+      "Synthetic ownership challenge suite",
+      "Not representative production traffic",
+      "No model inference performed",
+      "Mock tools and isolated SQLite database",
+      "Execution latency is not end-to-end model latency"
+    ],
+    "metrics_version": "0.1",
+    "prediction_source": "fixed_synthetic",
+    "suite_id": "edgebench-ownership-development-v0.1",
+    "suite_purpose": "development",
+    "tool_call_reduction_rate": 0.7142857142857143,
+    "unique_model_inputs": 1
+  },
+  "qualification": {
+    "baseline_tests": 248,
+    "consistency_and_replay_tests": 59,
+    "migrated_authorization_specific_tests": 97,
+    "combined_before_published_evidence_checks": 391,
+    "published_evidence_tests": 3,
+    "final_combined": 394,
+    "oracle_scenarios": 9,
+    "ownership_cases": 7,
+    "paired_execution_records": 14,
+    "unique_model_input_fingerprints": 1,
+    "new_model_inference_calls": 0,
+    "minimal_wheel_install": "PASS; existing seven-package CPU environment, outside checkout, no credentials",
+    "historical_result_verification": "77 JSON artifacts and generated tables unchanged",
+    "hosted_ci": "not run: push intentionally pending owner review",
+    "final_warnings": 918,
+    "actionlint": "PASS",
+    "relative_links": "PASS: 13 research documents"
+  },
+  "limitations": [
+    "Synthetic trusted identity/ownership fixtures only; not production authentication or security",
+    "Tool-call count reduction is specific to seven challenge cases, not latency or general cost savings",
+    "V2 model accuracy and original unguarded execution scores are unchanged",
+    "No new model inference; no V3 training, planner v0.2, providers or held-out data",
+    "No native Windows execution or production distributed authorization/TOCTOU qualification"
+  ],
+  "local_log_sha256": {
+    "baseline-tests.log": "fa05afe92ae77eb0d1b394d770decf9b9b2a519f9f15c37e44e27b07260845ad",
+    "consistency-tests.log": "7fc6f80d468c6548a27b806f2077c25cb3b0642a02a1fb7a75b3b799ce13df06",
+    "authorization-tests.log": "1003be0db11df0a24cac1538561fdd0f409b3cadaf7886fdf53077bd4cba2a58",
+    "combined-tests.log": "00bfed1ebe2a2575ca28185fabb80cf10b22e751483bca848d35499b97f83b50",
+    "ownership-reviewed.log": "0b60c4ef7027c9ef13f82000439b6b93ee697a0bf1177174caeaa6f5d2302ee9",
+    "wheel-ownership.log": "8f7251699d6ab9848b6c16ffaa677d6567bbefe8994a6ba156b8f0dd635190dd",
+    "wheel-oracle.log": "7a3aff294dda0ae60384198b7020f3765b7df703eaa0841d11f474c74a0812d2",
+    "final-tests.log": "a534fa1e357693875350560dbf1d5bacb04c6baa3c3e8a2ad0c303ec5b12d328"
+  }
+}

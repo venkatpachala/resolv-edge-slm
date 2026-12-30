@@ -12,7 +12,7 @@ The source owner authorized publication into this Apache-2.0 research distributi
 |---|---|---|
 | Product DB configuration, migrations, PostgreSQL/RLS | Selected original ORM tables in a new SQLite database | No production migration, RLS or multi-process PostgreSQL qualification claim |
 | Memory/conversation service | Synthetic persisted session/case factory | No production session/authentication API or conversational memory service |
-| Tenant YAML policy loader | Fixed order-status policy requiring identified auth; original rank/decision functions | No configurable policy packs, merchant policy semantics or resource-ownership authorization |
+| Tenant YAML policy loader | Fixed order-status policy requiring identified auth; original rank/decision functions | No configurable policy packs or merchant policy semantics; optional synthetic ownership authorization is a separate runner boundary |
 | Capability resolution | Explicit per-tenant SQLite `order_status` boolean; all else denied | No product fallback to tenant files or legacy headers |
 | Workflow registry | Original two tracking steps only | Refund, cancellation and other workflows cannot be started |
 | Tool invocation/audit service | Explicit callable tracking mock, original error classification/result normalization; EdgeBench trace | No provider fallback, credentials, product audit service or financial operations |
@@ -31,4 +31,4 @@ The oracle gets annotated semantic ground truth. The V2 adapter gets observable 
 
 A new canonical absolute path inside a fresh `resolv-edge-*` directory must match `DATABASE_URL`; an existing database is refused on first import. CLI setup overrides inherited database configuration and tools mode before importing database modules. PostgreSQL and live tools are unsupported. Explicit mock tools contain only synthetic order fields. Credentials, authentication keys, remote model calls and company infrastructure are unnecessary for oracle execution.
 
-The fixed auth ladder is not an independent order-ownership check. The privacy scenario exposes this limitation: an incorrect semantic prediction can cause an unexpected synthetic lookup. An already authenticated synthetic case is not proof of authorization to access a requested resource. Independent ownership enforcement and broader multi-turn safety are future work.
+The fixed auth ladder is not an independent order-ownership check. The privacy scenario exposes this limitation: an incorrect semantic prediction can cause an unexpected synthetic lookup. An already authenticated synthetic case is not proof of authorization to access a requested resource. An optional independently evaluated synthetic ownership boundary is now available at workflow and mock-tool invocation; it does not alter the historical default. Production identity/resource adapters and broader multi-turn safety remain future work. See [the authorization milestone](authorization-sync.md).

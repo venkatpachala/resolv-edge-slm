@@ -1,0 +1,24 @@
+{
+  "distribution_version": "1",
+  "experiment_origin": "new standalone experiment",
+  "original_files_unchanged": true,
+  "review": "Synthetic ownership fixtures and fixed semantic predictions; no real customer data, held-out records, credentials or owner filesystem paths",
+  "artifacts": {
+    "manifest.json": {
+      "bytes": 5613,
+      "sha256": "65ae22c401e433a3526363530b963b8783e7beeeb55222c771f59506bb2682ce"
+    },
+    "metrics.json": {
+      "bytes": 1553,
+      "sha256": "951390a057f1895e29b92c66e629ea7f5b32d3f87647a3b514109c453adb0f38"
+    },
+    "predictions.jsonl": {
+      "bytes": 23617,
+      "sha256": "b39a0fc43c2c9d30d02e455a0c858542fe97852576ecfc3c6892c7531333f5da"
+    },
+    "suite.json": {
+      "bytes": 4519,
+      "sha256": "9adc6ba520a082247205c68bdfe2d596a1d320e6096b8e0758d536350611b4af"
+    }
+  }
+}

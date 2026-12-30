@@ -21,8 +21,13 @@ jobs:
         run: python -c "import resolv_edge.planning.deterministic, resolv_edge.edgebench.adapters, resolv_edge.edgebench.cli"
       - name: Execute annotated oracle without model weights
         run: edgebench run --architecture oracle-deterministic --suite development --output ./artifacts/edgebench/ci-oracle
+      - name: Execute fixed-semantic ownership ablation without model inference
+        run: edgebench ownership --output ./artifacts/edgebench/ci-ownership
       - name: Verify generated and published experiment artifacts
         run: |
           edgebench verify --output ./artifacts/edgebench/ci-oracle
           edgebench verify --output ./results/edgebench/oracle-001
           edgebench verify --output ./results/edgebench/v2-q8-001
+          edgebench verify --output ./artifacts/edgebench/ci-ownership
+          edgebench verify --output ./results/edgebench/authorization-source-001
+          edgebench verify --output ./results/edgebench/authorization-standalone-001

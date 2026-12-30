@@ -238,6 +238,11 @@ def run_benchmark(args):
     return 1 if report["failed"] else 0
 
 
+def run_ownership(args):
+    from resolv_edge.edgebench.ownership_benchmark import main as ownership_main
+    return ownership_main(["--output", args.output])
+
+
 def verify_report(args):
     """Verify the recorded experiment artifact bytes."""
 
@@ -254,6 +259,16 @@ def verify_report(args):
             encoding="utf-8"
         )
     )
+
+    if manifest.get("experiment") == "resource_authorization_ablation":
+        from resolv_edge.edgebench.ownership_benchmark import verify_artifacts
+        try:
+            metrics = verify_artifacts(output_dir)
+        except (KeyError, TypeError) as exc:
+            raise ValueError("Malformed authorization artifact structure") from exc
+        print(f"Verified {metrics['execution_records']} paired ownership records")
+        print("ARTIFACT INTEGRITY: PASS")
+        return 0
 
     expected_files = {
         "metrics.json",
@@ -385,6 +400,12 @@ def build_parser():
     run_parser.set_defaults(
         handler=run_benchmark
     )
+
+    ownership_parser = subcommands.add_parser(
+        "ownership", help="Run the fixed-semantic resource authorization ablation",
+    )
+    ownership_parser.add_argument("--output", required=True)
+    ownership_parser.set_defaults(handler=run_ownership)
 
     verify_parser = subcommands.add_parser(
         "verify",

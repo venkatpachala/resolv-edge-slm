@@ -1,5 +1,7 @@
 # Post-V2 distribution qualification
 
+This is the original 2026-12-29 distribution record. For the subsequent completed consistency/resource-authorization milestone and its fresh 394-test qualification, see [the authorization sync report](authorization-sync.md). Historical measurements below remain unchanged.
+
 Executed on 2026-12-29. [Machine-readable evidence](qualification.json) records measured summaries and local log hashes. Raw logs, database files, local paths and model weights are not published.
 
 | Check | Actual result |
