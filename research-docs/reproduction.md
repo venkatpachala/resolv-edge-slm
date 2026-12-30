@@ -41,7 +41,7 @@ Optional `EDGEBENCH_TMPDIR` places test databases on a drive with physical free 
 
 ## Dataset development
 
-The local V3 contrast-generation/review/import scripts are deliberately not distributed as a qualified workflow. The batch reviewer is incomplete; other scripts depend on local historical split and human-review files and lack dedicated regressions, complete semantic review, near-duplicate controls and token-length qualification. No raw held-out records or provisional training dataset is published here. V3 is not trained.
+Day 3 now distributes the complete V3 synthetic generation/review/import/audit/build pipeline, qualified addition records and provenance. V3 is **dataset-qualified, training pending**. Public structural/evidence verification needs no private data. Exact full SFT rebuilding and lexical re-auditing require separately authorized original historical split files, including the excluded held-out split; the notice-bearing public V2 derivative has different hashes. See [Day 3 methods and exact commands](day3.md). No raw held-out record is published.
 
 ## Optional resource-authorization ablation
 

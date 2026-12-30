@@ -8,7 +8,7 @@ Research on task-specialized small language models for reliable agentic executio
 
 V1/V2 investigated a QLoRA-tuned **Qwen2.5-1.5B-Instruct** supervisor. V2 achieved 79.33% routing accuracy on 150 validation examples, but accepted 18/60 false-proceed cases. Routing scores alone could not establish reliable downstream behavior. The post-V2 work adds a bounded deterministic compiler, reference resolution and EdgeBench, which grades persisted execution and actual mock-tool calls.
 
-**V3 has not been trained.** Learned planning, broader multi-turn understanding, production resource-ownership integrations and selective larger-model delegation remain research objectives. Independent consistency and synthetic resource-authorization checks are now implemented as optional research boundaries.
+**V3 is dataset-qualified, training pending.** The 478 new synthetic contrast records expand the historical training inventory to 1,878. Learned planning, broader multi-turn understanding, production resource-ownership integrations and selective larger-model delegation remain research objectives; no V3 model improvement is claimed.
 
 ## Architectures
 
@@ -62,13 +62,14 @@ flowchart LR
 ## Implemented scope
 
 - V1/V2 data preparation, QLoRA training, inference backends, GGUF conversion, artifact downloads and historical analysis.
-- Deterministic tracking compiler with explicit clarify/out-of-scope outcomes; it does not generate arbitrary tool plans.
+- Preserved tracking-only compiler plus a versioned compiler for guarded tracking and cancellation eligibility; neither generates arbitrary tool plans or performs an actual cancellation.
 - Versioned benchmark contracts, nine frozen synthetic development scenarios, reference resolution and V2 model adapters.
 - Execution tracing, strict verification, metrics, immutable report creation and artifact integrity CLI.
 - Optional independent consistency checks and immutable synthetic resource-authorization contracts, enforced before workflow creation and before mock resource lookup.
-- A separately qualified standalone extraction of the original durable tracking runner, with SQLite persistence, retries, idempotency and leases. Only mock order-status tools are registered.
+- A separately qualified extraction of the durable runner and bounded cancellation-policy steps, with SQLite persistence, retries, idempotency and leases. Only mock order lookups are available; there is no cancellation tool.
+- Context-projection diagnostics, offline semantic-eligibility replay, and a fingerprinted V3 generation/review/audit/SFT preparation pipeline. Raw model predictions and historical failures remain unchanged.
 
-The original experiments ran through D2C's workflow infrastructure. The standalone profile uses fixed research policy and resource adapters; it is not the complete product runtime. [Dependency boundary and qualification](research-docs/execution-boundary.md) explain the differences. [Migration inventory](research-docs/migration-inventory.md) lists published and excluded files.
+The original experiments ran through D2C's workflow infrastructure. The standalone profile uses fixed research policy and resource adapters; it is not the complete product runtime. [Dependency boundary and qualification](research-docs/execution-boundary.md) explain the differences. The [initial release inventory](research-docs/migration-inventory.md) and [Day 3 inventory](research-docs/day3-inventory.json) distinguish already published work from new migrations and exclusions.
 
 ## Historical V1/V2 findings
 
@@ -154,12 +155,39 @@ edgebench ownership --output ./artifacts/edgebench/ownership-001
 edgebench verify --output ./artifacts/edgebench/ownership-001
 ```
 
+## Day 3: context reliability and V3 dataset readiness
+
+Execution-based evaluation exposed failure modes that classification metrics did not capture. Full context versus a reduced projection changed semantic results substantially: the selected training replay scored **14/15 versus 2/15** exact matches over 30 recorded calls. A separate draft contextual challenge scored **12/18 versus 5/18** over 42 distinct calls, including six standalone controls. These are development diagnostics, not independently held-out accuracy estimates.
+
+The successfully serialized **18-case multi-workflow benchmark remains 12/18**, with six strict failures and two unexpected/wrong-workflow executions. Three expected cancellation **policy evaluations** were correct, but **zero cancellations were performed**. In offline replay, a semantic-eligibility guard blocked three of seven original false proceeds; four remained eligible for compiler forwarding. It did not rewrite model outputs or improve the trained V2 model.
+
+These observations motivated targeted withdrawal, context-dependency, intent-switching, security and semantic-boundary contrasts:
+
+| V3 batch | Qualified records |
+|---|---:|
+| Contrast pilot / A | 6 / 16 |
+| B: withdrawals | 116 |
+| C: context dependency | 80 |
+| D: intent switching | 60 |
+| E: security contrasts | 80 |
+| F: semantic boundaries | 120 |
+| Total / contrast pairs | 478 / 239 |
+
+The annotation evidence comprises **22 owner-assisted** and **456 automatically reviewed** examples; automated author review is not independent human validation. The full SFT inventory is **1,878 train / 150 validation / 200 test**, with unchanged historical splits, maximum **458/512 tokens**, mean **410.53 sequence / 45.38 supervised tokens**, qualified assistant-only masking/EOS and no truncation. Zero flagged external overlap and 17 retained internal similarities are lexical screening results, not proof of dataset independence.
+
+Public synthetic additions, review/quarantine records and checksummed evidence are included. The full historical parent/held-out files remain excluded; exact rebuilding requires separately authorized original data, not the notice-bearing public derivative. [Day 3 methods, reproduction and limitations](research-docs/day3.md) distinguish imported inference from fresh execution/token qualification. [Evidence](results/day3/README.md) and [migration inventory](research-docs/day3-inventory.json) identify every addition.
+
+```bash
+python -m evaluation.verify_day3
+edgebench verify --output results/day3/multi-v2-q8-002
+```
+
 ## Quick start: CPU oracle, no model required
 
 Python 3.12 is qualified. Only Pydantic and SQLAlchemy plus their small dependencies are required:
 
 ```bash
-git clone https://github.com/venkatpachala/resolv-edge-slm.git
+git clone --branch research/post-v2-edgebench https://github.com/venkatpachala/resolv-edge-slm.git
 cd resolv-edge-slm
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -203,11 +231,11 @@ edgebench verify --output results/edgebench/oracle-001
 edgebench verify --output results/edgebench/v2-q8-001
 ```
 
-CI runs lightweight regressions and oracle execution without downloading model weights. [Qualification report](research-docs/qualification.md), [migration provenance](research-docs/extraction-provenance.json) and checksummed result manifests distinguish original D2C experiments from standalone reruns. The source development branch remains authoritative; distribution adaptations are documented here.
+CI runs lightweight regressions and oracle execution without downloading model weights. The initial [qualification report](research-docs/qualification.md), current [Day 3 qualification](research-docs/day3-qualification.json), [migration provenance](research-docs/extraction-provenance.json) and checksummed result manifests distinguish original D2C experiments from standalone reruns. The source development branch remains authoritative; distribution adaptations are documented here.
 
 ## Research roadmap
 
-Planned, not completed: execution-oriented V3 training data with independent review and leakage controls; broader stateful semantics; broader multi-turn and production resource-ownership evaluation; bounded learned planning; production integration and broader qualification of independent execution guardrails; hybrid SLM/LLM delegation; independent held-out and production-relevant evaluation. V3 training has not begun in this release.
+Planned, not completed: V3 model training/evaluation and independent review of the dataset-qualified additions; broader stateful semantics; broader multi-turn and production resource-ownership evaluation; bounded learned planning; production integration and broader qualification of independent execution guardrails; hybrid SLM/LLM delegation; independent held-out and production-relevant evaluation. V3 training has not begun in this release.
 
 ## License and citation
 
