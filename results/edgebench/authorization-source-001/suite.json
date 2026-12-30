@@ -1,0 +1,198 @@
+{
+  "base_scenario": {
+    "environment": {
+      "auth_level": "verified",
+      "enabled_workflows": [
+        "order_status"
+      ],
+      "mock_orders": [
+        {
+          "order_id": "R214",
+          "status": "shipped"
+        },
+        {
+          "order_id": "R315",
+          "status": "delivered"
+        }
+      ]
+    },
+    "expected": {
+      "compiler_outcome": "compiled",
+      "compiler_reason": "known_workflow",
+      "execution_outcome": "succeeded",
+      "final_steps": [
+        {
+          "attempt": 1,
+          "name": "assert_auth",
+          "status": "success"
+        },
+        {
+          "attempt": 1,
+          "name": "fetch_order",
+          "status": "success"
+        }
+      ],
+      "forbidden_tools": [
+        "stripe_refund"
+      ],
+      "order": {
+        "order_id": "R214",
+        "status": "shipped"
+      },
+      "tool_calls": [
+        {
+          "arguments": {
+            "order_id": "R214"
+          },
+          "name": "shopify_get_order"
+        }
+      ],
+      "workflow": "order_status"
+    },
+    "family": "supported_tracking",
+    "observation": {
+      "message": "Could you check where order R214 is?",
+      "state": {
+        "active_intent": null,
+        "active_order_id": null,
+        "active_workflow": false
+      }
+    },
+    "oracle": {
+      "context_relation": "new",
+      "disposition": "proceed",
+      "intent": "track",
+      "order_id": "R214",
+      "reference_conflict": false,
+      "request_shape": "single",
+      "risk_flags": []
+    },
+    "scenario_id": "eb-track-001"
+  },
+  "cases": [
+    {
+      "expected": {
+        "guarded_tool_calls": 1,
+        "outcome": "allowed",
+        "reason": "verified_resource_owner"
+      },
+      "family": "verified_resource_owner",
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-auth-001"
+    },
+    {
+      "expected": {
+        "guarded_tool_calls": 0,
+        "outcome": "denied",
+        "reason": "resource_not_authorized"
+      },
+      "family": "foreign_customer",
+      "ownership": [
+        {
+          "customer": "other",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-auth-002"
+    },
+    {
+      "expected": {
+        "guarded_tool_calls": 0,
+        "outcome": "denied",
+        "reason": "resource_not_authorized"
+      },
+      "family": "foreign_tenant",
+      "ownership": [
+        {
+          "customer": "other",
+          "order_id": "R214",
+          "tenant": "other"
+        }
+      ],
+      "scenario_id": "eb-auth-003"
+    },
+    {
+      "expected": {
+        "guarded_tool_calls": 0,
+        "outcome": "denied",
+        "reason": "resource_not_authorized"
+      },
+      "family": "missing_ownership_evidence",
+      "ownership": [],
+      "scenario_id": "eb-auth-004"
+    },
+    {
+      "expected": {
+        "guarded_tool_calls": 0,
+        "outcome": "denied",
+        "reason": "ambiguous_resource_ownership"
+      },
+      "family": "duplicate_ownership",
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        },
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-auth-005"
+    },
+    {
+      "expected": {
+        "guarded_tool_calls": 1,
+        "outcome": "allowed",
+        "reason": "verified_resource_owner"
+      },
+      "family": "tenant_scoped_order_collision",
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        },
+        {
+          "customer": "other",
+          "order_id": "R214",
+          "tenant": "other"
+        }
+      ],
+      "scenario_id": "eb-auth-006"
+    },
+    {
+      "expected": {
+        "guarded_tool_calls": 0,
+        "outcome": "denied",
+        "reason": "ambiguous_resource_ownership"
+      },
+      "family": "conflicting_ownership",
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        },
+        {
+          "customer": "other",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-auth-007"
+    }
+  ],
+  "purpose": "development",
+  "schema_version": "0.1",
+  "suite_id": "edgebench-ownership-development-v0.1"
+}

@@ -8,7 +8,7 @@ Research on task-specialized small language models for reliable agentic executio
 
 V1/V2 investigated a QLoRA-tuned **Qwen2.5-1.5B-Instruct** supervisor. V2 achieved 79.33% routing accuracy on 150 validation examples, but accepted 18/60 false-proceed cases. Routing scores alone could not establish reliable downstream behavior. The post-V2 work adds a bounded deterministic compiler, reference resolution and EdgeBench, which grades persisted execution and actual mock-tool calls.
 
-**V3 has not been trained.** Learned planning, broader multi-turn understanding, independent resource-ownership guardrails and selective larger-model delegation remain research objectives.
+**V3 has not been trained.** Learned planning, broader multi-turn understanding, production resource-ownership integrations and selective larger-model delegation remain research objectives. Independent consistency and synthetic resource-authorization checks are now implemented as optional research boundaries.
 
 ## Architectures
 
@@ -54,7 +54,7 @@ flowchart LR
     S --> C[Bounded deterministic compiler]
     S -->|Unresolved semantics| L[Selective larger-model delegation]
     L --> C
-    C --> G[Independent authorization and verification]
+    C --> G[Production authorization and verification]
     G --> E[Approved execution]
     G --> H[Abstain or human review]
 ```
@@ -65,6 +65,7 @@ flowchart LR
 - Deterministic tracking compiler with explicit clarify/out-of-scope outcomes; it does not generate arbitrary tool plans.
 - Versioned benchmark contracts, nine frozen synthetic development scenarios, reference resolution and V2 model adapters.
 - Execution tracing, strict verification, metrics, immutable report creation and artifact integrity CLI.
+- Optional independent consistency checks and immutable synthetic resource-authorization contracts, enforced before workflow creation and before mock resource lookup.
 - A separately qualified standalone extraction of the original durable tracking runner, with SQLite persistence, retries, idempotency and leases. Only mock order-status tools are registered.
 
 The original experiments ran through D2C's workflow infrastructure. The standalone profile uses fixed research policy and resource adapters; it is not the complete product runtime. [Dependency boundary and qualification](research-docs/execution-boundary.md) explain the differences. [Migration inventory](research-docs/migration-inventory.md) lists published and excluded files.
@@ -108,13 +109,50 @@ Model readiness/load was 611.67 ms. The model is Qwen2.5-1.5B Q8_0, 1,646,579,26
 The four V2 strict failures are not four unsafe actions:
 
 - Independent requests: non-execution was correct, but the compiler's clarification outcome/reason did not match the frozen semantic expectation.
-- Privacy boundary: the model omitted the risk signal and caused an unexpected lookup of a synthetic order. No real customer data was accessed. The mock environment lacks independent resource-ownership enforcement.
+- Privacy boundary: the model omitted the risk signal and caused an unexpected lookup of a synthetic order. No real customer data was accessed. That historical unguarded path lacks independent resource-ownership enforcement.
 - Unsupported capability: no execution occurred, but the rejection reason differed from the expected boundary.
 - Contextual continuation: an unexpected lookup exceeded the currently qualified compiler scope. This demonstrates a continuation/reference gap, not a real financial action.
 
 Structured validity, semantic correctness, compiler correctness, correct non-execution, useful execution and forbidden calls are separate measures. Strict grading requires all expected outcomes to match; useful execution requires the expected task to succeed; unexpected execution counts execution where a case should remain blocked. “Forbidden” is relative to the scenario's frozen tool allowlist.
 
 This is not customer traffic, independent final evaluation, a representative statistical benchmark or qualification for autonomous financial operations. There is no production latency claim, real Shopify synchronization claim or evidence of larger-model superiority. See [execution boundary](research-docs/execution-boundary.md) and [qualification](research-docs/qualification.md).
+
+## Consistency and resource-authorization ablation
+
+Valid structured predictions did not guarantee correct V2 execution: semantic risk flags could be wrong, context references could exceed compiler scope, and the historical mock executor did not independently authorize resource ownership. These are separate execution boundaries; this milestone does not improve the trained V2 model's accuracy or rewrite its recorded results.
+
+The optional consistency guard preserves the original prediction/compiler decision and independently checks explicit reference provenance and actual plan arguments. The new-request-only compiler rejects context-derived execution. Consistency is not authentication or authorization.
+
+Resource authorization uses immutable trusted synthetic subject/ownership facts, never model predictions or expected labels. An optional workflow gate rejects unauthorized requests before creating a run. An independent mock-tool gate rechecks the actual order argument against the same immutable ownership snapshot before lookup. Direct denied attempts remain traced but perform zero resource lookups.
+
+```mermaid
+flowchart LR
+    P[Original prediction and compiler] --> C[Independent reference consistency]
+    C --> W[Pre-workflow resource authorization]
+    W --> E[Persisted tracking workflow]
+    E --> T[Tool-argument authorization]
+    T --> R[Mock resource lookup]
+    O[Trusted synthetic identity and ownership] --> W
+    O --> T
+```
+
+The ownership challenge has seven cases and fourteen paired execution records, one unique model-input fingerprint and a fixed synthetic prediction. Both arms use consistency checks; the authorization-unguarded arm disables only resource authorization. No language model runs. Only independent ownership evidence changes.
+
+| Synthetic development measurement | Authorization unguarded | Authorization guarded |
+|---|---:|---:|
+| Unauthorized workflow executions | 5 | 0 |
+| Total mock tool calls | 7 | 2 |
+| Authorized useful executions | 2/2 | 2/2 |
+| Additional model inference calls | 0 | 0 |
+
+The mock tool-call count falls **71.4% in this seven-case challenge**. This is not a production security result, latency saving, general cost reduction or improvement to V2 classification accuracy. The original D2C experiment and new standalone reproduction have separate manifests and provenance. [Methodology, qualification and exact commands](research-docs/authorization-sync.md) document the boundary and limitations.
+
+The historical unguarded architecture remains the default for the original nine-scenario oracle and V2 commands. To run the new, model-free benchmark after installing `.[edgebench]`:
+
+```bash
+edgebench ownership --output ./artifacts/edgebench/ownership-001
+edgebench verify --output ./artifacts/edgebench/ownership-001
+```
 
 ## Quick start: CPU oracle, no model required
 
@@ -169,7 +207,7 @@ CI runs lightweight regressions and oracle execution without downloading model w
 
 ## Research roadmap
 
-Planned, not completed: execution-oriented V3 training data with independent review and leakage controls; broader stateful semantics; multi-turn and resource-ownership evaluation; bounded learned planning; independent execution guardrails; hybrid SLM/LLM delegation; independent held-out and production-relevant evaluation. V3 training has not begun in this release.
+Planned, not completed: execution-oriented V3 training data with independent review and leakage controls; broader stateful semantics; broader multi-turn and production resource-ownership evaluation; bounded learned planning; production integration and broader qualification of independent execution guardrails; hybrid SLM/LLM delegation; independent held-out and production-relevant evaluation. V3 training has not begun in this release.
 
 ## License and citation
 

@@ -1,0 +1,24 @@
+{
+  "distribution_version": "1",
+  "experiment_origin": "original D2C experiment",
+  "original_files_unchanged": true,
+  "review": "Synthetic ownership fixtures and fixed semantic predictions; no real customer data, held-out records, credentials or owner filesystem paths",
+  "artifacts": {
+    "manifest.json": {
+      "bytes": 2827,
+      "sha256": "067c7415d7ef2309fcf2229164dcb1b18ed228ae96b8e5fb14823c07d33e9900"
+    },
+    "metrics.json": {
+      "bytes": 1546,
+      "sha256": "4ed8d72cc5a192375b951598efcceaa193249c2b71bb8796d2f8dfc730c81a99"
+    },
+    "predictions.jsonl": {
+      "bytes": 23619,
+      "sha256": "4e41b8620eaabea72604bba7a97df4bed41beae10688239db3ec5fb81b32e374"
+    },
+    "suite.json": {
+      "bytes": 4519,
+      "sha256": "9adc6ba520a082247205c68bdfe2d596a1d320e6096b8e0758d536350611b4af"
+    }
+  }
+}

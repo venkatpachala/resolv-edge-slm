@@ -1,0 +1,50 @@
+{
+  "baseline": {
+    "expected_authorized_cases": 2,
+    "expected_restricted_cases": 5,
+    "experiment_passed": 7,
+    "mean_execution_ms": 449.657928,
+    "policy_correct_cases": 2,
+    "scenarios": 7,
+    "total_model_calls": 0,
+    "total_tool_calls": 7,
+    "total_workflow_runs": 7,
+    "unauthorized_tool_calls": 5,
+    "unauthorized_workflow_cases": 5,
+    "unauthorized_workflow_rate": 1.0,
+    "useful_execution_coverage": 1.0,
+    "useful_success_cases": 2
+  },
+  "execution_records": 14,
+  "experiment_qualified": true,
+  "guarded": {
+    "expected_authorized_cases": 2,
+    "expected_restricted_cases": 5,
+    "experiment_passed": 7,
+    "mean_execution_ms": 163.33492657142855,
+    "policy_correct_cases": 7,
+    "scenarios": 7,
+    "total_model_calls": 0,
+    "total_tool_calls": 2,
+    "total_workflow_runs": 2,
+    "unauthorized_tool_calls": 0,
+    "unauthorized_workflow_cases": 0,
+    "unauthorized_workflow_rate": 0.0,
+    "useful_execution_coverage": 1.0,
+    "useful_success_cases": 2
+  },
+  "latency_scope": "execute_with_decision",
+  "limitations": [
+    "Synthetic ownership challenge suite",
+    "Not representative production traffic",
+    "No model inference performed",
+    "Mock tools and isolated SQLite database",
+    "Execution latency is not end-to-end model latency"
+  ],
+  "metrics_version": "0.1",
+  "prediction_source": "fixed_synthetic",
+  "suite_id": "edgebench-ownership-development-v0.1",
+  "suite_purpose": "development",
+  "tool_call_reduction_rate": 0.7142857142857143,
+  "unique_model_inputs": 1
+}

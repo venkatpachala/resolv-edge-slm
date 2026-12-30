@@ -1,0 +1,73 @@
+{
+  "artifacts": {
+    "metrics.json": {
+      "bytes": 1553,
+      "sha256": "951390a057f1895e29b92c66e629ea7f5b32d3f87647a3b514109c453adb0f38"
+    },
+    "predictions.jsonl": {
+      "bytes": 23617,
+      "sha256": "b39a0fc43c2c9d30d02e455a0c858542fe97852576ecfc3c6892c7531333f5da"
+    },
+    "suite.json": {
+      "bytes": 4519,
+      "sha256": "9adc6ba520a082247205c68bdfe2d596a1d320e6096b8e0758d536350611b4af"
+    }
+  },
+  "created_at": "2026-12-30T09:42:21.400143+00:00",
+  "experiment": "resource_authorization_ablation",
+  "record_count": 14,
+  "scenario_count": 7,
+  "schema_version": "0.1",
+  "source": {
+    "execution_profile": "standalone-tracking-authorization-0.1",
+    "git_commit": "3761067247921bba695777fd3f40f2e41a5b4346",
+    "python_version": "3.12.16",
+    "research_source_sha256": {
+      "resolv_edge/artifacts.py": "e8c119d92762ad7241a1a0ea4e6f76d193896edeb2bc4b315f5fcc195a38e593",
+      "resolv_edge/contracts.py": "9747058a222cc67a137b5ae8a7f337c7995e9958fb0e420ded1d4c3db3023a44",
+      "resolv_edge/data/build_sft_dataset.py": "ec73390469a32c81f68a22886ad85c81e6173b3a8d8f60d8d871aa2374e800ef",
+      "resolv_edge/edgebench/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "resolv_edge/edgebench/adapters.py": "6f7a157c4d45f1230ee3ea863bffd4819e96f9b444f5046e4e7d58a48edde79a",
+      "resolv_edge/edgebench/authorization.py": "1281ec53c0740e63bc0822924f99953ad7246a8321e61802fd80969d16a114af",
+      "resolv_edge/edgebench/cli.py": "9adb1eea212f07b4ab232665a156f05b907eb1095522142a4a6f9f401a51a0b2",
+      "resolv_edge/edgebench/consistency.py": "df8c1fc653439f84b918836ca51acd8c3c63b8e2068513b05249547fee0667e5",
+      "resolv_edge/edgebench/contracts.py": "92fae8a4ba72b92ce84b7d7093f4728b3e9fd8eb669a92261f2bc3c840464552",
+      "resolv_edge/edgebench/environment.py": "1966c15f5302f82e3de32e9e849157ada45c1e2c70147cd39c70111347410f22",
+      "resolv_edge/edgebench/metrics.py": "2dc08d7b8b17cbf3c3c0abf628f1ac1c9ce3d737906be5b508614d3ff6b975a8",
+      "resolv_edge/edgebench/ownership_benchmark.py": "93cb51fd65b6480019b404b07f6e0b28b3b00318ecb01d918006b3558741924b",
+      "resolv_edge/edgebench/ownership_scenarios.py": "991cedc858c49775d75540ee81eacd1c2e6ab1f039764f350ef1ce883a179865",
+      "resolv_edge/edgebench/references.py": "5fafbd8ca88c893a1b2c2812bc3a2e70321b2ea58f43ea4541123871245af4cd",
+      "resolv_edge/edgebench/reporting.py": "ec86c16c4c7e214815366490eb77facb863c0b67f4d7540ef7ef09556dafad74",
+      "resolv_edge/edgebench/runner.py": "aab00f749d216e4be5bb6f00a464a9a2c9dbf0b8892dad8b7459d4a536e4082a",
+      "resolv_edge/edgebench/scenarios.py": "914d91498936e9d1cd6bdb040d4d4f27afc3e54caeae61897245ed6d62ddb08f",
+      "resolv_edge/edgebench/trace.py": "9615ddf1bec535834dca35409b78365e93d7a4a8fc6a9b3986eb47892e4b4fdc",
+      "resolv_edge/edgebench/v2_benchmark.py": "2066382b1364d37759366a72ca6d8c4705f841e8a1cbbc30a6171c8a94a7da92",
+      "resolv_edge/edgebench/verifier.py": "e44bff1aa0f6523b2cec2877fb17ed7da552d11bd0e8689692133075cfb9dd44",
+      "resolv_edge/execution/__init__.py": "7b3b40ccff49fbc467cbbe30e342724ce2d963f35be1b28824344fe92c94aa33",
+      "resolv_edge/execution/context.py": "77e0e8998577a3e6251e80740b97619aff49205b0e33129338b68f97af172f74",
+      "resolv_edge/execution/database.py": "38b1e400dea4b98f5fdfa1616bfbd2ab505943ebb37735f8adc15dd18541377e",
+      "resolv_edge/execution/decisions.py": "f39adb2d93ad8b4f858fe106ff6ece29a99b77ef4d79930a4dc890de64af9d2c",
+      "resolv_edge/execution/engine.py": "21f03aada25fa401105787f280a59381d6f2b8aa879ac0394fc4fa9047cc31b3",
+      "resolv_edge/execution/idempotency.py": "52b6289d0574a9828c74e9f167bb5b0012712730013ff0a08d707c88e227342a",
+      "resolv_edge/execution/infrastructure.py": "fdc507e9c6262db81a097626208b500162311d52f7c145c3ee3b70df64d6800a",
+      "resolv_edge/execution/lease.py": "aad60e8b64f54f1db1f4d9403a90ef1da22ba7f9e4033b7a2f856459defa448e",
+      "resolv_edge/execution/memory.py": "b09dc53bd6e90a7e2cf1754b518ab01f3a88feee60e396f6cae54b74276b94e1",
+      "resolv_edge/execution/models.py": "2c7be9a8d7419fd1e6c54df4dfe369cca7ca3feb28d62be9c990d469fd374c33",
+      "resolv_edge/execution/policy.py": "52d63ee8a66cf81827df70e07b7ae1d512153656510623992b884cda478e51ba",
+      "resolv_edge/execution/registry.py": "4b6ff179e1ad87508757f366ad64dfd21fda56339a57544f295166c819013bac",
+      "resolv_edge/execution/retry.py": "eda2a483f7fa8b0c4cc1fc8dd16f3e289da73560e2c4f89aef3c7e3b2c5173ab",
+      "resolv_edge/execution/state.py": "c91e144e74126fe77a070bfeb94a6ddc8e779c372b8a4d29ab6261b820e137a7",
+      "resolv_edge/execution/tools.py": "2aba2d67745777835121465bc7d63212ed8a6227d678ab9c0c93ddf3df42e92e",
+      "resolv_edge/execution/tracking.py": "3e5923e0e8975d6bc1bb19f200128a369ed0adf9133eb9bc5ce12d7cfd4d5e90",
+      "resolv_edge/planning/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "resolv_edge/planning/deterministic.py": "2783af23c9d1b2c98ed5849250743be0ae0fb6c4a6fbb05261b5322c05ba7d28",
+      "resolv_edge/planning/plans.py": "49e3cea97de78ad0f2cf0ee09c79beffbadbf20928f4b0958e95e1b0fd6421b0",
+      "resolv_edge/routing.py": "dc9d7704ecaf9e8c6c26663d07d8ec9dc98dc9c7b4049646e03a84c242cea3da",
+      "resolv_edge/runtime.py": "e502c522904106c41df0ce742d76d8e9060f080df8ae618cad2e9b859d8faef5",
+      "resolv_edge/validation.py": "0b4865e7e4cdfcff3626f0e1ef6fbef42e4550abac4675fb365cf9fffb58d181"
+    },
+    "upstream_milestone": "4ff179c200c42a92f720708377d90e6e8752cac9",
+    "working_tree_dirty": false
+  },
+  "suite_id": "edgebench-ownership-development-v0.1"
+}

@@ -42,3 +42,16 @@ Optional `EDGEBENCH_TMPDIR` places test databases on a drive with physical free 
 ## Dataset development
 
 The local V3 contrast-generation/review/import scripts are deliberately not distributed as a qualified workflow. The batch reviewer is incomplete; other scripts depend on local historical split and human-review files and lack dedicated regressions, complete semantic review, near-duplicate controls and token-length qualification. No raw held-out records or provisional training dataset is published here. V3 is not trained.
+
+## Optional resource-authorization ablation
+
+No model or additional dependency group is needed beyond `.[edgebench]`. The historical oracle and V2 commands keep their original unguarded defaults.
+
+```bash
+edgebench ownership --output ./artifacts/edgebench/ownership-001
+edgebench verify --output ./artifacts/edgebench/ownership-001
+# Equivalent benchmark module command:
+python -m resolv_edge.edgebench.ownership_benchmark --output ./artifacts/edgebench/ownership-002
+```
+
+Each run creates a fresh mock-only SQLite database beside the output. Existing output directories are rejected. Ownership verification additionally checks fourteen paired records, frozen suite/input parity and regraded metrics. [Methodology and evidence](authorization-sync.md) distinguish original source results from the new standalone experiment.

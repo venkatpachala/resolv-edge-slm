@@ -10,3 +10,10 @@ The oracle is not an autonomous agent. Accepted JSON is not semantic correctness
 The four V2 failures include two strict reason/outcome mismatches without execution and two unexpected mock lookups (privacy boundary and contextual continuation). No real customer data or financial action was involved. Independent resource-ownership checks and continuation support remain qualification gaps.
 
 Tests regrade every original record and compare the standalone executor's observations against all original oracle observations and replayed V2 outputs. Replay uses saved generated text, not new model inference, and does not validate model quality independently. A separate fresh local inference run is summarized in [qualification](../../research-docs/qualification.md); its timings do not replace these original measurements.
+
+## Resource-authorization milestone
+
+- [authorization-source-001](authorization-source-001/README.md): unchanged reviewed original D2C evidence.
+- [authorization-standalone-001](authorization-standalone-001/README.md): separate reproduction using the existing standalone execution adapters.
+
+Each has seven synthetic ownership cases, fourteen paired records, one model-input fingerprint and a fixed synthetic prediction. No new model inference is performed. Their manifests and timings are separate. [The milestone report](../../research-docs/authorization-sync.md) explains why the five-to-zero unauthorized executions and seven-to-two mock calls are development outcomes rather than production security, latency or cost claims.
