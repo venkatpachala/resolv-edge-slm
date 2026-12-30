@@ -1,6 +1,6 @@
 # Data preparation and annotation
 
-This directory contains scripts only. Runtime datasets, annotation sheets, and generated examples belong in the ignored `artifacts/resolv-edge/data/` directory. No original records are distributed in this repository.
+Historical V1/V2 workflows below use scripts and ignored runtime datasets under `artifacts/resolv-edge/data/`. The separately reviewed [V3 synthetic additions and author-review evidence](v3/README.md) are now distributed in `data/v3/`. Raw historical training, validation and test splits are not distributed here.
 
 The public candidate source is `bitext/Bitext-customer-support-llm-chatbot-training-dataset`, revision `430d1a89bd93bd1fa23c16f29dd53e73f0087443`. `prepare_candidates.py` samples 40 records from each of ten source intents using seed 42. Its suggested labels require review; inspect the source dataset's terms before reuse.
 

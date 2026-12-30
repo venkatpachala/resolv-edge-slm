@@ -36,3 +36,36 @@ data/*.csv
 # Reviewed synthetic ownership-ablation evidence only
 !results/edgebench/authorization-source-001/predictions.jsonl
 !results/edgebench/authorization-standalone-001/predictions.jsonl
+
+# Reviewed Day 3 synthetic evidence and V3 training additions only
+!results/day3/multi-v2-q8-002/predictions.jsonl
+!data/v3/batch_a_001_draft.jsonl
+!data/v3/batch_a_001_qualified.jsonl
+!data/v3/batch_a_001_quarantined.jsonl
+!data/v3/batch_a_001_reviews.jsonl
+!data/v3/batch_b_001_auto_qualified.jsonl
+!data/v3/batch_b_001_auto_quarantined.jsonl
+!data/v3/batch_b_001_auto_reviews.jsonl
+!data/v3/batch_b_001_draft.jsonl
+!data/v3/batch_c_001_auto_qualified.jsonl
+!data/v3/batch_c_001_auto_quarantined.jsonl
+!data/v3/batch_c_001_auto_reviews.jsonl
+!data/v3/batch_c_001_draft.jsonl
+!data/v3/batch_d_001_auto_qualified.jsonl
+!data/v3/batch_d_001_auto_quarantined.jsonl
+!data/v3/batch_d_001_auto_reviews.jsonl
+!data/v3/batch_d_001_draft.jsonl
+!data/v3/batch_e_001_auto_qualified.jsonl
+!data/v3/batch_e_001_auto_quarantined.jsonl
+!data/v3/batch_e_001_auto_reviews.jsonl
+!data/v3/batch_e_001_draft.jsonl
+!data/v3/batch_f_001_auto_qualified.jsonl
+!data/v3/batch_f_001_auto_quarantined.jsonl
+!data/v3/batch_f_001_auto_reviews.jsonl
+!data/v3/batch_f_001_draft.jsonl
+!data/v3/combined_eligible_001.jsonl
+!data/v3/combined_quarantined_001.jsonl
+!data/v3/contrast_pilot.jsonl
+!data/v3/contrast_pilot_reviews.jsonl
+!data/v3/qualified_pilot.jsonl
+!data/v3/quarantined_pilot.jsonl
