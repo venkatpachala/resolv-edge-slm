@@ -2,6 +2,10 @@
 
 import os
 from pathlib import Path
+from typing import Callable
+
+from resolv_edge.edgebench.references import ReferenceResolution
+from resolv_edge.edgebench.consistency import ConsistencyDecision, compile_guarded_plan
 
 from sqlalchemy import select
 
@@ -225,9 +229,17 @@ def execute_with_decision(
     world,
     configure_tracking,
     compiler_inputs: CompilerInputs | None,
+    enforce_consistency: bool = False,
+    reference: ReferenceResolution | None = None,
+    on_consistency: Callable[[ConsistencyDecision], None] | None = None,
 ):
     require_isolated_runtime()
 
+    if enforce_consistency:
+        if compiler_inputs is not None and reference is None:
+            raise ValueError("Guarded execution requires independent reference evidence")
+    elif reference is not None or on_consistency is not None:
+        raise ValueError("Consistency arguments require enforce_consistency=True")
 
     tracking_enabled = (
         "order_status"
@@ -267,11 +279,18 @@ def execute_with_decision(
             order=None,
         )
 
-    decision = compile_plan(
-        **compiler_inputs.as_kwargs(
-            scenario_id
+    if enforce_consistency:
+        if reference is None:
+            raise RuntimeError("Missing guarded reference evidence")
+        consistency = compile_guarded_plan(
+            request_id=scenario_id, inputs=compiler_inputs, reference=reference,
         )
-    )
+        if on_consistency is not None:
+            on_consistency(consistency)
+        decision = consistency.effective_decision
+    else:
+        # Historical baseline remains unchanged.
+        decision = compile_plan(**compiler_inputs.as_kwargs(scenario_id))
 
     # -------------------------------------
     # Noncompiled decisions
