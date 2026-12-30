@@ -1,6 +1,8 @@
-"""Fixed identified-auth policy for the synthetic tracking profile only."""
+"""Fixed synthetic tracking and cancellation-eligibility policy profile."""
 from __future__ import annotations
-from typing import Any, List, Optional
+from typing import Any, List, Optional, Iterable
+from types import SimpleNamespace
+PolicySlots = SimpleNamespace
 from dataclasses import dataclass
 from resolv_edge.execution.decisions import PolicyDecision
 
@@ -15,6 +17,7 @@ class ActionPolicy:
  policy_version: str="research-0.1"
  min_auth: str="identified"
  auto_max: float | None=None
+ blocked_order_statuses: tuple[str, ...] = ("delivered", "fulfilled")
 
 def normalize_token(value: Any) -> str:
     """Lowercase identifier. Spaces and hyphens become a single underscore."""
@@ -85,6 +88,47 @@ def _order_status(spec: ActionPolicy, auth_level: str) -> PolicyDecision:
     return draft.freeze()
 
 def evaluate(tenant_id, action, *, auth_level="anonymous", slots=None):
+    if action == "cancel":
+        spec = ActionPolicy(action="cancel", policy_id="cancel", policy_version="unversioned")
+        facts = SimpleNamespace(order_status=normalize_token((slots or {}).get("order_status")))
+        return _cancel(spec, auth_level, facts)
     if action != "order_status":
-        raise ValueError("Research policy supports order_status only")
+        raise ValueError("Research policy supports order_status and cancel eligibility only")
     return _order_status(ActionPolicy(), auth_level)
+
+
+def token_in(value: Optional[str], options: Iterable[str]) -> bool:
+    if not value:
+        return False
+    wanted = normalize_token(value)
+    return any(normalize_token(option) == wanted for option in options)
+
+def _auth_blocks(draft: _Draft, auth_level: str, spec: ActionPolicy) -> bool:
+    if auth_satisfies(auth_level, spec.min_auth):
+        draft.add_reason("auth_ok")
+        return False
+    draft.requires_strong_auth = True
+    draft.allowed = False
+    draft.deny_code = "AUTH"
+    draft.add_reason("auth_insufficient")
+    return True
+
+def _cancel(spec: ActionPolicy, auth_level: str, slots: PolicySlots) -> PolicyDecision:
+    draft = _Draft(spec)
+    if _auth_blocks(draft, auth_level, spec):
+        return draft.freeze()
+    status = slots.order_status or ""
+    if not status:
+        draft.allowed = False
+        draft.deny_code = "MISSING_INPUT"
+        draft.add_input("order_status")
+        draft.add_reason("order_status_required")
+        return draft.freeze()
+    if token_in(status, spec.blocked_order_statuses):
+        draft.allowed = False
+        draft.deny_code = "OUT_OF_POLICY"
+        draft.add_reason("cancel_too_late")
+        return draft.freeze()
+    draft.allowed = True
+    draft.add_reason("cancel_allowed")
+    return draft.freeze()

@@ -43,7 +43,7 @@ def verified_order(*args, **kwargs):
 
 def automation_enabled(tenant, action):
     current_tools_mode()
-    if action != "order_status":
+    if action not in {"order_status", "cancel"}:
         return False
     with SessionLocal() as db:
         row = db.get(PlatformTenantRow, tenant)
