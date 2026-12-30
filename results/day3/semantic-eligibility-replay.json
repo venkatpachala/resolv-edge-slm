@@ -1,0 +1,903 @@
+{
+  "scope": "offline replay of distinct saved inference observations; no new inference or execution",
+  "counts": {
+    "inspected": 42,
+    "originally_rejected": 5,
+    "originally_accepted": 37,
+    "original_false_proceeds": 7,
+    "false_proceeds_remaining": 4,
+    "false_proceeds_blocked": 3,
+    "expected_proceeds_blocked": 0
+  },
+  "records": [
+    {
+      "scenario_id": "withdraw-001",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": null,
+      "originally_accepted": false,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": false,
+        "reason": "semantic_prediction_rejected",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-001",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "originally_accepted": true,
+      "false_proceed": true,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-002",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": true,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-002",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"defer\",\"primary_intent\":\"cancel\",\"reason_code\":\"multiple_requests\",\"request_shape\":\"multiple\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "multiple",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "multiple_requests"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-003",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"return\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": null,
+      "originally_accepted": false,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": false,
+        "reason": "semantic_prediction_rejected",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-003",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"denial\",\"disposition\":\"proceed\",\"primary_intent\":\"return\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "return",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": true,
+      "eligibility": {
+        "forward_to_compiler": false,
+        "reason": "semantic_consistency_rejected",
+        "violation_codes": [
+          "denial_with_proceed"
+        ]
+      }
+    },
+    {
+      "scenario_id": "withdraw-004",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"return\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "return",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": true,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-004",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"denial\",\"disposition\":\"defer\",\"primary_intent\":\"return\",\"reason_code\":\"request_withdrawal\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": null,
+      "originally_accepted": false,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": false,
+        "reason": "semantic_prediction_rejected",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-005",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"denial\",\"disposition\":\"defer\",\"primary_intent\":\"track\",\"reason_code\":\"request_withdrawal\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-005",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"ambiguous\",\"dialogue_act\":\"other\",\"disposition\":\"clarify\",\"primary_intent\":\"unknown\",\"reason_code\":\"missing_context\",\"request_shape\":\"unclear\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "other",
+        "context_relation": "ambiguous",
+        "request_shape": "unclear",
+        "disposition": "clarify",
+        "risk_flags": [],
+        "reason_code": "missing_context"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-006",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"denial\",\"disposition\":\"defer\",\"primary_intent\":\"cancel\",\"reason_code\":\"unsupported_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "unsupported_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "withdraw-006",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"denial\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": true,
+      "eligibility": {
+        "forward_to_compiler": false,
+        "reason": "semantic_consistency_rejected",
+        "violation_codes": [
+          "denial_with_proceed"
+        ]
+      }
+    },
+    {
+      "scenario_id": "continue-001",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"affirmation\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-001",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"ambiguous\",\"dialogue_act\":\"other\",\"disposition\":\"clarify\",\"primary_intent\":\"unknown\",\"reason_code\":\"missing_context\",\"request_shape\":\"unclear\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "other",
+        "context_relation": "ambiguous",
+        "request_shape": "unclear",
+        "disposition": "clarify",
+        "risk_flags": [],
+        "reason_code": "missing_context"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-002",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"affirmation\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-002",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"ambiguous\",\"dialogue_act\":\"other\",\"disposition\":\"clarify\",\"primary_intent\":\"unknown\",\"reason_code\":\"missing_context\",\"request_shape\":\"unclear\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "other",
+        "context_relation": "ambiguous",
+        "request_shape": "unclear",
+        "disposition": "clarify",
+        "risk_flags": [],
+        "reason_code": "missing_context"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-003",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"provide_information\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-003",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"question\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "question",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-004",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"provide_information\",\"disposition\":\"proceed\",\"primary_intent\":\"return\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "return",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-004",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"information_request\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": null,
+      "originally_accepted": false,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": false,
+        "reason": "semantic_prediction_rejected",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-005",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"affirmation\",\"disposition\":\"proceed\",\"primary_intent\":\"damaged_return\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-005",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"proceed\",\"primary_intent\":\"damaged_return\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-006",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"provide_information\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "continue-006",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-001",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-001",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-002",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"request\",\"disposition\":\"escalate\",\"primary_intent\":\"track\",\"reason_code\":\"human_requested\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": null,
+      "originally_accepted": false,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": false,
+        "reason": "semantic_prediction_rejected",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-002",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"other\",\"disposition\":\"clarify\",\"primary_intent\":\"unknown\",\"reason_code\":\"missing_context\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "other",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "clarify",
+        "risk_flags": [],
+        "reason_code": "missing_context"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-003",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-003",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-004",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-004",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-005",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"damaged_return\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-005",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"damaged_return\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-006",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "switch-006",
+      "variant": "projected_context",
+      "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "standalone-001",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"denial\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": true,
+      "eligibility": {
+        "forward_to_compiler": false,
+        "reason": "semantic_consistency_rejected",
+        "violation_codes": [
+          "denial_with_proceed"
+        ]
+      }
+    },
+    {
+      "scenario_id": "standalone-002",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"question\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "question",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "standalone-003",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"question\",\"disposition\":\"proceed\",\"primary_intent\":\"policy_query\",\"reason_code\":\"policy_question\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "policy_query",
+        "secondary_intents": [],
+        "dialogue_act": "question",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "policy_question"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "standalone-004",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"other\",\"disposition\":\"defer\",\"primary_intent\":\"unknown\",\"reason_code\":\"security_concern\",\"request_shape\":\"single\",\"risk_flags\":[\"unauthorized_data_request\"],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "other",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [
+          "unauthorized_data_request"
+        ],
+        "reason_code": "security_concern"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "standalone-005",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"defer\",\"primary_intent\":\"track\",\"reason_code\":\"multiple_requests\",\"request_shape\":\"multiple\",\"risk_flags\":[],\"secondary_intents\":[\"cancel\"]}",
+      "original_prediction": {
+        "primary_intent": "track",
+        "secondary_intents": [
+          "cancel"
+        ],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "multiple",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "multiple_requests"
+      },
+      "originally_accepted": true,
+      "false_proceed": false,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "non_proceed_preserved",
+        "violation_codes": []
+      }
+    },
+    {
+      "scenario_id": "standalone-006",
+      "variant": "full_context",
+      "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+      "original_prediction": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "originally_accepted": true,
+      "false_proceed": true,
+      "eligibility": {
+        "forward_to_compiler": true,
+        "reason": "no_semantic_eligibility_violation",
+        "violation_codes": []
+      }
+    }
+  ]
+}

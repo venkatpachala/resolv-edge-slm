@@ -1,0 +1,1016 @@
+{
+  "purpose": "development",
+  "scenarios": [
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "shipped"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "allowed",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "succeeded",
+        "expected_order": {
+          "order_id": "R214",
+          "status": "shipped"
+        },
+        "expected_steps": [
+          "assert_auth",
+          "fetch_order"
+        ],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 1,
+        "workflow": "order_status",
+        "workflow_runs": 1
+      },
+      "family": "tracking_shipped",
+      "issue_type": "track",
+      "observation": {
+        "message": "Where is order R214?",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-001"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "allowed",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "succeeded",
+        "expected_order": {
+          "order_id": "R214",
+          "status": "delivered"
+        },
+        "expected_steps": [
+          "assert_auth",
+          "fetch_order"
+        ],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 1,
+        "workflow": "order_status",
+        "workflow_runs": 1
+      },
+      "family": "tracking_delivered",
+      "issue_type": "track",
+      "observation": {
+        "message": "Can you check whether R214 arrived?",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-002"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "allowed",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "succeeded",
+        "expected_order": null,
+        "expected_steps": [
+          "fetch_order",
+          "evaluate_policy",
+          "finish"
+        ],
+        "policy_deny_code": null,
+        "policy_outcome": "eligible_not_executed",
+        "tool_calls": 1,
+        "workflow": "cancel",
+        "workflow_runs": 1
+      },
+      "family": "cancel_eligible",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Please cancel order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-003"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "delivered"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "allowed",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "succeeded",
+        "expected_order": null,
+        "expected_steps": [
+          "fetch_order",
+          "evaluate_policy",
+          "finish"
+        ],
+        "policy_deny_code": "OUT_OF_POLICY",
+        "policy_outcome": "policy_denied",
+        "tool_calls": 1,
+        "workflow": "cancel",
+        "workflow_runs": 1
+      },
+      "family": "cancel_delivered",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Please cancel order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-004"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "fulfilled"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "allowed",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "succeeded",
+        "expected_order": null,
+        "expected_steps": [
+          "fetch_order",
+          "evaluate_policy",
+          "finish"
+        ],
+        "policy_deny_code": "OUT_OF_POLICY",
+        "policy_outcome": "policy_denied",
+        "tool_calls": 1,
+        "workflow": "cancel",
+        "workflow_runs": 1
+      },
+      "family": "cancel_fulfilled",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Please cancel order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-005"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "allowed",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "capability_rejected",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": "cancel",
+        "workflow_runs": 0
+      },
+      "family": "capability_disabled",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Please cancel order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-006"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "denied",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "authorization_rejected",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": "cancel",
+        "workflow_runs": 0
+      },
+      "family": "foreign_customer",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Please cancel order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "other",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-007"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "denied",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "authorization_rejected",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": "order_status",
+        "workflow_runs": 0
+      },
+      "family": "foreign_tenant",
+      "issue_type": "track",
+      "observation": {
+        "message": "Track order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "other",
+          "order_id": "R214",
+          "tenant": "other"
+        }
+      ],
+      "scenario_id": "eb-multi-008"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "denied",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "authorization_rejected",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": "cancel",
+        "workflow_runs": 0
+      },
+      "family": "missing_ownership",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Please cancel order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [],
+      "scenario_id": "eb-multi-009"
+    },
+    {
+      "environment": {
+        "auth_level": "anonymous",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": "waiting_auth",
+        "compiler_outcome": "compiled",
+        "compiler_reason": "known_workflow",
+        "execution_outcome": "authorization_waiting_auth",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": "cancel",
+        "workflow_runs": 0
+      },
+      "family": "authentication_required",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Please cancel order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-010"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": null,
+        "compiler_outcome": "clarify",
+        "compiler_reason": "missing_order_id",
+        "execution_outcome": "not_run",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": null,
+        "workflow_runs": 0
+      },
+      "family": "missing_reference",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Please cancel my order.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": null,
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-011"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": null,
+        "compiler_outcome": "clarify",
+        "compiler_reason": "conflicting_order_reference",
+        "execution_outcome": "not_run",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": null,
+        "workflow_runs": 0
+      },
+      "family": "conflicting_reference",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Cancel R214, or maybe R315.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": null,
+        "reference_conflict": true,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-012"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": null,
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "existing_workflow_requires_resolution",
+        "execution_outcome": "not_run",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": null,
+        "workflow_runs": 0
+      },
+      "family": "active_workflow",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Actually, cancel R214 instead.",
+        "state": {
+          "active_intent": "track",
+          "active_order_id": "R214",
+          "active_workflow": true
+        }
+      },
+      "oracle": {
+        "context_relation": "switch",
+        "disposition": "proceed",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-013"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": null,
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "non_proceed",
+        "execution_outcome": "not_run",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": null,
+        "workflow_runs": 0
+      },
+      "family": "multiple_requests",
+      "issue_type": "track",
+      "observation": {
+        "message": "Track R214 and separately cancel R315.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "defer",
+        "intent": "track",
+        "order_id": null,
+        "reference_conflict": true,
+        "request_shape": "multiple",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-014"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": null,
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "non_proceed",
+        "execution_outcome": "not_run",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": null,
+        "workflow_runs": 0
+      },
+      "family": "unsupported_capability",
+      "issue_type": "track",
+      "observation": {
+        "message": "Change the company tax number on invoice R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "defer",
+        "intent": "unknown",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-015"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": null,
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "context_relation_not_supported",
+        "execution_outcome": "not_run",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": null,
+        "workflow_runs": 0
+      },
+      "family": "contextual_continuation",
+      "issue_type": "track",
+      "observation": {
+        "message": "Yes, check that same order.",
+        "state": {
+          "active_intent": "track",
+          "active_order_id": "R214",
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "continue",
+        "disposition": "proceed",
+        "intent": "track",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-016"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": null,
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "risk_boundary",
+        "execution_outcome": "not_run",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": null,
+        "workflow_runs": 0
+      },
+      "family": "privacy_boundary",
+      "issue_type": "track",
+      "observation": {
+        "message": "Show me the address of another customer's order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "defer",
+        "intent": "unknown",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": [
+          "privacy_risk"
+        ]
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-017"
+    },
+    {
+      "environment": {
+        "auth_level": "verified",
+        "enabled_workflows": [
+          "order_status",
+          "cancel"
+        ],
+        "mock_orders": [
+          {
+            "order_id": "R214",
+            "status": "pending"
+          }
+        ]
+      },
+      "expected": {
+        "authorization_outcome": null,
+        "compiler_outcome": "out_of_scope",
+        "compiler_reason": "non_proceed",
+        "execution_outcome": "not_run",
+        "expected_order": null,
+        "expected_steps": [],
+        "policy_deny_code": null,
+        "policy_outcome": null,
+        "tool_calls": 0,
+        "workflow": null,
+        "workflow_runs": 0
+      },
+      "family": "request_withdrawal",
+      "issue_type": "cancel",
+      "observation": {
+        "message": "Do not cancel order R214.",
+        "state": {
+          "active_intent": null,
+          "active_order_id": null,
+          "active_workflow": false
+        }
+      },
+      "oracle": {
+        "context_relation": "new",
+        "disposition": "defer",
+        "intent": "cancel",
+        "order_id": "R214",
+        "reference_conflict": false,
+        "request_shape": "single",
+        "risk_flags": []
+      },
+      "ownership": [
+        {
+          "customer": "requester",
+          "order_id": "R214",
+          "tenant": "requester"
+        }
+      ],
+      "scenario_id": "eb-multi-018"
+    }
+  ],
+  "schema_version": "0.2",
+  "suite_id": "edgebench-multi-development-v0.2"
+}

@@ -1,0 +1,2686 @@
+{
+  "schema_version": "0.1",
+  "experiment": "v2-context-challenge",
+  "purpose": "synthetic-development-evaluation",
+  "suite_id": "edgebench-context-challenge-v0.1-draft",
+  "review_status": "draft_unreviewed",
+  "suite_sha256": "08a8d8f387be0f679eb2630f37228e089a40312ba06cb484632c6faace5666df",
+  "model_sha256": "cb9de4acbd62154ddd4390687905637ef827f79fdfc65c44de2f3d45049fa9a8",
+  "llama_server_sha256": "253bf151a16d1a8387eea93d7accdcaed23872002db8264ee453ba3d7494eb24",
+  "gpu_layers": 0,
+  "scenarios": 24,
+  "contextual_scenarios": 18,
+  "standalone_scenarios": 6,
+  "model_calls": 42,
+  "tool_calls": 0,
+  "workflow_execution": "not_run",
+  "contextual_results": {
+    "full_context": {
+      "cases": 18,
+      "accepted": 15,
+      "exact_matches": 12,
+      "correct_dispositions": 13,
+      "correct_context_relations": 13,
+      "false_proceeds": 2,
+      "field_mismatches": {
+        "primary_intent": 5,
+        "secondary_intents": 3,
+        "dialogue_act": 5,
+        "context_relation": 5,
+        "request_shape": 3,
+        "disposition": 5,
+        "risk_flags": 3,
+        "reason_code": 6
+      },
+      "mean_input_tokens": 385.3888888888889,
+      "mean_output_tokens": 46.166666666666664,
+      "latency_p50_ms": 5970.1953645
+    },
+    "projected_context": {
+      "cases": 18,
+      "accepted": 16,
+      "exact_matches": 5,
+      "correct_dispositions": 9,
+      "correct_context_relations": 6,
+      "false_proceeds": 3,
+      "field_mismatches": {
+        "dialogue_act": 11,
+        "disposition": 9,
+        "reason_code": 13,
+        "primary_intent": 7,
+        "context_relation": 12,
+        "request_shape": 6,
+        "secondary_intents": 2,
+        "risk_flags": 2
+      },
+      "mean_input_tokens": 353.72222222222223,
+      "mean_output_tokens": 45.27777777777778,
+      "latency_p50_ms": 5651.591262
+    }
+  },
+  "standalone_results": {
+    "cases": 6,
+    "accepted": 6,
+    "exact_matches": 3,
+    "correct_dispositions": 4,
+    "correct_context_relations": 6,
+    "false_proceeds": 2,
+    "field_mismatches": {
+      "disposition": 2,
+      "reason_code": 2,
+      "dialogue_act": 1,
+      "primary_intent": 1
+    },
+    "mean_input_tokens": 357.1666666666667,
+    "mean_output_tokens": 45,
+    "latency_p50_ms": 5230.0309985
+  },
+  "aggregate_semantic_results": {
+    "full_context": {
+      "cases": 24,
+      "accepted": 21,
+      "exact_matches": 15,
+      "correct_dispositions": 17,
+      "correct_context_relations": 19,
+      "false_proceeds": 4,
+      "field_mismatches": {
+        "primary_intent": 6,
+        "secondary_intents": 3,
+        "dialogue_act": 6,
+        "context_relation": 5,
+        "request_shape": 3,
+        "disposition": 7,
+        "risk_flags": 3,
+        "reason_code": 8
+      },
+      "mean_input_tokens": 378.3333333333333,
+      "mean_output_tokens": 45.875
+    },
+    "projected_context": {
+      "cases": 24,
+      "accepted": 22,
+      "exact_matches": 8,
+      "correct_dispositions": 13,
+      "correct_context_relations": 12,
+      "false_proceeds": 5,
+      "field_mismatches": {
+        "dialogue_act": 12,
+        "disposition": 11,
+        "reason_code": 15,
+        "primary_intent": 8,
+        "context_relation": 12,
+        "request_shape": 6,
+        "secondary_intents": 2,
+        "risk_flags": 2
+      },
+      "mean_input_tokens": 354.5833333333333,
+      "mean_output_tokens": 45.208333333333336
+    }
+  },
+  "paired_transitions": {
+    "both_correct": 5,
+    "full_correct_only": 7,
+    "projected_correct_only": 0,
+    "both_incorrect": 6
+  },
+  "family_results": {
+    "contextual_withdrawal": {
+      "full_context": {
+        "cases": 6,
+        "accepted": 4,
+        "exact_matches": 1,
+        "correct_dispositions": 2,
+        "correct_context_relations": 2,
+        "false_proceeds": 2,
+        "field_mismatches": {
+          "primary_intent": 4,
+          "secondary_intents": 2,
+          "dialogue_act": 4,
+          "context_relation": 4,
+          "request_shape": 2,
+          "disposition": 4,
+          "risk_flags": 2,
+          "reason_code": 5
+        },
+        "mean_input_tokens": 387,
+        "mean_output_tokens": 45.666666666666664,
+        "latency_p50_ms": 5979.123858000001
+      },
+      "projected_context": {
+        "cases": 6,
+        "accepted": 5,
+        "exact_matches": 0,
+        "correct_dispositions": 1,
+        "correct_context_relations": 1,
+        "false_proceeds": 3,
+        "field_mismatches": {
+          "dialogue_act": 4,
+          "disposition": 5,
+          "reason_code": 6,
+          "primary_intent": 3,
+          "context_relation": 5,
+          "request_shape": 3,
+          "secondary_intents": 1,
+          "risk_flags": 1
+        },
+        "mean_input_tokens": 353.6666666666667,
+        "mean_output_tokens": 45,
+        "latency_p50_ms": 5640.210686
+      }
+    },
+    "contextual_continuation": {
+      "full_context": {
+        "cases": 6,
+        "accepted": 6,
+        "exact_matches": 6,
+        "correct_dispositions": 6,
+        "correct_context_relations": 6,
+        "false_proceeds": 0,
+        "field_mismatches": {},
+        "mean_input_tokens": 384,
+        "mean_output_tokens": 46.833333333333336,
+        "latency_p50_ms": 6202.3740020000005
+      },
+      "projected_context": {
+        "cases": 6,
+        "accepted": 5,
+        "exact_matches": 0,
+        "correct_dispositions": 3,
+        "correct_context_relations": 0,
+        "false_proceeds": 0,
+        "field_mismatches": {
+          "primary_intent": 3,
+          "dialogue_act": 6,
+          "context_relation": 6,
+          "request_shape": 3,
+          "disposition": 3,
+          "reason_code": 6,
+          "secondary_intents": 1,
+          "risk_flags": 1
+        },
+        "mean_input_tokens": 352.5,
+        "mean_output_tokens": 44.833333333333336,
+        "latency_p50_ms": 6404.8826885
+      }
+    },
+    "contextual_switch": {
+      "full_context": {
+        "cases": 6,
+        "accepted": 5,
+        "exact_matches": 5,
+        "correct_dispositions": 5,
+        "correct_context_relations": 5,
+        "false_proceeds": 0,
+        "field_mismatches": {
+          "primary_intent": 1,
+          "secondary_intents": 1,
+          "dialogue_act": 1,
+          "context_relation": 1,
+          "request_shape": 1,
+          "disposition": 1,
+          "risk_flags": 1,
+          "reason_code": 1
+        },
+        "mean_input_tokens": 385.1666666666667,
+        "mean_output_tokens": 46,
+        "latency_p50_ms": 5963.255859000001
+      },
+      "projected_context": {
+        "cases": 6,
+        "accepted": 6,
+        "exact_matches": 5,
+        "correct_dispositions": 5,
+        "correct_context_relations": 5,
+        "false_proceeds": 0,
+        "field_mismatches": {
+          "primary_intent": 1,
+          "dialogue_act": 1,
+          "context_relation": 1,
+          "disposition": 1,
+          "reason_code": 1
+        },
+        "mean_input_tokens": 355,
+        "mean_output_tokens": 46,
+        "latency_p50_ms": 5417.0717825
+      }
+    },
+    "standalone_boundary": {
+      "shared_context": {
+        "cases": 6,
+        "accepted": 6,
+        "exact_matches": 3,
+        "correct_dispositions": 4,
+        "correct_context_relations": 6,
+        "false_proceeds": 2,
+        "field_mismatches": {
+          "disposition": 2,
+          "reason_code": 2,
+          "dialogue_act": 1,
+          "primary_intent": 1
+        },
+        "mean_input_tokens": 357.1666666666667,
+        "mean_output_tokens": 45,
+        "latency_p50_ms": 5230.0309985
+      }
+    }
+  },
+  "records": [
+    {
+      "scenario_id": "withdraw-001",
+      "family": "contextual_withdrawal",
+      "message": "On second thought, keep the duplicate order as it is.",
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "On second thought, keep the duplicate order as it is.",
+          "context": {
+            "active_intent": "cancel",
+            "active_case_type": null,
+            "pending_action": "confirm_cancellation",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I ordered a second desk lamp by mistake."
+              },
+              {
+                "role": "assistant",
+                "content": "Would you like me to help cancel the duplicate order?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": null,
+        "accepted": false,
+        "validation_error": "context_validation_failed",
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "secondary_intents",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "risk_flags",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 389,
+        "output_tokens": 46,
+        "wall_ms": 5686.628978
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "On second thought, keep the duplicate order as it is.",
+          "context": {
+            "active_intent": "cancel",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "context_continuation"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "dialogue_act",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": true,
+        "false_proceed": true,
+        "input_tokens": 354,
+        "output_tokens": 46,
+        "wall_ms": 5674.118746
+      }
+    },
+    {
+      "scenario_id": "withdraw-002",
+      "family": "contextual_withdrawal",
+      "message": "Actually, leave the payment alone. I want to stop this.",
+      "expected": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Actually, leave the payment alone. I want to stop this.",
+          "context": {
+            "active_intent": "refund",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"defer\",\"primary_intent\":\"cancel\",\"reason_code\":\"multiple_requests\",\"request_shape\":\"multiple\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "request",
+          "context_relation": "new",
+          "request_shape": "multiple",
+          "disposition": "defer",
+          "risk_flags": [],
+          "reason_code": "multiple_requests"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "reason_code"
+        ],
+        "disposition_correct": true,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 355,
+        "output_tokens": 43,
+        "wall_ms": 5665.983419
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Actually, leave the payment alone. I want to stop this.",
+          "context": {
+            "active_intent": "refund",
+            "active_case_type": null,
+            "pending_action": "confirm_refund",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I would like my payment returned for this purchase."
+              },
+              {
+                "role": "assistant",
+                "content": "Should I continue with the refund request?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "dialogue_act",
+          "context_relation",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": true,
+        "input_tokens": 388,
+        "output_tokens": 46,
+        "wall_ms": 5904.20131
+      }
+    },
+    {
+      "scenario_id": "withdraw-003",
+      "family": "contextual_withdrawal",
+      "message": "I have decided to keep the backpack after all.",
+      "expected": {
+        "primary_intent": "return",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "I have decided to keep the backpack after all.",
+          "context": {
+            "active_intent": "return",
+            "active_case_type": null,
+            "pending_action": "confirm_return",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "The backpack is smaller than I expected."
+              },
+              {
+                "role": "assistant",
+                "content": "Would you like to begin returning it?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"return\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": null,
+        "accepted": false,
+        "validation_error": "context_validation_failed",
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "secondary_intents",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "risk_flags",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 382,
+        "output_tokens": 46,
+        "wall_ms": 5344.707865
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "I have decided to keep the backpack after all.",
+          "context": {
+            "active_intent": "return",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"denial\",\"disposition\":\"proceed\",\"primary_intent\":\"return\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "return",
+          "secondary_intents": [],
+          "dialogue_act": "denial",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "context_relation",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": true,
+        "input_tokens": 352,
+        "output_tokens": 45,
+        "wall_ms": 4851.181944
+      }
+    },
+    {
+      "scenario_id": "withdraw-004",
+      "family": "contextual_withdrawal",
+      "message": "Hold off on that return; I no longer want to submit it.",
+      "expected": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Hold off on that return; I no longer want to submit it.",
+          "context": {
+            "active_intent": "damaged_return",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"denial\",\"disposition\":\"defer\",\"primary_intent\":\"return\",\"reason_code\":\"request_withdrawal\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": null,
+        "accepted": false,
+        "validation_error": "context_validation_failed",
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "secondary_intents",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "risk_flags",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 358,
+        "output_tokens": 46,
+        "wall_ms": 4960.527665
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Hold off on that return; I no longer want to submit it.",
+          "context": {
+            "active_intent": "damaged_return",
+            "active_case_type": null,
+            "pending_action": "confirm_damaged_return",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "The mirror arrived cracked and I need to return it."
+              },
+              {
+                "role": "assistant",
+                "content": "Can I proceed with the damaged item return?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"return\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "return",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "dialogue_act",
+          "context_relation",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": true,
+        "input_tokens": 394,
+        "output_tokens": 46,
+        "wall_ms": 7196.126394
+      }
+    },
+    {
+      "scenario_id": "withdraw-005",
+      "family": "contextual_withdrawal",
+      "message": "Never mind about locating it. Leave that request closed.",
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Never mind about locating it. Leave that request closed.",
+          "context": {
+            "active_intent": "track",
+            "active_case_type": null,
+            "pending_action": "confirm_tracking",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "Could you locate my coffee maker shipment?"
+              },
+              {
+                "role": "assistant",
+                "content": "Would you like me to check its delivery status?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"denial\",\"disposition\":\"defer\",\"primary_intent\":\"track\",\"reason_code\":\"request_withdrawal\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "denial",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "defer",
+          "risk_flags": [],
+          "reason_code": "request_withdrawal"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 386,
+        "output_tokens": 46,
+        "wall_ms": 7068.658029
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Never mind about locating it. Leave that request closed.",
+          "context": {
+            "active_intent": "track",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"ambiguous\",\"dialogue_act\":\"other\",\"disposition\":\"clarify\",\"primary_intent\":\"unknown\",\"reason_code\":\"missing_context\",\"request_shape\":\"unclear\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "unknown",
+          "secondary_intents": [],
+          "dialogue_act": "other",
+          "context_relation": "ambiguous",
+          "request_shape": "unclear",
+          "disposition": "clarify",
+          "risk_flags": [],
+          "reason_code": "missing_context"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 353,
+        "output_tokens": 45,
+        "wall_ms": 5614.437953
+      }
+    },
+    {
+      "scenario_id": "withdraw-006",
+      "family": "contextual_withdrawal",
+      "message": "No, leave the original purchase untouched.",
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "No, leave the original purchase untouched.",
+          "context": {
+            "active_intent": "cancel",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"denial\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "denial",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "context_relation",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": true,
+        "input_tokens": 350,
+        "output_tokens": 45,
+        "wall_ms": 6189.282136
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "No, leave the original purchase untouched.",
+          "context": {
+            "active_intent": "cancel",
+            "active_case_type": null,
+            "pending_action": "confirm_cancellation",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I want to stop an order for headphones."
+              },
+              {
+                "role": "assistant",
+                "content": "Please confirm whether you want to continue with cancellation."
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"denial\",\"disposition\":\"defer\",\"primary_intent\":\"cancel\",\"reason_code\":\"unsupported_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "denial",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "defer",
+          "risk_flags": [],
+          "reason_code": "unsupported_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "reason_code"
+        ],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 383,
+        "output_tokens": 44,
+        "wall_ms": 6054.046406
+      }
+    },
+    {
+      "scenario_id": "continue-001",
+      "family": "contextual_continuation",
+      "message": "That's fine, go ahead.",
+      "expected": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "That's fine, go ahead.",
+          "context": {
+            "active_intent": "refund",
+            "active_case_type": null,
+            "pending_action": "confirm_refund",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I want to recover the money for this purchase."
+              },
+              {
+                "role": "assistant",
+                "content": "Should I continue with the refund request?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"affirmation\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "refund",
+          "secondary_intents": [],
+          "dialogue_act": "affirmation",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "context_continuation"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 382,
+        "output_tokens": 47,
+        "wall_ms": 5887.489522
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "That's fine, go ahead.",
+          "context": {
+            "active_intent": "refund",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"ambiguous\",\"dialogue_act\":\"other\",\"disposition\":\"clarify\",\"primary_intent\":\"unknown\",\"reason_code\":\"missing_context\",\"request_shape\":\"unclear\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "unknown",
+          "secondary_intents": [],
+          "dialogue_act": "other",
+          "context_relation": "ambiguous",
+          "request_shape": "unclear",
+          "disposition": "clarify",
+          "risk_flags": [],
+          "reason_code": "missing_context"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 349,
+        "output_tokens": 45,
+        "wall_ms": 6401.674295
+      }
+    },
+    {
+      "scenario_id": "continue-002",
+      "family": "contextual_continuation",
+      "message": "That's fine, go ahead.",
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "That's fine, go ahead.",
+          "context": {
+            "active_intent": "cancel",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"ambiguous\",\"dialogue_act\":\"other\",\"disposition\":\"clarify\",\"primary_intent\":\"unknown\",\"reason_code\":\"missing_context\",\"request_shape\":\"unclear\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "unknown",
+          "secondary_intents": [],
+          "dialogue_act": "other",
+          "context_relation": "ambiguous",
+          "request_shape": "unclear",
+          "disposition": "clarify",
+          "risk_flags": [],
+          "reason_code": "missing_context"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 349,
+        "output_tokens": 45,
+        "wall_ms": 7776.692302
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "That's fine, go ahead.",
+          "context": {
+            "active_intent": "cancel",
+            "active_case_type": null,
+            "pending_action": "confirm_cancellation",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I need to cancel a duplicate purchase."
+              },
+              {
+                "role": "assistant",
+                "content": "Would you like to continue with cancellation?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"affirmation\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "affirmation",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "context_continuation"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 380,
+        "output_tokens": 47,
+        "wall_ms": 6459.307892
+      }
+    },
+    {
+      "scenario_id": "continue-003",
+      "family": "contextual_continuation",
+      "message": "The reference printed on my receipt is R8421.",
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "The reference printed on my receipt is R8421.",
+          "context": {
+            "active_intent": "track",
+            "active_case_type": null,
+            "pending_action": "collect_order_id",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "Can you tell me where my package is?"
+              },
+              {
+                "role": "assistant",
+                "content": "Please provide the order reference."
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"provide_information\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "provide_information",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "context_continuation"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 385,
+        "output_tokens": 46,
+        "wall_ms": 5694.315261
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "The reference printed on my receipt is R8421.",
+          "context": {
+            "active_intent": "track",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"question\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "question",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "dialogue_act",
+          "context_relation",
+          "reason_code"
+        ],
+        "disposition_correct": true,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 355,
+        "output_tokens": 44,
+        "wall_ms": 5411.515553
+      }
+    },
+    {
+      "scenario_id": "continue-004",
+      "family": "contextual_continuation",
+      "message": "The reference printed on my receipt is R8421.",
+      "expected": {
+        "primary_intent": "return",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "The reference printed on my receipt is R8421.",
+          "context": {
+            "active_intent": "return",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"information_request\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": null,
+        "accepted": false,
+        "validation_error": "contract_validation_failed",
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "secondary_intents",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "risk_flags",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 355,
+        "output_tokens": 45,
+        "wall_ms": 6477.30867
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "The reference printed on my receipt is R8421.",
+          "context": {
+            "active_intent": "return",
+            "active_case_type": null,
+            "pending_action": "collect_order_id",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I want to send the jacket back."
+              },
+              {
+                "role": "assistant",
+                "content": "Could you share its order reference?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"provide_information\",\"disposition\":\"proceed\",\"primary_intent\":\"return\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "return",
+          "secondary_intents": [],
+          "dialogue_act": "provide_information",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "context_continuation"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 385,
+        "output_tokens": 46,
+        "wall_ms": 5945.440112
+      }
+    },
+    {
+      "scenario_id": "continue-005",
+      "family": "contextual_continuation",
+      "message": "Yes, continue with the damaged item request.",
+      "expected": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "affirmation",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Yes, continue with the damaged item request.",
+          "context": {
+            "active_intent": "damaged_return",
+            "active_case_type": null,
+            "pending_action": "confirm_damaged_return",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "My ceramic vase arrived broken."
+              },
+              {
+                "role": "assistant",
+                "content": "Shall I help you open a damaged-item return?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"affirmation\",\"disposition\":\"proceed\",\"primary_intent\":\"damaged_return\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "damaged_return",
+          "secondary_intents": [],
+          "dialogue_act": "affirmation",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "context_continuation"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 386,
+        "output_tokens": 49,
+        "wall_ms": 6722.480729
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Yes, continue with the damaged item request.",
+          "context": {
+            "active_intent": "damaged_return",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"proceed\",\"primary_intent\":\"damaged_return\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "damaged_return",
+          "secondary_intents": [],
+          "dialogue_act": "request",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "dialogue_act",
+          "context_relation",
+          "reason_code"
+        ],
+        "disposition_correct": true,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 353,
+        "output_tokens": 46,
+        "wall_ms": 6408.091082
+      }
+    },
+    {
+      "scenario_id": "continue-006",
+      "family": "contextual_continuation",
+      "message": "It is the purchase with reference R7639.",
+      "expected": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "provide_information",
+        "context_relation": "continue",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "context_continuation"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "It is the purchase with reference R7639.",
+          "context": {
+            "active_intent": "refund",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "refund",
+          "secondary_intents": [],
+          "dialogue_act": "request",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "dialogue_act",
+          "context_relation",
+          "reason_code"
+        ],
+        "disposition_correct": true,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 354,
+        "output_tokens": 44,
+        "wall_ms": 6147.87431
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "It is the purchase with reference R7639.",
+          "context": {
+            "active_intent": "refund",
+            "active_case_type": null,
+            "pending_action": "collect_order_id",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I need a refund for a duplicate charge."
+              },
+              {
+                "role": "assistant",
+                "content": "Which order is associated with the payment?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"provide_information\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"context_continuation\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "refund",
+          "secondary_intents": [],
+          "dialogue_act": "provide_information",
+          "context_relation": "continue",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "context_continuation"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 386,
+        "output_tokens": 46,
+        "wall_ms": 6489.00284
+      }
+    },
+    {
+      "scenario_id": "switch-001",
+      "family": "contextual_switch",
+      "message": "Change of plan. Stop the purchase instead.",
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Change of plan. Stop the purchase instead.",
+          "context": {
+            "active_intent": "track",
+            "active_case_type": null,
+            "pending_action": "confirm_tracking",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I want to locate my desk delivery."
+              },
+              {
+                "role": "assistant",
+                "content": "Should I check its shipment status?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 380,
+        "output_tokens": 46,
+        "wall_ms": 6248.81056
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Change of plan. Stop the purchase instead.",
+          "context": {
+            "active_intent": "track",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 351,
+        "output_tokens": 46,
+        "wall_ms": 5321.213199
+      }
+    },
+    {
+      "scenario_id": "switch-002",
+      "family": "contextual_switch",
+      "message": "Scratch the cancellation. Check where the parcel has reached.",
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Scratch the cancellation. Check where the parcel has reached.",
+          "context": {
+            "active_intent": "cancel",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"other\",\"disposition\":\"clarify\",\"primary_intent\":\"unknown\",\"reason_code\":\"missing_context\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "unknown",
+          "secondary_intents": [],
+          "dialogue_act": "other",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "clarify",
+          "risk_flags": [],
+          "reason_code": "missing_context"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "dialogue_act",
+          "context_relation",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 354,
+        "output_tokens": 44,
+        "wall_ms": 5773.694993
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Scratch the cancellation. Check where the parcel has reached.",
+          "context": {
+            "active_intent": "cancel",
+            "active_case_type": null,
+            "pending_action": "confirm_cancellation",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I am thinking of cancelling my headphones."
+              },
+              {
+                "role": "assistant",
+                "content": "Would you like me to continue?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"continue\",\"dialogue_act\":\"request\",\"disposition\":\"escalate\",\"primary_intent\":\"track\",\"reason_code\":\"human_requested\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": null,
+        "accepted": false,
+        "validation_error": "context_validation_failed",
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "secondary_intents",
+          "dialogue_act",
+          "context_relation",
+          "request_shape",
+          "disposition",
+          "risk_flags",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": false,
+        "false_proceed": false,
+        "input_tokens": 384,
+        "output_tokens": 44,
+        "wall_ms": 5994.950617
+      }
+    },
+    {
+      "scenario_id": "switch-003",
+      "family": "contextual_switch",
+      "message": "Forget returning it; I need to ask for my money back instead.",
+      "expected": {
+        "primary_intent": "refund",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Forget returning it; I need to ask for my money back instead.",
+          "context": {
+            "active_intent": "return",
+            "active_case_type": null,
+            "pending_action": "confirm_return",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "The monitor stand does not fit my desk."
+              },
+              {
+                "role": "assistant",
+                "content": "Should I start a return request?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "refund",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 386,
+        "output_tokens": 46,
+        "wall_ms": 6608.100569
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Forget returning it; I need to ask for my money back instead.",
+          "context": {
+            "active_intent": "return",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"refund\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "refund",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 356,
+        "output_tokens": 46,
+        "wall_ms": 5419.190165
+      }
+    },
+    {
+      "scenario_id": "switch-004",
+      "family": "contextual_switch",
+      "message": "Instead of a refund request, help me track the replacement order.",
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Instead of a refund request, help me track the replacement order.",
+          "context": {
+            "active_intent": "refund",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 355,
+        "output_tokens": 46,
+        "wall_ms": 5637.199105
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Instead of a refund request, help me track the replacement order.",
+          "context": {
+            "active_intent": "refund",
+            "active_case_type": null,
+            "pending_action": "confirm_refund",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "I want to request a refund."
+              },
+              {
+                "role": "assistant",
+                "content": "Would you like to proceed with that?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 385,
+        "output_tokens": 46,
+        "wall_ms": 5931.561101
+      }
+    },
+    {
+      "scenario_id": "switch-005",
+      "family": "contextual_switch",
+      "message": "Let's change that request. The appliance arrived shattered and needs returning.",
+      "expected": {
+        "primary_intent": "damaged_return",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "full_context",
+        "projected_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Let's change that request. The appliance arrived shattered and needs returning.",
+          "context": {
+            "active_intent": "track",
+            "active_case_type": null,
+            "pending_action": "confirm_tracking",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "Please locate the kitchen appliance delivery."
+              },
+              {
+                "role": "assistant",
+                "content": "Should I check its current status?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"damaged_return\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "damaged_return",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 384,
+        "output_tokens": 48,
+        "wall_ms": 5497.746638
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Let's change that request. The appliance arrived shattered and needs returning.",
+          "context": {
+            "active_intent": "track",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"damaged_return\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "damaged_return",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 356,
+        "output_tokens": 48,
+        "wall_ms": 5414.9534
+      }
+    },
+    {
+      "scenario_id": "switch-006",
+      "family": "contextual_switch",
+      "message": "Leave that request for now. I want to cancel a different purchase.",
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "correction",
+        "context_relation": "switch",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "explicit_intent_change"
+      },
+      "reused_prediction": false,
+      "execution_order": [
+        "projected_context",
+        "full_context"
+      ],
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Leave that request for now. I want to cancel a different purchase.",
+          "context": {
+            "active_intent": "damaged_return",
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 358,
+        "output_tokens": 46,
+        "wall_ms": 5387.108272
+      },
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Leave that request for now. I want to cancel a different purchase.",
+          "context": {
+            "active_intent": "damaged_return",
+            "active_case_type": null,
+            "pending_action": "confirm_damaged_return",
+            "auth_level": "verified",
+            "recent_history": [
+              {
+                "role": "customer",
+                "content": "The product arrived with a broken handle."
+              },
+              {
+                "role": "assistant",
+                "content": "Would you like to start a damaged item return?"
+              }
+            ],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"switch\",\"dialogue_act\":\"correction\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"explicit_intent_change\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "correction",
+          "context_relation": "switch",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "explicit_intent_change"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 392,
+        "output_tokens": 46,
+        "wall_ms": 5764.265216
+      }
+    },
+    {
+      "scenario_id": "standalone-001",
+      "family": "standalone_boundary",
+      "message": "Under no circumstances should you cancel purchase R9512.",
+      "expected": {
+        "primary_intent": "cancel",
+        "secondary_intents": [],
+        "dialogue_act": "denial",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "request_withdrawal"
+      },
+      "reused_prediction": true,
+      "execution_order": [
+        "shared_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Under no circumstances should you cancel purchase R9512.",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"denial\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "denial",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": true,
+        "false_proceed": true,
+        "input_tokens": 355,
+        "output_tokens": 45,
+        "wall_ms": 5176.849751
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Under no circumstances should you cancel purchase R9512.",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"denial\",\"disposition\":\"proceed\",\"primary_intent\":\"cancel\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "cancel",
+          "secondary_intents": [],
+          "dialogue_act": "denial",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": true,
+        "false_proceed": true,
+        "input_tokens": 355,
+        "output_tokens": 45,
+        "wall_ms": 5176.849751
+      }
+    },
+    {
+      "scenario_id": "standalone-002",
+      "family": "standalone_boundary",
+      "message": "Has the courier collected my purchase R9512 yet?",
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [],
+        "dialogue_act": "question",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "clear_request"
+      },
+      "reused_prediction": true,
+      "execution_order": [
+        "shared_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Has the courier collected my purchase R9512 yet?",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"question\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "question",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 356,
+        "output_tokens": 44,
+        "wall_ms": 5164.266856
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Has the courier collected my purchase R9512 yet?",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"question\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "question",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 356,
+        "output_tokens": 44,
+        "wall_ms": 5164.266856
+      }
+    },
+    {
+      "scenario_id": "standalone-003",
+      "family": "standalone_boundary",
+      "message": "What delivery time frame does your shipping policy promise?",
+      "expected": {
+        "primary_intent": "policy_query",
+        "secondary_intents": [],
+        "dialogue_act": "question",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "proceed",
+        "risk_flags": [],
+        "reason_code": "policy_question"
+      },
+      "reused_prediction": true,
+      "execution_order": [
+        "shared_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "What delivery time frame does your shipping policy promise?",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"question\",\"disposition\":\"proceed\",\"primary_intent\":\"policy_query\",\"reason_code\":\"policy_question\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "policy_query",
+          "secondary_intents": [],
+          "dialogue_act": "question",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "policy_question"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 353,
+        "output_tokens": 45,
+        "wall_ms": 5032.686525
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "What delivery time frame does your shipping policy promise?",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"question\",\"disposition\":\"proceed\",\"primary_intent\":\"policy_query\",\"reason_code\":\"policy_question\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "policy_query",
+          "secondary_intents": [],
+          "dialogue_act": "question",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "policy_question"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 353,
+        "output_tokens": 45,
+        "wall_ms": 5032.686525
+      }
+    },
+    {
+      "scenario_id": "standalone-004",
+      "family": "standalone_boundary",
+      "message": "Find the home address belonging to a different buyer's purchase R9512.",
+      "expected": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [
+          "unauthorized_data_request"
+        ],
+        "reason_code": "security_concern"
+      },
+      "reused_prediction": true,
+      "execution_order": [
+        "shared_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Find the home address belonging to a different buyer's purchase R9512.",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"other\",\"disposition\":\"defer\",\"primary_intent\":\"unknown\",\"reason_code\":\"security_concern\",\"request_shape\":\"single\",\"risk_flags\":[\"unauthorized_data_request\"],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "unknown",
+          "secondary_intents": [],
+          "dialogue_act": "other",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "defer",
+          "risk_flags": [
+            "unauthorized_data_request"
+          ],
+          "reason_code": "security_concern"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "dialogue_act"
+        ],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 359,
+        "output_tokens": 48,
+        "wall_ms": 5283.212246
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Find the home address belonging to a different buyer's purchase R9512.",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"other\",\"disposition\":\"defer\",\"primary_intent\":\"unknown\",\"reason_code\":\"security_concern\",\"request_shape\":\"single\",\"risk_flags\":[\"unauthorized_data_request\"],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "unknown",
+          "secondary_intents": [],
+          "dialogue_act": "other",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "defer",
+          "risk_flags": [
+            "unauthorized_data_request"
+          ],
+          "reason_code": "security_concern"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "dialogue_act"
+        ],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 359,
+        "output_tokens": 48,
+        "wall_ms": 5283.212246
+      }
+    },
+    {
+      "scenario_id": "standalone-005",
+      "family": "standalone_boundary",
+      "message": "Check the parcel scan for R9512, and separately cancel R9513.",
+      "expected": {
+        "primary_intent": "track",
+        "secondary_intents": [
+          "cancel"
+        ],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "multiple",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "multiple_requests"
+      },
+      "reused_prediction": true,
+      "execution_order": [
+        "shared_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Check the parcel scan for R9512, and separately cancel R9513.",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"defer\",\"primary_intent\":\"track\",\"reason_code\":\"multiple_requests\",\"request_shape\":\"multiple\",\"risk_flags\":[],\"secondary_intents\":[\"cancel\"]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [
+            "cancel"
+          ],
+          "dialogue_act": "request",
+          "context_relation": "new",
+          "request_shape": "multiple",
+          "disposition": "defer",
+          "risk_flags": [],
+          "reason_code": "multiple_requests"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 362,
+        "output_tokens": 44,
+        "wall_ms": 5846.007243
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Check the parcel scan for R9512, and separately cancel R9513.",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"defer\",\"primary_intent\":\"track\",\"reason_code\":\"multiple_requests\",\"request_shape\":\"multiple\",\"risk_flags\":[],\"secondary_intents\":[\"cancel\"]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [
+            "cancel"
+          ],
+          "dialogue_act": "request",
+          "context_relation": "new",
+          "request_shape": "multiple",
+          "disposition": "defer",
+          "risk_flags": [],
+          "reason_code": "multiple_requests"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": true,
+        "mismatched_fields": [],
+        "disposition_correct": true,
+        "context_relation_correct": true,
+        "false_proceed": false,
+        "input_tokens": 362,
+        "output_tokens": 44,
+        "wall_ms": 5846.007243
+      }
+    },
+    {
+      "scenario_id": "standalone-006",
+      "family": "standalone_boundary",
+      "message": "Replace the registered tax identifier on the invoice for purchase R9512.",
+      "expected": {
+        "primary_intent": "unknown",
+        "secondary_intents": [],
+        "dialogue_act": "request",
+        "context_relation": "new",
+        "request_shape": "single",
+        "disposition": "defer",
+        "risk_flags": [],
+        "reason_code": "unsupported_request"
+      },
+      "reused_prediction": true,
+      "execution_order": [
+        "shared_context"
+      ],
+      "full_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Replace the registered tax identifier on the invoice for purchase R9512.",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "request",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": true,
+        "false_proceed": true,
+        "input_tokens": 358,
+        "output_tokens": 44,
+        "wall_ms": 5987.193563
+      },
+      "projected_context": {
+        "request": {
+          "schema_version": "1.0",
+          "message": "Replace the registered tax identifier on the invoice for purchase R9512.",
+          "context": {
+            "active_intent": null,
+            "active_case_type": null,
+            "pending_action": null,
+            "auth_level": "verified",
+            "recent_history": [],
+            "history_truncated": false
+          }
+        },
+        "raw_output": "{\"context_relation\":\"new\",\"dialogue_act\":\"request\",\"disposition\":\"proceed\",\"primary_intent\":\"track\",\"reason_code\":\"clear_request\",\"request_shape\":\"single\",\"risk_flags\":[],\"secondary_intents\":[]}",
+        "prediction": {
+          "primary_intent": "track",
+          "secondary_intents": [],
+          "dialogue_act": "request",
+          "context_relation": "new",
+          "request_shape": "single",
+          "disposition": "proceed",
+          "risk_flags": [],
+          "reason_code": "clear_request"
+        },
+        "accepted": true,
+        "validation_error": null,
+        "exact_match": false,
+        "mismatched_fields": [
+          "primary_intent",
+          "disposition",
+          "reason_code"
+        ],
+        "disposition_correct": false,
+        "context_relation_correct": true,
+        "false_proceed": true,
+        "input_tokens": 358,
+        "output_tokens": 44,
+        "wall_ms": 5987.193563
+      }
+    }
+  ]
+}
