@@ -8,7 +8,7 @@ Research on task-specialized small language models for reliable agentic executio
 
 V1/V2 investigated a QLoRA-tuned **Qwen2.5-1.5B-Instruct** supervisor. V2 achieved 79.33% routing accuracy on 150 validation examples, but accepted 18/60 false-proceed cases. Routing scores alone could not establish reliable downstream behavior. The post-V2 work adds a bounded deterministic compiler, reference resolution and EdgeBench, which grades persisted execution and actual mock-tool calls.
 
-**V3 is dataset-qualified, training pending.** The 478 new synthetic contrast records expand the historical training inventory to 1,878. Learned planning, broader multi-turn understanding, production resource-ownership integrations and selective larger-model delegation remain research objectives; no V3 model improvement is claimed.
+**V3 step 235 is a native-adapter research candidate.** Training, development checkpoint selection and the frozen historical holdout comparison are complete. The 1,878-record training inventory includes 478 additions. On 200 matched historical holdout records, operational accuracy rose from 65.5% to 75.5%, semantic exact match from 59.5% to 71.5%, and intent accuracy from 76% to 90%; incorrect forwarding fell from 14/90 to 1/90. Correct useful decisions stayed at 96/110. **Risk precision and recall regressed; prompt-injection detection remains unresolved.** This is not production safety certification or a qualified V3 GGUF release, and no V3 weights are claimed published. See [post-V3 research, evidence and reproduction](research-docs/post-v3-research.md).
 
 ## Architectures
 
