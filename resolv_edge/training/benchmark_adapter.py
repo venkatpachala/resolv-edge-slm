@@ -42,7 +42,19 @@ def main():
         required=True,
     )
 
-    parser.add_argument("--dataset-version", choices=["sft_v1", "sft_v2"], default="sft_v1")
+    parser.add_argument("--dataset-version", choices=["sft_v1", "sft_v2", "sft_v3"], default="sft_v1")
+
+    parser.add_argument(
+        "--adapter-path",
+        type=Path,
+        default=None,
+    )
+
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=None,
+    )
 
     args = parser.parse_args()
 
@@ -50,7 +62,20 @@ def main():
     DATA_DIR = Path("artifacts/resolv-edge/data") / args.dataset_version
 
     run_dir = MODELS_DIR / args.run
-    adapter_path = run_dir / "adapter"
+    adapter_path = (
+        args.adapter_path
+        if args.adapter_path is not None
+        else run_dir / "adapter"
+    ).resolve()
+
+    for filename in (
+        "adapter_config.json",
+        "adapter_model.safetensors",
+    ):
+        if not (adapter_path / filename).is_file():
+            raise FileNotFoundError(
+                adapter_path / filename
+            )
 
     config = json.loads(
         (run_dir / "run_config.json").read_text()
@@ -66,6 +91,27 @@ def main():
         raise ValueError(
             "Training dataset changed since model training"
         )
+
+    if args.dataset_version in {"sft_v2", "sft_v3"}:
+
+        if config["dataset_version"] != args.dataset_version:
+            raise ValueError("Dataset version mismatch")
+
+        manifest_hash = hashlib.sha256(
+            (DATA_DIR / "manifest.json").read_bytes()
+        ).hexdigest()
+
+        if manifest_hash != config["dataset_manifest_sha256"]:
+            raise ValueError("Dataset manifest changed")
+
+        if args.split == "validation":
+
+            validation_hash = hashlib.sha256(
+                (DATA_DIR / "validation.jsonl").read_bytes()
+            ).hexdigest()
+
+            if validation_hash != config["validation_sha256"]:
+                raise ValueError("Validation dataset changed")
 
     if args.split == "smoke":
 
@@ -92,6 +138,9 @@ def main():
         / args.run
         / args.split
     )
+
+    if args.output is not None:
+        output_dir = args.output
 
     output_dir.mkdir(
         parents=True,
@@ -193,6 +242,21 @@ def main():
     metrics["adapter"] = str(adapter_path)
     metrics["evaluation_split"] = args.split
     metrics["training_run"] = args.run
+    metrics["dataset_version"] = args.dataset_version
+
+    metrics["adapter_sha256"] = hashlib.sha256(
+        (adapter_path / "adapter_model.safetensors").read_bytes()
+    ).hexdigest()
+
+    metrics["train_sha256"] = actual_hash
+
+    if args.split == "validation":
+        metrics["validation_sha256"] = hashlib.sha256(
+            (DATA_DIR / "validation.jsonl").read_bytes()
+        ).hexdigest()
+
+    metrics["base_model"] = config["base_model"]
+    metrics["base_model_revision"] = config["base_model_revision"]
 
     (output_dir / "metrics.json").write_text(
         json.dumps(metrics, indent=2),
