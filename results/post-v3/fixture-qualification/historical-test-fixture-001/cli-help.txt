@@ -1,0 +1,45 @@
+$ python -m resolv_edge.training.frozen_test --help
+usage: frozen_test.py [-h] {freeze,evaluate,compare} ...
+
+Predeclared historical-test qualification. Imports perform no inference or
+data reads.
+
+positional arguments:
+  {freeze,evaluate,compare}
+    freeze              Verify bytes/manifests/adapters; freeze candidate and
+                        protocol without reading test labels
+    evaluate            ONLY AFTER APPROVAL: 200 native offline test
+                        predictions
+    compare             Validate and compare matched 400 predictions; no model
+                        inference
+
+options:
+  -h, --help            show this help message and exit
+
+$ python -m resolv_edge.training.frozen_test freeze --help
+usage: frozen_test.py freeze [-h] --output OUTPUT
+
+options:
+  -h, --help       show this help message and exit
+  --output OUTPUT
+
+$ python -m resolv_edge.training.frozen_test evaluate --help
+usage: frozen_test.py evaluate [-h] --freeze FREEZE --variant
+                               {v2-final,v3-step-235} --output OUTPUT
+
+options:
+  -h, --help            show this help message and exit
+  --freeze FREEZE
+  --variant {v2-final,v3-step-235}
+  --output OUTPUT
+
+$ python -m resolv_edge.training.frozen_test compare --help
+usage: frozen_test.py compare [-h] --freeze FREEZE --v2 V2 --v3 V3 --output
+                              OUTPUT
+
+options:
+  -h, --help       show this help message and exit
+  --freeze FREEZE
+  --v2 V2
+  --v3 V3
+  --output OUTPUT

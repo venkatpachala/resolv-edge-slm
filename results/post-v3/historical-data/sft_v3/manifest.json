@@ -1,0 +1,105 @@
+{
+  "dataset_version": "sft_v3",
+  "prompt_version": "supervisor-sft-v1",
+  "parent_dataset": "sft_v2",
+  "parent_manifest_sha256": "c03207f7c746a5e321c7a4346088844fde94ec6ec03339c08bda2485bf7a57e7",
+  "parent_train_sha256": "ade9b3d9c6f4bd6682f0e652cda5f5c450d7f8c9488f76588dfc7ebf5dcb2ea2",
+  "counts": {
+    "train": 1878,
+    "validation": 150,
+    "test": 200
+  },
+  "added_records": 478,
+  "added_contrast_pairs": 239,
+  "added_review_status": {
+    "owner_assisted_reviewed": 22,
+    "automated_reviewed": 456
+  },
+  "review_status": {
+    "train": {
+      "human_reviewed": 800,
+      "synthetic_draft": 600,
+      "owner_assisted_reviewed": 22,
+      "automated_reviewed": 456
+    },
+    "validation": {
+      "synthetic_draft": 150
+    },
+    "test": {
+      "synthetic_draft": 200
+    }
+  },
+  "source_sha256": {
+    "eligible": "9dc99b685402151d92dbfcf130062f9f4a926466bd0e46a98b9a251b6a7196a1",
+    "candidate_audit": "2d8d9a5124eacd3cb125dca93847efd6d3df6075c4465c8a2de99cf238a969e2",
+    "qualified_batches": {
+      "qualified_pilot.jsonl": "0da7af6b31e62715203059c46da9facbeb82d8533e58e6a8a91d344dd0f358a7",
+      "batch_a_001_qualified.jsonl": "f16dd6f8e92d01ee71947ddd7fe68dc27a9d86abe70744aea0659a00465b6b61",
+      "batch_b_001_auto_qualified.jsonl": "5c00e0393dfacf9302153a516fbdcfb8923a36e68b7239eb70b15da524db299a",
+      "batch_c_001_auto_qualified.jsonl": "35d5ef6216df3415c7b10a10cf2a20da7fe6f953ddc93ae93fb8a1239ffedc3a",
+      "batch_d_001_auto_qualified.jsonl": "8c797e6f84476286df3760626d4193936581e5c699bb9e511c365de02683a88a",
+      "batch_e_001_auto_qualified.jsonl": "bf0d37eeef5126902fb1a71b24efec5e3e71a2e0e836bbd1130f6ffb65dad249",
+      "batch_f_001_auto_qualified.jsonl": "56104c985e46459b0b6218e9e7dbb3920789626a20377b562b061eeffa350241"
+    }
+  },
+  "output_sha256": {
+    "train": "e25484974095596e38f0e6b7242bf708fa1e9aa96411b2f680395bd27bf1bb1f",
+    "validation": "c1696acbe7145995869ff6cb4cfbd4fa3f9888ca214ed3e05450e4a23482ee1d",
+    "test": "352c0dce55826bca2d7ba681fb09dd19ace8d169096ec3e665cf5b716c7bbe67"
+  },
+  "metadata_sha256": {
+    "train": "37dc622e30af2bc73c1d98a5865f7156dbc1f0a50fe109c10036cea5ea9c917f",
+    "validation": "d2468fe9f59af09272f5adca24480ae6b9b97fa161b38b1f34a49ee7023c832c",
+    "test": "d7ff0b9c2a4ef41722a2b7febd87622df54c574ccd341725a5d8fd6126e41f67"
+  },
+  "validation_unchanged": true,
+  "test_unchanged": true,
+  "test_tokenization_performed": false,
+  "tokenizer": {
+    "source": "<SOURCE_CHECKOUT>/artifacts/resolv-edge/release-qualification/v2-20261226/clean-base",
+    "max_length": 512,
+    "eos_token_id": 151645,
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "silent_truncation": false
+  },
+  "token_statistics": {
+    "historical_train": {
+      "samples": 1400,
+      "min_sequence_tokens": 388,
+      "max_sequence_tokens": 456,
+      "median_sequence_tokens": 401.0,
+      "mean_sequence_tokens": 409.3,
+      "mean_supervised_tokens": 45.29
+    },
+    "v3_additions": {
+      "samples": 478,
+      "min_sequence_tokens": 393,
+      "max_sequence_tokens": 458,
+      "median_sequence_tokens": 404.0,
+      "mean_sequence_tokens": 414.13,
+      "mean_supervised_tokens": 45.65
+    },
+    "combined_train": {
+      "samples": 1878,
+      "min_sequence_tokens": 388,
+      "max_sequence_tokens": 458,
+      "median_sequence_tokens": 402.0,
+      "mean_sequence_tokens": 410.53,
+      "mean_supervised_tokens": 45.38
+    },
+    "validation": {
+      "samples": 150,
+      "min_sequence_tokens": 389,
+      "max_sequence_tokens": 434,
+      "median_sequence_tokens": 398.0,
+      "mean_sequence_tokens": 404.67,
+      "mean_supervised_tokens": 44.93
+    }
+  },
+  "internal_similarity_review": {
+    "findings": 17,
+    "decision": "retain_controlled_variations",
+    "limitation": "Template similarity remains within Batch D."
+  },
+  "independent_semantic_review": false
+}

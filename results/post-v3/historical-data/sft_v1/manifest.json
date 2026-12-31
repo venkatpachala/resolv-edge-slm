@@ -1,0 +1,32 @@
+{
+  "prompt_version": "supervisor-sft-v1",
+  "counts": {
+    "train": 1000,
+    "validation": 150,
+    "test": 200
+  },
+  "synthetic_draft_allowed": true,
+  "source_sha256": {
+    "public": "f535e12e9cca2cfc97f81b35b03c9cc7dfe8310547c735138befe5eb5d6da895",
+    "context": "945deed77a0a367b4bfeddffc1d553ec9735ee4fa136bf066c2fa3a24d0ad1a2",
+    "validation": "e2b4b19a371e967b4d5fe35f0b7f647a839c2c9cbccc6d363446c8ed949706f5",
+    "test": "b63874c4252744c736d3c4d9bc4b15773efebb321138bc534557f20bd2266097"
+  },
+  "output_sha256": {
+    "train": "9f300b88fc61cc518dc863cecd177162951c753527af3211dced6df823596176",
+    "validation": "c1696acbe7145995869ff6cb4cfbd4fa3f9888ca214ed3e05450e4a23482ee1d",
+    "test": "352c0dce55826bca2d7ba681fb09dd19ace8d169096ec3e665cf5b716c7bbe67"
+  },
+  "review_status": {
+    "train": {
+      "human_reviewed": 400,
+      "synthetic_draft": 600
+    },
+    "validation": {
+      "synthetic_draft": 150
+    },
+    "test": {
+      "synthetic_draft": 200
+    }
+  }
+}
