@@ -1,0 +1,42 @@
+{
+  "tests": {
+    "passed": 643,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 1544,
+    "warning_scope": "pre-existing UTC datetime deprecations in standalone execution"
+  },
+  "native_fixture_and_frozen_tests": 55,
+  "saved_evidence_and_parity_tests": 10,
+  "evidence": {
+    "copied_artifacts": 92,
+    "native_generations": 54,
+    "saved_execution_replays": 108,
+    "standalone_execution_parity_replays": 108,
+    "holdout_predictions_regraded": 400
+  },
+  "package": {
+    "offline_wheel_build": "PASS",
+    "isolated_target_install": "PASS",
+    "outside_checkout_imports": "PASS",
+    "model_or_private_imports": false
+  },
+  "secret_scan": {
+    "new_credential_findings": 0,
+    "preexisting_false_positives": 2,
+    "explanation": "Published Day 3 scan-log SHA256 values, not credentials."
+  },
+  "model_inference_calls": 0,
+  "training_runs": 0,
+  "model_downloads": 0,
+  "exports": 0,
+  "paid_calls": 0,
+  "initial_migration_failure": "Paired-security evidence test ran before its new derived diagnostic file was written. File generation completed; all final 643 tests passed.",
+  "checks": {
+    "post-v3-final-tests.log": "a1db05796b85767de4a59d29f7ade6ba6501d2c04b198d9b24fb9075e03e4f07",
+    "post-v3-build.log": "edf31af778b4bf8617eb2a6122aa8766bf64d6ea59cdaee1d9aa974680d9494a",
+    "post-v3-install.log": "6232b90ff1890bae0a9582eefc726f4a0b2480e7ba1f717a84eed7e7f523c68d",
+    "post-v3-day3.log": "641a8548d6dc1252e882183c97c66937b2a92f5c9321ad9692e2bdb7a8d484e0",
+    "post-v3-verification-final.log": "e6909347118182c905e85e5803da68a0ff60fb03c3f462a27947154ccbdc192f"
+  }
+}
