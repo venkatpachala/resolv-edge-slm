@@ -1,0 +1,40 @@
+{
+  "kind": "fixture-only-frozen-historical-test-qualification",
+  "tests": {
+    "tests": 132,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "dedicated": 27,
+    "existing_regressions": 105
+  },
+  "model_inference_calls": 0,
+  "historical_test_scoring_performed": false,
+  "historical_test_access": "byte hashing and nonblank line counting only; manifests checked; no test-label exploration",
+  "native_orchestration": "stub modules and synthetic 200-record datasets only",
+  "candidate": "v3-step-235",
+  "comparator": "v2-final",
+  "v3_225": "development-only; excluded from historical test CLI",
+  "freeze_manifest_sha256": "235f1ba14fd1d13d7ff429b11212c1b7f320416a25293294803b18179ab5d735",
+  "freeze_directory": "<SOURCE_CHECKOUT>/artifacts/resolv-edge/qualification/historical-test-freeze-001",
+  "freeze_read_only": true,
+  "implemented_files": {
+    "resolv_edge/training/frozen_test.py": "970bf69962009b25287cb5f29b5856a4ac0701d675122795a6b3742940a18b98",
+    "tests/resolv_edge/test_frozen_test.py": "ac1bf4060546019858e69d4ede96c5c67a8af79b518bebee3c4ae1f73c098e4d",
+    "docs/resolv-edge/frozen-historical-test.md": "14dacb4d265de46507df9a1adc73407a8e2cedbeafb619962c94dd1d7ea2b156"
+  },
+  "artifacts": {
+    "pytest.log": "3467ab73872a312fc5ff53d2bc4721b935419d91e44927a2ec4fd760c2e92537",
+    "pytest.xml": "a2dc3d95bd8541931b1c1eeda25aa1d3fa54cc005b37115654b3b4d2b57a5e9d",
+    "cli-help.txt": "76aa87b0c132fe3403a5b83c6532583c52636dc493de4acfe727ba33156b064c",
+    "initial-fixture-failure.log": "77c4da082fbd750c9f63234d3f52cdbd02c0716205a2ab6e94ea0dd5866ffffa",
+    "initial-corrected-pass.log": "df40dab71f253b78b9dba3c6c6925566e718b5d406376f16258e189ef6c39a5b"
+  },
+  "initial_failure": "Synthetic request fixture omitted the required context field; fixture corrected without changing the strict contract.",
+  "downloads": 0,
+  "training_runs": 0,
+  "paid_calls": 0,
+  "exports": 0,
+  "pushes": 0,
+  "status": "implementation and fixture qualification complete; actual historical inference awaits owner approval"
+}

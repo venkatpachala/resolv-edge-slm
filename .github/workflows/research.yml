@@ -21,6 +21,12 @@ jobs:
         run: |
           python -m evaluation.verify_day3
           edgebench verify --output ./results/day3/multi-v2-q8-002
+      - name: Verify saved native ablations and historical holdout without model inference
+        run: python -m evaluation.verify_post_v3
+      - name: Import installed post-V3 modules without private or model dependencies
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -c "import sys; import resolv_edge.edgebench.native_context_benchmark, resolv_edge.edgebench.native_security_benchmark, resolv_edge.edgebench.native_multi_benchmark, resolv_edge.training.frozen_test; assert all(m not in sys.modules for m in ['db', 'workflows', 'controlplane', 'torch', 'transformers', 'openai'])"
       - name: Import installed Day 3 modules outside the checkout without training dependencies
         working-directory: ${{ runner.temp }}
         run: |

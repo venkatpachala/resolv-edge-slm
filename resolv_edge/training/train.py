@@ -249,7 +249,7 @@ def main():
 
     parser.add_argument(
         "--dataset-version",
-        choices=["sft_v1", "sft_v2"],
+        choices=["sft_v1", "sft_v2", "sft_v3"],
         default="sft_v1",
     )
 

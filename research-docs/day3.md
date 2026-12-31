@@ -1,3 +1,5 @@
+> Historical Day 3 milestone. For current V3 training and holdout status, see [post-V3 research](post-v3-research.md).
+
 # Day 3: execution boundaries, context reliability and V3 data readiness
 
 **V3 is dataset-qualified; training is pending.** No V3 model checkpoint, learned planner, production-security claim or independent final evaluation is introduced here. This milestone migrates the outstanding research from the source worktree at `4ff179c`, including uncommitted files identified by SHA-256 in [the migration inventory](day3-inventory.json). Earlier consistency and ownership work was already published and is retained rather than recreated.

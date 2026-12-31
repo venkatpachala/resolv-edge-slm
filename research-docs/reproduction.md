@@ -55,3 +55,7 @@ python -m resolv_edge.edgebench.ownership_benchmark --output ./artifacts/edgeben
 ```
 
 Each run creates a fresh mock-only SQLite database beside the output. Existing output directories are rejected. Ownership verification additionally checks fourteen paired records, frozen suite/input parity and regraded metrics. [Methodology and evidence](authorization-sync.md) distinguish original source results from the new standalone experiment.
+
+## Post-V3 update
+
+The Day 3 status above is historical. V3 training, native development evaluation and frozen historical holdout evaluation are now complete. The verified synthetic historical holdout is now distributed for saved-output verification; it is no longer a future blind evaluation set. See [post-V3 methods, metrics and limitations](post-v3-research.md). No V3 GGUF or production safety qualification is claimed.
