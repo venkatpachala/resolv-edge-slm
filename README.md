@@ -240,3 +240,32 @@ Planned, not completed: V3 model training/evaluation and independent review of t
 ## License and citation
 
 [Apache-2.0](LICENSE). Existing model and dataset licenses and third-party notices continue to apply; inspect their model cards and manifests. No paper, DOI or conference acceptance is claimed. To cite the software, identify this repository, the exact commit and the specific experiment manifest used.
+
+## V3 research update — Post-training and deployment fidelity
+
+Resolv Edge V3 extends task-specific SLM supervision with
+failure-driven contrastive training, deterministic planning,
+independent execution boundaries and controlled quantization.
+
+### Selected results
+
+| Metric | Result |
+|---|---:|
+| Training examples | 1,878 |
+| Validation operational accuracy | 82.67% |
+| Historical holdout operational accuracy | 75.50% |
+| Historical incorrect forwarding | 14/90 to 1/90 |
+| Historical correct useful decisions | 96/110, preserved |
+| Recovered BF16 validation prediction agreement | 150/150 |
+| Standalone BF16 median generation speedup | 2.15x |
+| Q8_0 GGUF size | 1.647 GB |
+| Q8_0 operational accuracy | 82.00% |
+| Q8_0 GPU HTTP median latency | 1.843 s |
+
+See [V3 export and quantization research](research-docs/v3-gguf-results.md)
+for benchmark scope, methodology, failed qualification gates and
+deployment limitations.
+
+**Release status:** V3 deployment artifacts are not release
+qualified. Independent security and strict numerical parity
+gates remain failed.

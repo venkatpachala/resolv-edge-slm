@@ -1,0 +1,21 @@
+{
+  "qualification": "standalone-v3-publication",
+  "date": "2027-01-01",
+  "source_commit": "677750a6311cab6ef91d7a3b0df95029188181fc",
+  "dedicated_tests_passed": 84,
+  "full_edgebench_tests": {
+    "passed": 651,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": 1545,
+    "duration_seconds": 30.28
+  },
+  "local_evidence_sha256": {
+    "junit.xml": "a1b40afb71f1100ade80b416dc923b5a8bbe52ef802331a2e637809cafb07945",
+    "pytest.log": "2eed1921996e081227da312deff3ee3e5f64f2465e7a87241e443bcdfbc45b36"
+  },
+  "historical_metrics_modified": false,
+  "release_qualified": false,
+  "qualification_scope": "standalone implementation regression tests"
+}
