@@ -133,3 +133,37 @@ the source experiment.
 4. End-to-end inference economics and application integration.
 
 All V3 deployment formats remain research artifacts.
+
+## Standalone repository qualification — January 1, 2027
+
+The V3 security boundary, BF16 merge qualification,
+NF4 reconstruction and GGUF quantization research
+implementations were migrated into the standalone
+Resolv Edge repository.
+
+The migration removed the private D2C database
+dependency from the security execution worker,
+adapted the qualification wrapper to isolated SQLite,
+and made the research results root configurable through
+RESOLV_EDGE_RESULTS_ROOT.
+
+| Qualification | Passed | Failed |
+|---|---:|---:|
+| Dedicated V3 regression tests | 84 | 0 |
+| Full standalone EdgeBench regression suite | 651 | 0 |
+
+The full regression suite completed in 30.28 seconds
+with 1545 warnings and zero failures. The dedicated
+suite is included in the full regression inventory.
+
+No historical benchmark measurements, model weights,
+datasets, or release qualification criteria were changed.
+
+Full experiment reproduction requires the original
+research artifacts and pinned runtime dependencies.
+
+Passing implementation tests does not constitute
+model deployment qualification. V3 export parity
+and independent security limitations remain unresolved.
+
+**Release status: NOT RELEASE QUALIFIED.**
