@@ -1,6 +1,7 @@
 """Verify post-V3 distribution and regrade saved outputs without inference or tools."""
 from dataclasses import asdict
 import json
+import re
 from pathlib import Path
 
 from resolv_edge.edgebench.native_multi_benchmark import digest, file_hash, load_generations, summarize
@@ -26,6 +27,33 @@ def verify_distribution(root=ROOT):
     return len(seen)
 
 
+def rescore_matches(saved, rescored):
+    """Compare evidence independent of Pydantic diagnostic presentation.
+
+    The source artifact and its original diagnostic remain immutable and hashed.
+    Documentation URL versions and the ordering of individual validation-error
+    blocks can vary between supported Pydantic versions. Error wording, field
+    paths, rejection stage, contract flags and every score still agree exactly.
+    """
+    def normalized(row):
+        score = dict(row['score'])
+        error = score.get('error')
+        if isinstance(error, str):
+            score['error'] = re.sub(
+                r'https://errors\.pydantic\.dev/\d+\.\d+/v/',
+                'https://errors.pydantic.dev/<version>/v/', error,
+            )
+            # Pydantic 2.14 reports required fields before extra fields; 2.13
+            # may report them in input order. Compare complete error blocks as
+            # an ordered canonical multiset, retaining their exact contents.
+            parts = re.split(r'\n(?=\S)', score['error'])
+            if re.fullmatch(r'contract: \d+ validation errors? for SupervisorPrediction', parts[0]):
+                score['error'] = (parts[0], tuple(sorted(parts[1:])))
+        return {**row, 'score': score}
+
+    return normalized(saved) == normalized(rescored)
+
+
 def verify_holdout(root=ROOT):
     base = root/'results/post-v3'
     path = base/'historical-data/test.jsonl'
@@ -44,7 +72,7 @@ def verify_holdout(root=ROOT):
             check(digest(unhashed) == row['prediction_sha256'], 'Holdout prediction fingerprint mismatch')
             generation = {k:row['score'][k] for k in ('raw_output','input_tokens','output_tokens','latency_seconds')}
             rescored = score_sample(sample,row['sample_index'],generation,row['runtime_error'])
-            check(all(row[k] == v for k,v in rescored.items()), 'Holdout rescoring mismatch')
+            check(rescore_matches({k: row[k] for k in rescored}, rescored), 'Holdout rescoring mismatch')
         check(report['metrics'] == aggregate(rows,samples), 'Holdout metrics mismatch')
         outcomes[variant] = (report,rows)
     a,b = outcomes['v2-final'],outcomes['v3-step-235']
