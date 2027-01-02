@@ -10,6 +10,56 @@ V1/V2 investigated a QLoRA-tuned **Qwen2.5-1.5B-Instruct** supervisor. V2 achiev
 
 **V3 step 235 is a native-adapter research candidate.** Training, development checkpoint selection and the frozen historical holdout comparison are complete. The 1,878-record training inventory includes 478 additions. On 200 matched historical holdout records, operational accuracy rose from 65.5% to 75.5%, semantic exact match from 59.5% to 71.5%, and intent accuracy from 76% to 90%; incorrect forwarding fell from 14/90 to 1/90. Correct useful decisions stayed at 96/110. **Risk precision and recall regressed; prompt-injection detection remains unresolved.** This is not production safety certification or a qualified V3 GGUF release, and no V3 weights are claimed published. See [post-V3 research, evidence and reproduction](research-docs/post-v3-research.md).
 
+## V3 research results
+
+Resolv Edge investigates replacing general-purpose LLM
+supervisors with task-specialized small language models
+and independent deterministic execution boundaries.
+
+Qwen2.5-1.5B-Instruct was post-trained using QLoRA on a
+6 GB RTX 4050 laptop GPU with 1,878 training examples.
+
+### Historical holdout — 200 examples
+
+| Metric | V2 | V3 |
+|---|---:|---:|
+| Operational accuracy | 65.50% | 75.50% |
+| Incorrect forwarding | 14/90 | 1/90 |
+| Correct useful decisions | 96/110 | 96/110 |
+
+### Development validation — 150 examples
+
+| Configuration | Operational accuracy |
+|---|---:|
+| Classical TF-IDF classifier | 44.00% |
+| V1 | 56.67% |
+| GPT-4o-mini structured configuration | 63.33% |
+| V2 | 72.00% |
+| V3 native NF4 + LoRA | 82.67% |
+| V3 Q8_0 GGUF, GPU | 82.00% |
+| V3 Q8_0 GGUF, CPU | 80.67% |
+
+These are task-specific comparisons under documented
+experimental configurations, not claims of universal
+model superiority.
+
+The standalone EdgeBench implementation passed 715 regression
+tests, including the dedicated confirmation-boundary tests.
+
+### Research documentation
+
+- [Final V3 research report](research-docs/v3-final-research.md)
+- [Benchmark evidence and provenance](results/final-v3/)
+- [GGUF quantization results](research-docs/v3-gguf-results.md)
+- [Controlled experiment scripts](evaluation/research_v3/)
+
+**Release status: NOT RELEASE QUALIFIED.**
+
+Independent security, numerical export parity and full CPU
+qualification remain unresolved. The V3 research results
+do not imply public availability of the V3 model weights
+or the private historical datasets.
+
 ## Architectures
 
 Conventional multi-stage LLM agent, shown for context; this is not a measured comparison arm:
@@ -235,7 +285,7 @@ CI runs lightweight regressions and oracle execution without downloading model w
 
 ## Research roadmap
 
-Planned, not completed: V3 model training/evaluation and independent review of the dataset-qualified additions; broader stateful semantics; broader multi-turn and production resource-ownership evaluation; bounded learned planning; production integration and broader qualification of independent execution guardrails; hybrid SLM/LLM delegation; independent held-out and production-relevant evaluation. V3 training has not begun in this release.
+V3 post-training, checkpoint selection, historical holdout evaluation, deployment-format research and standalone execution-boundary experiments are complete. Remaining work includes independent annotation review, broader stateful and production-relevant evaluation, improved security detection, export parity, CPU qualification, and validated hybrid SLM/LLM fallback behavior.
 
 ## License and citation
 
