@@ -1,8 +1,8 @@
 """Offline fixture qualification; these tests never load the actual candidate."""
 from copy import deepcopy
 import json
-from pathlib import Path
 import subprocess
+import sys
 
 import pytest
 
@@ -112,7 +112,10 @@ def test_offline_flags_and_production_rejection(monkeypatch):
 
 
 def test_independent_tensor_verifier_detects_double_merge(tmp_path):
-    # Use the installed ML environment in a separate process. Only tiny fixture
+    # The CPU-only CI install intentionally omits optional ML dependencies.
+    pytest.importorskip("torch", reason="Tensor fixture requires optional ML dependencies")
+    pytest.importorskip("safetensors.torch", reason="Tensor fixture requires safetensors")
+    # Use the active interpreter in a separate process. Only tiny fixture
     # tensors are created; no candidate/model loading or network is possible.
     script = r'''
 import json,sys
@@ -144,6 +147,5 @@ try:q.verify_tensors(root)
 except ValueError as e:assert 'Independent tensor qualification failed' in str(e)
 else:raise AssertionError('Double merge was accepted')
 '''
-    python = Path.home() / ".venvs/resolv-edge/bin/python"
-    result = subprocess.run([str(python), "-c", script, str(tmp_path)], capture_output=True, text=True)
+    result = subprocess.run([sys.executable, "-c", script, str(tmp_path)], capture_output=True, text=True, timeout=60)
     assert result.returncode == 0, result.stdout + result.stderr

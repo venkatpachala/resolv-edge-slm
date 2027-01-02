@@ -1,8 +1,8 @@
 """Tiny offline numeric fixtures; no candidate inference or training."""
 from copy import deepcopy
 import json
-from pathlib import Path
 import subprocess
+import sys
 
 import pytest
 from resolv_edge.serving.qualify_v3_dequantized import behavior_gates,load_protocol
@@ -26,6 +26,10 @@ def test_undefined_risk_remains_undefined():
 
 
 def test_manual_nested_nf4_matches_installed_kernel(tmp_path):
+    torch = pytest.importorskip("torch", reason="NF4 kernel fixture requires optional ML dependencies")
+    pytest.importorskip("bitsandbytes.functional", reason="NF4 kernel fixture requires bitsandbytes")
+    if not torch.cuda.is_available():
+        pytest.skip("NF4 kernel fixture requires a CUDA device")
     code=r'''
 import torch,bitsandbytes.functional as F
 from resolv_edge.serving.qualify_v3_dequantized import manual_nf4
@@ -43,5 +47,5 @@ for shape in [(128,128),(64,256),(32,128)]:
  assert not torch.equal(manual_nf4(damaged,list(state.shape),state.blocksize,state.state2.blocksize),ref)
 print('Nested scales, NF4 nibble order, BF16 casting, offset: PASS')
 '''
-    result=subprocess.run([str(Path.home()/'.venvs/resolv-edge/bin/python'),'-c',code],text=True,capture_output=True,timeout=60)
+    result=subprocess.run([sys.executable,'-c',code],text=True,capture_output=True,timeout=60)
     assert result.returncode==0,result.stdout+result.stderr
