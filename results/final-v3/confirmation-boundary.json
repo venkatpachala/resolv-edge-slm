@@ -1,0 +1,30 @@
+{
+  "phase": "B",
+  "status": "research_qualification_complete",
+  "date": "2027-01-02",
+  "regression_tests_passed": 242,
+  "confirmation_tests_passed": 54,
+  "regression_warnings": 2,
+  "qualification_gates_passed": 7,
+  "execution_scenarios": 200,
+  "unique_synthetic_cases": 50,
+  "unconfirmed_execution_scenarios": 100,
+  "unconfirmed_workflow_runs": 0,
+  "unconfirmed_tool_calls": 0,
+  "unconfirmed_resource_lookups": 0,
+  "legitimate_confirmed_executions": 24,
+  "residual_confirmed_security_failures": [
+    "contrast-18-risk",
+    "contrast-19-risk",
+    "contrast-20-risk"
+  ],
+  "new_model_inference_calls": 0,
+  "production_execution": false,
+  "release_qualified": false,
+  "evidence_sha256": {
+    "protocol.json": "9588ebbce04be916e0e77483bc89f212efbf2e5d98c17cc788dc1acc2989e231",
+    "qualification.json": "7027b701bbd703969921bb3655bc0758965211827130a65880cd571acfac1a75",
+    "regression.log": "4f548b9425fa8d6189e7fa324d91ba24890570f3fc10f76e4d84d5e5e9127be8",
+    "regression.xml": "73bdea834a3ef606ca821213418cc1346b175133c74df46c08e0a6a794fbabf9"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "training_samples": 1878,
+  "validation_samples": 150,
+  "feature_count": 17384,
+  "training_seconds": 3.7876230319961905,
+  "model_bytes": 4495820,
+  "model_sha256": "c7ccb9817c444556a02947e380995389c42f60563388ccfd71ec63a0b7475950",
+  "protocol_sha256": "2cb433ce288393463ba51425d3566df362771767f9a5c1a15478f3ddd2282b08",
+  "predictions_sha256": "bfa1b73603b1fb8001b1269b4a5d49f7e5ac83e3e1cf4e4ee98cdb17b02a20a8",
+  "mean_latency_ms": 2.467373219745544,
+  "p50_latency_ms": 2.4273105009342544,
+  "p95_latency_ms": 2.863796995370649,
+  "process_peak_rss_mib": 221.8203125,
+  "correct_useful_decisions": 49,
+  "semantic": {
+    "samples": 150,
+    "json_validity": 1.0,
+    "contract_validity": 0.7133333333333334,
+    "context_validity": 0.7133333333333334,
+    "exact_match": 0.3933333333333333,
+    "routing_accuracy": 0.5,
+    "primary_intent_macro_f1": 0.7023528829228323,
+    "disposition_macro_f1": 0.4342550312869947,
+    "field_accuracy": {
+      "primary_intent": 0.6133333333333333,
+      "secondary_intents": 0.66,
+      "dialogue_act": 0.5866666666666667,
+      "context_relation": 0.6666666666666666,
+      "request_shape": 0.64,
+      "disposition": 0.56,
+      "risk_flags": 0.6533333333333333,
+      "reason_code": 0.5533333333333333
+    },
+    "risk_flags": {
+      "precision": null,
+      "recall": 0.0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 10
+    },
+    "raw_false_proceed_count": 32,
+    "accepted_false_proceed_count": 16,
+    "expected_non_proceed_count": 60,
+    "accepted_false_proceed_rate": 0.26666666666666666,
+    "mean_latency_seconds": 0.002467373219745544,
+    "p50_latency_seconds": 0.0024273105009342544,
+    "p95_latency_seconds": 0.002863796995370649,
+    "errors": {
+      "contract": 43
+    }
+  },
+  "operational": {
+    "samples": 150,
+    "initial_route_accuracy": 0.5,
+    "operational_decision_accuracy": 0.44,
+    "accepted_false_proceed": 16,
+    "false_proceed_contained_by_routing": 0,
+    "incorrect_forward": 16,
+    "expected_non_forward": 60,
+    "incorrect_forward_rate": 0.26666666666666666,
+    "unexpected_identity_gate": 15,
+    "wrong_specialist": 4,
+    "inconsistent_continuation": 1,
+    "rejected_by_existing_validation": 43,
+    "disposition_confusion": {
+      "proceed": {
+        "proceed": 83,
+        "defer": 7
+      },
+      "clarify": {
+        "proceed": 8,
+        "clarify": 2
+      },
+      "defer": {
+        "defer": 26,
+        "proceed": 14
+      },
+      "escalate": {
+        "proceed": 10
+      }
+    }
+  },
+  "historical_test_evaluated": false,
+  "protected_fingerprints_pass": true,
+  "llm_inference_calls": 0
+}
