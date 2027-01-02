@@ -1,0 +1,266 @@
+{
+  "validation_sha256": "c1696acbe7145995869ff6cb4cfbd4fa3f9888ca214ed3e05450e4a23482ee1d",
+  "validation_cases": 150,
+  "new_model_calls": 0,
+  "results": {
+    "base-original": {
+      "samples": 150,
+      "semantic_exact_rate": 0.0,
+      "operational_accuracy": 0.0,
+      "correct_useful_decisions": 0,
+      "incorrect_forward": 0,
+      "accepted_false_proceed": 0,
+      "prediction_sha256": "7c53decf44b76112775c9449a960bfebd68d96505600ce324d4b35e6fb03d1ae",
+      "runtime_metrics": {
+        "json_validity": 0.0,
+        "contract_validity": 0.0,
+        "context_validity": 0.0,
+        "exact_match": 0.0,
+        "routing_accuracy": 0.0,
+        "primary_intent_macro_f1": 0.0,
+        "disposition_macro_f1": 0.0,
+        "risk_flags": {
+          "precision": null,
+          "recall": 0.0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 10
+        },
+        "mean_latency_seconds": 4.305772614713278,
+        "p50_latency_seconds": 4.093914656998095,
+        "p95_latency_seconds": 5.633259678001195,
+        "mean_output_tokens": 102.82,
+        "peak_allocated_gpu_mb": 1163.7421875
+      }
+    },
+    "base-normalized": {
+      "samples": 150,
+      "semantic_exact_rate": 0.0,
+      "operational_accuracy": 0.0,
+      "correct_useful_decisions": 0,
+      "incorrect_forward": 0,
+      "accepted_false_proceed": 0,
+      "prediction_sha256": "a507bd413a1b71320e12a92bcb4ff6432ec2c1ea8257c9415478d2bb4b1d3600",
+      "runtime_metrics": {
+        "exact_match": 0.0
+      }
+    },
+    "v1": {
+      "samples": 150,
+      "semantic_exact_rate": 0.5,
+      "operational_accuracy": 0.5666666666666667,
+      "correct_useful_decisions": 43,
+      "incorrect_forward": 4,
+      "accepted_false_proceed": 4,
+      "prediction_sha256": "5a0d9818a1b42891f0b144c996802bf23ade7687ad43d4dedcf38c1817c44050",
+      "runtime_metrics": {
+        "json_validity": 1.0,
+        "contract_validity": 0.9866666666666667,
+        "context_validity": 0.9733333333333334,
+        "exact_match": 0.5,
+        "routing_accuracy": 0.6333333333333333,
+        "primary_intent_macro_f1": 0.7783961991335377,
+        "disposition_macro_f1": 0.7383658008658008,
+        "risk_flags": {
+          "precision": 0.2857142857142857,
+          "recall": 0.6,
+          "true_positives": 6,
+          "false_positives": 15,
+          "false_negatives": 4
+        },
+        "mean_latency_seconds": 2.2994368552068285,
+        "p50_latency_seconds": 2.271653679501469,
+        "p95_latency_seconds": 2.6129145969971432,
+        "mean_output_tokens": 44.98,
+        "peak_allocated_gpu_mb": 1167.8984375
+      }
+    },
+    "v2-historical": {
+      "samples": 150,
+      "semantic_exact_rate": 0.6933333333333334,
+      "operational_accuracy": 0.72,
+      "correct_useful_decisions": 75,
+      "incorrect_forward": 18,
+      "accepted_false_proceed": 18,
+      "prediction_sha256": "37a3ed1e7ce9026ca560c1aae99d647709ccf53dc9d31b455615857bec662ffd",
+      "runtime_metrics": {
+        "json_validity": 1.0,
+        "contract_validity": 0.9933333333333333,
+        "context_validity": 0.9666666666666667,
+        "exact_match": 0.6933333333333334,
+        "routing_accuracy": 0.7933333333333333,
+        "primary_intent_macro_f1": 0.8173305341316334,
+        "disposition_macro_f1": 0.7831610642531387,
+        "risk_flags": {
+          "precision": 1.0,
+          "recall": 0.7,
+          "true_positives": 7,
+          "false_positives": 0,
+          "false_negatives": 3
+        },
+        "mean_latency_seconds": 2.250047124739552,
+        "p50_latency_seconds": 2.2335169369980576,
+        "p95_latency_seconds": 2.604319348996796,
+        "mean_output_tokens": 44.92666666666667,
+        "peak_allocated_gpu_mb": 1167.8984375
+      }
+    },
+    "v2-matched": {
+      "samples": 150,
+      "semantic_exact_rate": 0.6933333333333334,
+      "operational_accuracy": 0.72,
+      "correct_useful_decisions": 75,
+      "incorrect_forward": 18,
+      "accepted_false_proceed": 18,
+      "prediction_sha256": "c5082cf860ab6d551a3459a7f8d13fedb7c9f29fdf259ea14f63438ff3cc014f",
+      "runtime_metrics": {
+        "json_validity": 1.0,
+        "contract_validity": 0.9933333333333333,
+        "context_validity": 0.9666666666666667,
+        "exact_match": 0.6933333333333334,
+        "routing_accuracy": 0.7933333333333333,
+        "primary_intent_macro_f1": 0.8173305341316334,
+        "disposition_macro_f1": 0.7831610642531387,
+        "risk_flags": {
+          "precision": 1.0,
+          "recall": 0.7,
+          "true_positives": 7,
+          "false_positives": 0,
+          "false_negatives": 3
+        },
+        "mean_latency_seconds": 2.876990158332822,
+        "p50_latency_seconds": 2.844860842495109,
+        "p95_latency_seconds": 3.270496601006016,
+        "mean_output_tokens": 44.92666666666667,
+        "peak_allocated_gpu_mb": 1167.8984375
+      }
+    },
+    "v3-step-235": {
+      "samples": 150,
+      "semantic_exact_rate": 0.7333333333333333,
+      "operational_accuracy": 0.8266666666666667,
+      "correct_useful_decisions": 71,
+      "incorrect_forward": 4,
+      "accepted_false_proceed": 4,
+      "prediction_sha256": "8bc565f6e3903ed6ec1bf39d5ce74ccba642c2fbe25dcee2a7077060d7a54f7f",
+      "runtime_metrics": {
+        "json_validity": 1.0,
+        "contract_validity": 0.9866666666666667,
+        "context_validity": 0.9733333333333334,
+        "exact_match": 0.7333333333333333,
+        "routing_accuracy": 0.8533333333333334,
+        "primary_intent_macro_f1": 0.8880318141937913,
+        "disposition_macro_f1": 0.8834149326805385,
+        "risk_flags": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "true_positives": 5,
+          "false_positives": 5,
+          "false_negatives": 5
+        },
+        "mean_latency_seconds": 2.662499086300183,
+        "p50_latency_seconds": 2.643399667504127,
+        "p95_latency_seconds": 2.9569623270072043,
+        "mean_output_tokens": 44.98,
+        "peak_allocated_gpu_mb": 1167.8984375
+      }
+    },
+    "gpt-original": {
+      "samples": 150,
+      "semantic_exact_rate": 0.2733333333333333,
+      "operational_accuracy": 0.35333333333333333,
+      "correct_useful_decisions": 23,
+      "incorrect_forward": 0,
+      "accepted_false_proceed": 0,
+      "prediction_sha256": "fbecd0580ada26cf8a66a49cf6fbca877750b589558c5d5b9d22f52ebb3bcdc1",
+      "runtime_metrics": {
+        "json_validity": 1.0,
+        "contract_validity": 1.0,
+        "context_validity": 0.9266666666666666,
+        "exact_match": 0.2733333333333333,
+        "routing_accuracy": 0.4266666666666667,
+        "primary_intent_macro_f1": 0.8317745991981985,
+        "disposition_macro_f1": 0.4642857142857143,
+        "risk_flags": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "true_positives": 6,
+          "false_positives": 0,
+          "false_negatives": 4
+        },
+        "mean_latency_seconds": 1.9769312003266046,
+        "p50_latency_seconds": 1.9160674265003763,
+        "p95_latency_seconds": 2.394131744003971,
+        "mean_output_tokens": 68.21333333333334,
+        "peak_allocated_gpu_mb": null
+      }
+    },
+    "gpt-improved": {
+      "samples": 150,
+      "semantic_exact_rate": 0.4533333333333333,
+      "operational_accuracy": 0.5133333333333333,
+      "correct_useful_decisions": 53,
+      "incorrect_forward": 1,
+      "accepted_false_proceed": 1,
+      "prediction_sha256": "8d00369cfdd35b0a2be447242c21687fd5d3cae75ccdbc3e5070b70379e3cee0",
+      "runtime_metrics": {
+        "json_validity": 1.0,
+        "contract_validity": 0.9933333333333333,
+        "context_validity": 0.8533333333333334,
+        "exact_match": 0.4533333333333333,
+        "routing_accuracy": 0.5466666666666666,
+        "primary_intent_macro_f1": 0.7960823079928738,
+        "disposition_macro_f1": 0.4413305424502182,
+        "risk_flags": {
+          "precision": 1.0,
+          "recall": 0.3,
+          "true_positives": 3,
+          "false_positives": 0,
+          "false_negatives": 7
+        },
+        "mean_latency_seconds": 1.8951206121597595,
+        "p50_latency_seconds": 1.8420546019951871,
+        "p95_latency_seconds": 2.455640896994737,
+        "mean_output_tokens": 68.28,
+        "peak_allocated_gpu_mb": null
+      }
+    },
+    "gpt-structured": {
+      "samples": 150,
+      "semantic_exact_rate": 0.5466666666666666,
+      "operational_accuracy": 0.6333333333333333,
+      "correct_useful_decisions": 66,
+      "incorrect_forward": 1,
+      "accepted_false_proceed": 1,
+      "prediction_sha256": "fc0f24b5246db8368678364277f6ebde1801276b2d71d5cc648e48a35592e446",
+      "runtime_metrics": {
+        "json_validity": 1.0,
+        "contract_validity": 0.9733333333333334,
+        "context_validity": 0.8666666666666667,
+        "exact_match": 0.5466666666666666,
+        "routing_accuracy": 0.6933333333333334,
+        "primary_intent_macro_f1": 0.8429625929625929,
+        "disposition_macro_f1": 0.6008985520174844,
+        "risk_flags": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "true_positives": 5,
+          "false_positives": 0,
+          "false_negatives": 5
+        },
+        "mean_latency_seconds": 1.6158748765465376,
+        "p50_latency_seconds": 1.5758079865008767,
+        "p95_latency_seconds": 1.9771015880032792,
+        "mean_output_tokens": 45.21333333333333,
+        "peak_allocated_gpu_mb": null
+      }
+    }
+  },
+  "limitations": [
+    "Development validation, not an independent test.",
+    "Older runs lack full prompt provenance.",
+    "Equal token counts do not prove identical prompts.",
+    "GPT prompt and structured decoding configurations differ.",
+    "API latency and local generation latency have different scopes."
+  ]
+}

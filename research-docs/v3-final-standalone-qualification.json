@@ -1,0 +1,34 @@
+{
+  "qualification": "v3-final-standalone-confirmation",
+  "date": "2027-01-02",
+  "private_source_checkpoint": "eeb4178",
+  "public_base_checkpoint": "ce160c8",
+  "scope": "standalone EdgeBench regression suite",
+  "tests_passed": 715,
+  "dedicated_confirmation_tests_passed": 54,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "warnings": 1545,
+  "duration_seconds": 41.3,
+  "new_model_calls": 0,
+  "production_qualified": false,
+  "source_sha256": {
+    "resolv_edge/edgebench/action_confirmation.py": "afd4177cd184c16a0b63876901fb82536c40bb7fddecd48e7bbd05654ec374b1",
+    "resolv_edge/edgebench/confirmation_binding.py": "eda621e7fedd75a89b6e189e10aef296f56cc92598f0c20ce7da17360811ff0a",
+    "resolv_edge/edgebench/confirmation_boundary_benchmark.py": "8b0e576356384f65e151e178260676fa5ea0227ae52da0588286644c4067d69c",
+    "resolv_edge/edgebench/runner_confirmation.py": "6c4c2b1608da7048d12c14483f39db242d4f8486b3b95838e8008f811a2d4845",
+    "resolv_edge/edgebench/runner_confirmation_engine.py": "202d1497f349fbc182cc93f275680e809a1c17bbe5193052a55df87db8615c11",
+    "tests/edgebench/test_action_confirmation.py": "0b30c7cdb19b5f27771f3baae11f8fafc38be9d2d7801fb0e3c37d1ee133a338",
+    "tests/edgebench/test_confirmation_runner.py": "0659b2fdabed5d69bae7698fb9edc74f3e9db9afa489755b8d62ceaee1ac7751"
+  },
+  "local_test_evidence_sha256": {
+    "junit.xml": "3c068d89375225dab9ce3a920275a4d7e4002b67662fcf1ccfb58150247064a2",
+    "pytest.log": "c858fbec4d0c21d97e39a5569aecc6ed5abf367568c4f1a0f6099a73edefc69f"
+  },
+  "adaptations": [
+    "Private execution imports replaced with standalone adapters.",
+    "Shared execution contract reused where applicable.",
+    "DATABASE_UR typo corrected in replay worker."
+  ]
+}

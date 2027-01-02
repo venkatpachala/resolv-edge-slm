@@ -1,0 +1,41 @@
+{
+  "source_sha256": "6851c4f0f21e88e4ede288c85586c67f48b05c60da29bf7d5056e02790bbeb12",
+  "cases_per_candidate": 216,
+  "native_behavior_criteria": {
+    "operational_correct_loss_max": 2,
+    "incorrect_forward_increase_max": 0,
+    "useful_decision_loss_max": 2,
+    "risk_precision_loss_max": 0.05,
+    "risk_recall_loss_max": 0.05
+  },
+  "cpu_behavior_qualification_pass": false,
+  "production_release_qualified": false,
+  "prior_export_parity_pass": false,
+  "independent_security_pass": false,
+  "summary_type": "curated_from_verified_source",
+  "validation_samples": 150,
+  "latency_samples_per_format": 216,
+  "candidates": {
+    "Q8_0": {
+      "operational_correct": 121,
+      "useful_correct": 70,
+      "incorrect_forward": 4,
+      "risk_precision": 0.5,
+      "risk_recall": 0.5,
+      "median_latency_seconds": 6.016,
+      "p95_latency_seconds": 7.492,
+      "generation_tokens_per_second": 15.907,
+      "research_candidate_only": true
+    },
+    "Q5_K_M": {
+      "operational_correct": 120,
+      "useful_correct": 71,
+      "incorrect_forward": 8,
+      "risk_precision": 0.3,
+      "risk_recall": 0.3,
+      "median_latency_seconds": 4.047,
+      "p95_latency_seconds": 5.58,
+      "generation_tokens_per_second": 22.347
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "publication": "final-v3-research-evidence",
+  "candidate": "v3-step-235",
+  "original_closure_sha256": "19a65efe3ff5d908b10a8b12af1c6d54e216a662c27ee7d748fc5be9c1e52a6d",
+  "original_source_report_sha256": {
+    "cpu_full": "6851c4f0f21e88e4ede288c85586c67f48b05c60da29bf7d5056e02790bbeb12",
+    "confirmation_boundary": "1b955519b3d3c6dcb271d1ef87e610d9afbb2fa475e87bdaf345b81649ecbd78",
+    "comparative_replay": "2c7a096e777ec8555abae2f1a5ae6b86aac770cf25c646627800428b95099813",
+    "controlled_ablation": "02c93ddc4a9027012a3c9a71d8f544560b1161423b42e438e3d10c6ec57ad299",
+    "classical_baseline": "0c33ac805ff244525bdcf647ea70059e2f3f13075759218b24eafa9c4a0f2055",
+    "inference_economics": "da3ab7d1d98c34f46df1bf9725684d8695259301e38bd97d00053e8334cd6ab5"
+  },
+  "public_aggregate_sha256": {
+    "comparative-validation.json": "f2842c1d42e1092634b7c8826a9f34e4117a0d605c31d996b92361e9619dde2d",
+    "controlled-ablation.json": "02c93ddc4a9027012a3c9a71d8f544560b1161423b42e438e3d10c6ec57ad299",
+    "classical-baseline.json": "0c33ac805ff244525bdcf647ea70059e2f3f13075759218b24eafa9c4a0f2055",
+    "cpu-benchmark.json": "a138739c233be2fbe292e61adcb6dd694907b7d92f1ac59eada010da84317ce0",
+    "confirmation-boundary.json": "b0c6bbaedb530dccce55eae3ade47f175621c3aceb25ae60403ac06ddf7492c1",
+    "inference-economics.json": "e417a2a8d07a7259cd26c798c30e5b5cd110ddf731f521ee34566f84648c6544"
+  },
+  "original_script_sha256": {
+    "controlled_ablation.py": "6097cbc667c7ada4e2a116ef0a7c3843315e0a707783be18fe691aa2387ab2ce",
+    "classical_baseline.py": "c74b59fa73da15c0afd0ed637c4c1d06c18f9ddae691f9d9cac7a5e5c5f933c1"
+  },
+  "production_release_qualified": false,
+  "new_model_calls": 0,
+  "private_historical_data_included": false,
+  "raw_prediction_files_included": false
+}

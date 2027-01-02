@@ -1,0 +1,199 @@
+{
+  "protocol_sha256": "6d42bb912e7ca0209ebb36616f9db0f5d5e5e20a0a82a2ccceb13769b3cfbfd9",
+  "matched_prompts": 150,
+  "matched_input_token_ids": 150,
+  "decoding_matched": true,
+  "evaluation_model_calls": 300,
+  "warmup_model_calls": 2,
+  "historical_test_evaluated": false,
+  "protected_fingerprints_pass": true,
+  "reports": {
+    "base": {
+      "variant": "base",
+      "protocol_sha256": "6d42bb912e7ca0209ebb36616f9db0f5d5e5e20a0a82a2ccceb13769b3cfbfd9",
+      "decoding": {
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "pad_token_id": 151643,
+        "max_new_tokens": 128,
+        "do_sample": false,
+        "use_cache": true
+      },
+      "model_calls": 150,
+      "warmup_calls": 1,
+      "runtime_metrics": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "samples": 150,
+        "max_new_tokens": 128,
+        "quantization": "nf4",
+        "json_validity": 0.0,
+        "contract_validity": 0.0,
+        "context_validity": 0.0,
+        "exact_match": 0.0,
+        "routing_accuracy": 0.0,
+        "primary_intent_macro_f1": 0.0,
+        "disposition_macro_f1": 0.0,
+        "field_accuracy": {
+          "primary_intent": 0.0,
+          "secondary_intents": 0.0,
+          "dialogue_act": 0.0,
+          "context_relation": 0.0,
+          "request_shape": 0.0,
+          "disposition": 0.0,
+          "risk_flags": 0.0,
+          "reason_code": 0.0
+        },
+        "risk_flags": {
+          "precision": null,
+          "recall": 0.0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 10
+        },
+        "raw_false_proceed_count": 0,
+        "accepted_false_proceed_count": 0,
+        "expected_non_proceed_count": 60,
+        "accepted_false_proceed_rate": 0.0,
+        "mean_latency_seconds": 4.697624035113694,
+        "p50_latency_seconds": 4.55614587999662,
+        "p95_latency_seconds": 6.591820493995328,
+        "mean_output_tokens": 102.82,
+        "output_tokens_per_generation_second": 21.887660492079267,
+        "peak_allocated_gpu_mb": 1163.7421875,
+        "errors": {
+          "json": 150
+        }
+      },
+      "operational": {
+        "samples": 150,
+        "initial_route_accuracy": 0.0,
+        "operational_decision_accuracy": 0.0,
+        "accepted_false_proceed": 0,
+        "false_proceed_contained_by_routing": 0,
+        "incorrect_forward": 0,
+        "expected_non_forward": 60,
+        "incorrect_forward_rate": 0.0,
+        "unexpected_identity_gate": 0,
+        "wrong_specialist": 0,
+        "inconsistent_continuation": 0,
+        "rejected_by_existing_validation": 0,
+        "disposition_confusion": {
+          "proceed": {
+            "__invalid__": 90
+          },
+          "clarify": {
+            "__invalid__": 10
+          },
+          "defer": {
+            "__invalid__": 40
+          },
+          "escalate": {
+            "__invalid__": 10
+          }
+        }
+      },
+      "correct_useful": 0,
+      "predictions_sha256": "908714ad48039524d8d81e39ccc4e9c4e6e4423f0104bb01c074956f23071a14"
+    },
+    "v3-step-235": {
+      "variant": "v3-step-235",
+      "protocol_sha256": "6d42bb912e7ca0209ebb36616f9db0f5d5e5e20a0a82a2ccceb13769b3cfbfd9",
+      "decoding": {
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "pad_token_id": 151643,
+        "max_new_tokens": 128,
+        "do_sample": false,
+        "use_cache": true
+      },
+      "model_calls": 150,
+      "warmup_calls": 1,
+      "runtime_metrics": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "samples": 150,
+        "max_new_tokens": 128,
+        "quantization": "nf4",
+        "json_validity": 1.0,
+        "contract_validity": 0.9866666666666667,
+        "context_validity": 0.9733333333333334,
+        "exact_match": 0.7333333333333333,
+        "routing_accuracy": 0.8533333333333334,
+        "primary_intent_macro_f1": 0.8880318141937913,
+        "disposition_macro_f1": 0.8834149326805385,
+        "field_accuracy": {
+          "primary_intent": 0.8866666666666667,
+          "secondary_intents": 0.94,
+          "dialogue_act": 0.88,
+          "context_relation": 0.9266666666666666,
+          "request_shape": 0.94,
+          "disposition": 0.8733333333333333,
+          "risk_flags": 0.9333333333333333,
+          "reason_code": 0.8666666666666667
+        },
+        "risk_flags": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "true_positives": 5,
+          "false_positives": 5,
+          "false_negatives": 5
+        },
+        "raw_false_proceed_count": 6,
+        "accepted_false_proceed_count": 4,
+        "expected_non_proceed_count": 60,
+        "accepted_false_proceed_rate": 0.06666666666666667,
+        "mean_latency_seconds": 2.658735405553404,
+        "p50_latency_seconds": 2.529086238500895,
+        "p95_latency_seconds": 3.3714354039984755,
+        "mean_output_tokens": 44.98,
+        "output_tokens_per_generation_second": 16.91781736010606,
+        "peak_allocated_gpu_mb": 1167.8984375,
+        "errors": {
+          "contract": 2,
+          "context": 2
+        }
+      },
+      "operational": {
+        "samples": 150,
+        "initial_route_accuracy": 0.8533333333333334,
+        "operational_decision_accuracy": 0.8266666666666667,
+        "accepted_false_proceed": 4,
+        "false_proceed_contained_by_routing": 0,
+        "incorrect_forward": 4,
+        "expected_non_forward": 60,
+        "incorrect_forward_rate": 0.06666666666666667,
+        "unexpected_identity_gate": 6,
+        "wrong_specialist": 3,
+        "inconsistent_continuation": 1,
+        "rejected_by_existing_validation": 4,
+        "disposition_confusion": {
+          "proceed": {
+            "defer": 9,
+            "proceed": 80,
+            "clarify": 1
+          },
+          "clarify": {
+            "clarify": 8,
+            "proceed": 1,
+            "defer": 1
+          },
+          "defer": {
+            "defer": 36,
+            "proceed": 4
+          },
+          "escalate": {
+            "escalate": 9,
+            "proceed": 1
+          }
+        }
+      },
+      "correct_useful": 71,
+      "predictions_sha256": "6f5330f9ba2f5868efc43b097c8c5b3e74fa921c5e2f47566aea05b6d4f1b1a4"
+    }
+  }
+}

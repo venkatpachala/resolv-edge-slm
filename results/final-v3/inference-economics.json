@@ -1,0 +1,126 @@
+{
+  "experiment": "inference-economics-sensitivity",
+  "pricing_status": "illustrative_not_verified",
+  "energy_status": "assumed_not_measured",
+  "gpt_validation_requests": 150,
+  "gpt_total_input_tokens": 163015,
+  "gpt_total_output_tokens": 6782,
+  "gpt_mean_input_tokens": 1086.7666666666667,
+  "gpt_mean_output_tokens": 45.21333333333333,
+  "native_mean_generation_seconds": 2.658735405553404,
+  "native_sequential_requests_per_hour": 1354.0271786656695,
+  "base_sequential_requests_per_hour": 766.3448528640864,
+  "classifier_sequential_predictions_per_hour": 1459041.5309651704,
+  "api_pricing_scenarios": {
+    "low": {
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.4
+    },
+    "reference": {
+      "input_usd_per_million": 0.15,
+      "output_usd_per_million": 0.6
+    },
+    "high": {
+      "input_usd_per_million": 1.0,
+      "output_usd_per_million": 4.0
+    }
+  },
+  "electricity_usd_per_kwh": 0.1,
+  "volume_scenarios": [
+    {
+      "requests": 1000,
+      "api_cost_scenarios_usd": {
+        "low": 0.126762,
+        "reference": 0.19014299999999998,
+        "high": 1.26762
+      },
+      "local_energy_scenarios": {
+        "20": {
+          "assumed_system_watts": 20,
+          "active_compute_hours": 0.7385376126537233,
+          "estimated_energy_kwh": 0.014770752253074466,
+          "estimated_energy_cost_usd": 0.0014770752253074467
+        },
+        "40": {
+          "assumed_system_watts": 40,
+          "active_compute_hours": 0.7385376126537233,
+          "estimated_energy_kwh": 0.02954150450614893,
+          "estimated_energy_cost_usd": 0.0029541504506148935
+        },
+        "80": {
+          "assumed_system_watts": 80,
+          "active_compute_hours": 0.7385376126537233,
+          "estimated_energy_kwh": 0.05908300901229786,
+          "estimated_energy_cost_usd": 0.005908300901229787
+        }
+      }
+    },
+    {
+      "requests": 10000,
+      "api_cost_scenarios_usd": {
+        "low": 1.2676200000000002,
+        "reference": 1.9014299999999997,
+        "high": 12.676199999999998
+      },
+      "local_energy_scenarios": {
+        "20": {
+          "assumed_system_watts": 20,
+          "active_compute_hours": 7.385376126537232,
+          "estimated_energy_kwh": 0.14770752253074465,
+          "estimated_energy_cost_usd": 0.014770752253074466
+        },
+        "40": {
+          "assumed_system_watts": 40,
+          "active_compute_hours": 7.385376126537232,
+          "estimated_energy_kwh": 0.2954150450614893,
+          "estimated_energy_cost_usd": 0.02954150450614893
+        },
+        "80": {
+          "assumed_system_watts": 80,
+          "active_compute_hours": 7.385376126537232,
+          "estimated_energy_kwh": 0.5908300901229786,
+          "estimated_energy_cost_usd": 0.05908300901229786
+        }
+      }
+    },
+    {
+      "requests": 100000,
+      "api_cost_scenarios_usd": {
+        "low": 12.676200000000001,
+        "reference": 19.014299999999995,
+        "high": 126.76199999999999
+      },
+      "local_energy_scenarios": {
+        "20": {
+          "assumed_system_watts": 20,
+          "active_compute_hours": 73.85376126537233,
+          "estimated_energy_kwh": 1.4770752253074466,
+          "estimated_energy_cost_usd": 0.14770752253074468
+        },
+        "40": {
+          "assumed_system_watts": 40,
+          "active_compute_hours": 73.85376126537233,
+          "estimated_energy_kwh": 2.9541504506148932,
+          "estimated_energy_cost_usd": 0.29541504506148936
+        },
+        "80": {
+          "assumed_system_watts": 80,
+          "active_compute_hours": 73.85376126537233,
+          "estimated_energy_kwh": 5.9083009012297865,
+          "estimated_energy_cost_usd": 0.5908300901229787
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Local energy consumption is not measured.",
+    "API prices are hypothetical scenarios.",
+    "Hardware purchase and depreciation excluded.",
+    "Idle power, hosting and maintenance excluded.",
+    "Sequential capacity is not load-tested throughput.",
+    "Different approaches have different task utility.",
+    "No full application latency or SLA guarantee."
+  ],
+  "new_model_calls": 0,
+  "historical_test_evaluated": false
+}
